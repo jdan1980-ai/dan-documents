@@ -22,14 +22,14 @@ Loop 25:49.9 × 4.6 = exactly 2:00:00, seams 3 s, −15.3 LUFS, MP3 320 4 × 30:
 
 ## §7 — Title
 ```
-Samurai Meditation Music for Deep Focus — KUMA | The Bear's Quiet Path (2 Hours)
+Samurai Meditation Music with Forest Sounds — KUMA | The Bear's Quiet Path (2 Hours)
 ```
 
 ## §8 — Description
 ```
 Kuma (熊), the bear. In the old mountains of Japan, the bear was the quiet master of the forest: enormous strength that never needs to show itself. Here a samurai and a black bear walk side by side along a lantern path through ancient cedars, toward a shrine gate far ahead. Neither is afraid of the other.
 
-Two hours of samurai meditation music for a long, calm walk through the night forest. A low shakuhachi flute, warm koto plucked one note at a time, a deep dark drone like slow breathing, and long silences between the phrases. No drums, no beats, nothing that rises or builds. One quiet level from the first minute to the last.
+Two hours of samurai meditation music for a long, calm walk through the night forest, with the soft sounds of the forest underneath. A low shakuhachi flute, warm koto plucked one note at a time, a deep dark drone like slow breathing, and long silences between the phrases. No drums, no beats, nothing that rises or builds. One quiet level from the first minute to the last.
 
 Use it for:
 - deep focus, study and long work sessions
@@ -63,7 +63,7 @@ New Japanese Zen music every week. Subscribe if you want it in your feed.
 
 ## §9 — Tags (22 tags, 447 characters)
 ```
-stillwave, kuma, bear, samurai and bear, samurai music, samurai meditation music, samurai relaxing music, japanese zen music, zen music, meditation music, focus music, deep focus music, sleep music, study music, relaxing music, shakuhachi flute music, koto music, japanese meditation music, forest ambience, ancient japan ambience, path of the bear, samurai walking with a black bear on a lantern path through an ancient cedar forest
+stillwave, kuma, bear, samurai and bear, samurai music, samurai meditation music, samurai relaxing music, japanese zen music, zen music, meditation music, focus music, deep focus music, sleep music, study music, relaxing music, shakuhachi flute music, koto music, japanese meditation music, forest sounds, night forest sounds, path of the bear, samurai walking with a black bear on a lantern path through an ancient cedar forest
 ```
 
 ## §11 — Pinned comment
