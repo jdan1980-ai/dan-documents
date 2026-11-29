@@ -31,6 +31,9 @@
 | ŌKAMI | scheduled 2026-11-24 (old candle loop, overlay, thumbnail, SEO); Short uploaded from the old frame | https://youtu.be/ujYOkplvF-k |
 | SHOGUN | scheduled 2026-11-26 (tiger + masked shogun, 4K code loop, Short B ready) | https://youtu.be/zH_eo09q7EA |
 | TAKA | uploaded: 4K loop, 10-track album (Content ID clean, MP3 parts), overlay 能ある鷹は爪を隠す, thumbnail, SEO, Short B | https://youtu.be/WxqidZzyv4M |
+| YUKI | scheduled 2026-12-04 | https://youtu.be/kLP3c5VMEb0 |
+| MICHI | scheduled 2026-12-07 | https://youtu.be/09s6xEuu3dQ |
+| KUMA | ready, to upload after MICHI (description links to MICHI) | — |
 
 Shorts ready: BUSHIDO, DOJO, RONIN, MUSHIN II, KATANA (plan: 2 a day, 5–6 h apart, never before their long-form). ŌKAMI Short: uploaded; its description now has the long-form link.
 

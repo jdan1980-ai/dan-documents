@@ -17,11 +17,11 @@ Title:
 ```
 He Walks Toward the Temple and Never Arrives
 ```
-Description (add the long-form link):
+Description:
 ```
 Michi (道), the path. For the samurai, the way was never about reaching the end: every step through the snow is the practice itself. The temple stays on the horizon, and that is the point.
 
-Full 2-hour samurai meditation music on the channel: [MICHI link]
+Full 2-hour samurai meditation music on the channel: https://youtu.be/09s6xEuu3dQ
 
 #shorts #michi #samurai #samuraimusic #zenmusic #winter
 ```
@@ -93,7 +93,7 @@ Use it for:
 (the cycle repeats until 2:00:00)
 
 More from StillWave Zen:
-YUKI — Samurai Meditation Music with Snowstorm Sounds: [YUKI link]
+YUKI — Samurai Meditation Music with Snowstorm Sounds: https://youtu.be/kLP3c5VMEb0
 TAKA — Samurai Meditation Music: https://youtu.be/WxqidZzyv4M
 SHOGUN — Samurai Meditation Music: https://youtu.be/zH_eo09q7EA
 MUSHIN — Japanese Zen Music for Deep Focus: https://youtu.be/CamT9sohYQM

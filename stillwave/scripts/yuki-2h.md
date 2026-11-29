@@ -98,11 +98,11 @@ Title:
 ```
 The Storm Will Pass. The Samurai Will Not Move.
 ```
-Description (add the long-form link):
+Description:
 ```
 Yuki (雪), snow. For the samurai, winter was the season of endurance: a lone figure in the wind, a temple gate with one warm lantern, and a mind that stays still while the storm moves around it.
 
-Full 2-hour samurai meditation music with snowstorm sounds on the channel: [YUKI link]
+Full 2-hour samurai meditation music with snowstorm sounds on the channel: https://youtu.be/kLP3c5VMEb0
 
 #shorts #yuki #samurai #winter #samuraimusic #zenmusic
 ```

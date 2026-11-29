@@ -49,7 +49,7 @@ Use it for:
 (the cycle repeats until 2:00:00)
 
 More from StillWave Zen:
-MICHI — Samurai Meditation Music for the Long Path: [MICHI link]
+MICHI — Samurai Meditation Music for the Long Path: https://youtu.be/09s6xEuu3dQ
 TAKA — Samurai Meditation Music: https://youtu.be/WxqidZzyv4M
 OKAMI — Samurai Music for Deep Focus, the Wolf Guardian: https://youtu.be/ujYOkplvF-k
 MUSHIN — Japanese Zen Music for Deep Focus: https://youtu.be/CamT9sohYQM
