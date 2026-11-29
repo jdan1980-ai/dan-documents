@@ -90,3 +90,27 @@ stillwave, yuki, snow, winter, samurai music, samurai meditation music, samurai 
 ```
 
 **Upload settings:** Not for kids · Playlists "Japanese Zen Music" + "Samurai Meditation Music — Japanese Zen for Focus & Sleep" · first publish Scheduled/Unlisted · end screen → MUSHIN. Publish after TAKA (1.12): the description links to TAKA.
+
+## Short (version B) — `assets/yuki-short-motion.py` (loop: `yuki-animate.py`, code blizzard), track yuki 1635769 (the one left out of the album)
+Source: the user's 9:16 frame `assets/yuki-916-source.jpg` (has the samurai, the gate and the moon; a vertical crop of the Flow clip would lose the gate). Blizzard in 3 depths + ground gusts + lantern + moon, no warping. Cover 雪 / YUKI over the dark sky · hook from the gate lantern to the samurai, "The storm will pass. / The samurai will not move." · 雪 emerges · "A calm mind / stays calm in any storm."
+
+Title:
+```
+The Storm Will Pass. The Samurai Will Not Move.
+```
+Description (add the long-form link):
+```
+Yuki (雪), snow. For the samurai, winter was the season of endurance: a lone figure in the wind, a temple gate with one warm lantern, and a mind that stays still while the storm moves around it.
+
+Full 2-hour samurai meditation music with snowstorm sounds on the channel: [YUKI link]
+
+#shorts #yuki #samurai #winter #samuraimusic #zenmusic
+```
+Tags:
+```
+yuki, snow, winter, snowstorm, blizzard, samurai in snow, winter samurai, samurai music, samurai meditation music, japanese zen music, meditation music, shorts
+```
+Pinned:
+```
+🌀 A calm mind stays calm in any storm. What storm are you standing in this week? Full 2 hours of YUKI on the channel 🌿
+```
