@@ -61,6 +61,8 @@ Musicful balance: 70 units (~2 more albums). Next album: decide after the 2026-1
 
 - **Questions get a direct answer (user, 2026-11-26):** when the user asks a question ("did you check X?"), answer it directly first (yes / no) and do not start checks, renders or other work on your own. Offer the check in one line and wait for the go-ahead.
 
+- **Music bank Content ID: clean (2026-11-29).** YUKI, MICHI and KUMA albums are final. The three check videos stay unlisted/private (or are deleted) so their music is not public twice.
+
 ## Open decisions
 - TV master: if the user approves ŌKAMI's on headphones, it becomes the standard for every album.
 - DOJO: keep, or re-upload with the TV master.

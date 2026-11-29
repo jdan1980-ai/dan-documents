@@ -15,4 +15,4 @@ Generation: helper session, branch `claude/music-bank-2026-11` (one folder per v
 
 Technical check (key by chroma, ebur128 LRA, 3-s RMS swell): **74 of 96 pass**. Compatible keys: D minor, G minor and their relative majors F / B♭. Rejected (off-key or swelling): kitsune 1635864 · koi 1635836, 1635837, 1635843 · kuma 1635807 · masamune 1635790, 1635793, 1635797 · ryu 1635776, 1635777, 1635781, 1635784, 1635785 (RYŪ only 5 good) · uma 1635816, 1635817 · yoroi 1635822, 1635823 · yuki 1635767, 1635771, 1635870, 1635871, 1635874. Rejected tracks may still serve as Short music.
 
-Content ID: all 96 in three unlisted check videos (`CHECK-TIMESTAMPS.txt` maps every time to a track id).
+Content ID: **clean (user, 2026-11-29: no claims on the three check videos)**. All 96 in three unlisted check videos (`CHECK-TIMESTAMPS.txt` maps every time to a track id).
