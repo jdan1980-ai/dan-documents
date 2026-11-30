@@ -52,6 +52,15 @@ The Short's cover (the frame picked on upload) must show **the scene with the sa
 
 **🇺🇦 RU:** На заставке Short — кадр со сценой и самураем, большой иероглиф и название латиницей, как у версии A. Голый иероглиф на тёмном фоне (заставка ŌKAMI B) привлекает меньше внимания. В каждом Short версии B: первые ~2 с — общий план со сценой и самураем, иероглиф + название крупно поверх (первый кадр = заставка), потом текст уходит и камера едет в хук + отдельный JPG обложки.
 
+## Cover layout standard (user, 2026-11-30, from the Shorts shelf)
+On the channel's Shorts shelf the cover is cropped top and bottom, and our covers were inconsistent: kanji at the very top got cut (雪, 鷹, 将軍, 熊), RAIJIN sat in the middle, MICHI low; KUMA was too dark. From now on every Short cover uses one fixed layout:
+- kanji + NAME + subtitle as one block, **centred, with the kanji's top at y ≈ 560 and the subtitle ending by y ≈ 1000** of 1080×1920 (the band the shelf always shows, clear of the Shorts UI);
+- the same sizes on every cover (kanji 260–280 px, NAME 88 px tracked, subtitle 36 px);
+- the same soft dark scrim behind the block; brighten the frame if it is darker than the others;
+- the hero (eyes, figure) stays visible above or below the block.
+
+**🇺🇦 RU:** На полке Shorts обложка обрезается сверху и снизу. Иероглиф у самого верха срезается, а блоки стояли кто где. Теперь у всех одинаково: иероглиф, название и подпись одним блоком по центру, верх иероглифа на y≈560, низ подписи к y≈1000, одни размеры, одно затемнение. Тёмный кадр подсветить.
+
 ## Feedback (user, 2026-11-20, MUSASHI)
 The ink-bleed transitions feel too abrupt. Next Shorts: make them softer and longer (~1.5–2 s, a wider soft edge, a lighter rim, or a slow cross-dissolve through the ink instead of a hard wipe).
 
