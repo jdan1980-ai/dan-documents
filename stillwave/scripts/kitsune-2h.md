@@ -1,12 +1,22 @@
 # KITSUNE 狐 — the samurai and the fox (2 Hours)
 
 ## Meta
-- **Status (2026-11-30):** frame and Flow clip chosen by the user (the clean-air frame, top-left variant; red fox; the user kept the first clip of the last prompt). Album built (bank kitsune, 9 tracks, Content ID clean), SEO written. Thumbnail, overlay and Short need the clip / frame file.
+- **Status (2026-11-30):** frame and Flow clip chosen by the user (the clean-air frame, top-left variant; red fox; the user kept the first clip of the last prompt). Album built (bank kitsune, 9 tracks, Content ID clean), SEO, thumbnail, overlay and Short done.
 - **Concept:** a samurai and a red fox walk side by side through an endless tunnel of red torii gates at night (Fushimi Inari), toward a tiny light at the end. The red fox (not white) follows the two fox breakouts of the niche (KITSUNEMICHI 279K — both show a red fox). The first frame had smoke at the lanterns, which the user rejected; regenerated with clear air.
 - **Lessons:** a white fox read as a husky/wolf; "waist-height" made it a dog — a fox must be named by its features (narrow muzzle, big pointed ears, thin legs, bushy white-tipped tail) and be knee-height. Flow slowed the camera ~2× in the second half of the first clip and the samurai drifted from the fox's pace — prompt now demands one speed from the first frame to the last and the same forward speed for both.
 
 ## §2 — Album (bank kitsune, 9 of 10; 1635864 left out)
 Loop 23:42.3 × 5.1 = exactly 2:00:00, seams 3 s, −15.5 LUFS, MP3 320 4 × 30:00.
+
+## §6a — Overlay
+**一路邁進** · *Ichiro maishin* · "Straight ahead on one path". `assets/kitsune-ichiro-maishin-overlay.png`, upper-left over the dark gates (`--kanji-size 84 --pitch 96 --dx -30 --dy -620 --scrim 170`), checked on frames 0 / 3 / 7 s of the user's Flow clip (its framing is closer than the still: the samurai's hat is near the text, but clear). A 7-glyph proverb (道は近きにあり) was tried first and ran into the hat. CapCut 0:03 → 0:14, fade 2/2.
+**🇺🇦 RU:** «Прямо вперёд по одному пути».
+
+## §5 — Thumbnail
+`assets/kitsune-compose-thumb-v2.py` → `assets/kitsune-2h-thumb-v2.jpg` from the user's 16:9 still (`assets/kitsune-2h-source.jpg`).
+
+## Short
+`assets/kitsune-short-motion.py` on `kitsune-animate.py` (code loop of the user's 9:16 still `assets/kitsune-916-source.jpg`: lanterns, end light, fox glow, fireflies; figures do not walk — the Flow clip could not hold both figures in a 9:16 crop). Track kitsune 1635864 (left out of the album).
 
 ## §7 — Title
 ```
