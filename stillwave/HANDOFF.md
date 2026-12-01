@@ -66,6 +66,8 @@ Musicful balance: 70 units (~2 more albums). Next album: decide after the 2026-1
 
 - **Music bank Content ID: clean (2026-11-29).** YUKI, MICHI and KUMA albums are final. The three check videos stay unlisted/private (or are deleted) so their music is not public twice.
 
+- **No recycled Shorts (user, 2026-12-01):** do not make second Shorts from existing loops or old frames — every Short gets new frames/content. Free Short days in December are filled with "Samurai Legends" (4 new stills each, facts checked on Wikipedia): Yasuke 3.12, 47 Ronin 4.12, Date Masamune 6.12, Hattori Hanzō 7.12, Uesugi Kenshin 9.12, Honda Tadakatsu 10.12, Sanada Yukimura 12.12, Hōjō Masako 13.12. Pilot: TOMOE (1.12); check its numbers on 8.12.
+
 ## Open decisions
 - TV master: if the user approves ŌKAMI's on headphones, it becomes the standard for every album.
 - DOJO: keep, or re-upload with the TV master.
