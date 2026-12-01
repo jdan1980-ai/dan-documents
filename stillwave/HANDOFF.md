@@ -34,6 +34,7 @@
 | YUKI | scheduled 2026-12-04 | https://youtu.be/kLP3c5VMEb0 |
 | MICHI | scheduled 2026-12-07 | https://youtu.be/09s6xEuu3dQ |
 | KUMA | ready, to upload after MICHI (description links to MICHI) | — |
+| UMA | album, overlay, SEO ready (`scripts/uma-2h.md`); Short clip pending | — |
 
 Shorts ready: BUSHIDO, DOJO, RONIN, MUSHIN II, KATANA (plan: 2 a day, 5–6 h apart, never before their long-form). ŌKAMI Short: uploaded; its description now has the long-form link.
 
