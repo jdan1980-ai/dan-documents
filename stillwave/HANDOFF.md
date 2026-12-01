@@ -59,6 +59,7 @@ Musicful balance: 70 units (~2 more albums). Next album: decide after the 2026-1
 - **Music style is locked (user, 2026-11-25):** keep the proven Musicful sound of DOJO / BUSHIDO / KATANA / SHOGUN (shakuhachi + koto + warm drone, no percussion, one quiet level). Viewers are leaving positive comments on the music. New prompts change only the scene sentence and mood, never the instruments. Every new track is still checked (key, loudness, no swells) and goes through Content ID. Music bank of 10 future themes: `stillwave/scripts/music-bank/`, branch `claude/music-bank-2026-11`.
 
 - **Order of work for animation (user, 2026-11-25):** first the user sends the final chosen image (file), THEN I write the Flow/animation prompt for that exact image — never in advance. Prompts written before the image is chosen do not match what the model drew and lead to paid re-generations.
+- **Prompt edits = always the full prompt (user, 2026-12-01):** never send a fix as a line "add this to the end" — always send the complete, ready-to-paste prompt with the fix already merged in. The user does not assemble prompts by hand.
 
 - **Album loop length (user, 2026-11-25):** aim for a ~30-minute loop per 2-hour video (≈4 repeats), so it does not get boring. With the music bank that means 9–10 good tracks per album; a theme with fewer good tracks borrows from another bank theme (same sound).
 
