@@ -67,3 +67,34 @@ stillwave, uma, samurai horse, black horse, samurai and horse, jinba ittai, samu
 ```
 
 **Upload settings:** Not for kids · Playlists "Japanese Zen Music" + "Samurai Meditation Music" · first publish Scheduled · end screen → MUSHIN.
+
+## §5 — Thumbnail
+`assets/uma-compose-thumb.py` → `assets/uma-2h-thumb.jpg` from the user's 16:9 still (`assets/uma-2h-source.jpg`): 馬 / UMA / SAMURAI MEDITATION MUSIC on the left over a dark scrim, the horse and samurai large in the centre.
+**🇺🇦** Обложка: 馬 / UMA слева на затемнении, конь и самурай крупно по центру.
+
+## Short
+`assets/uma-short-motion.py` on `assets/uma-animate.py` (code loop of the user's 9:16 still `assets/uma-916-source.jpg`: drifting fog, breathing sunrise glow, the horse's breath steam every 4 s, a few motes; figures do not walk). Cover beat per the standard block (kanji top y 560, subtitle ends ~1000); the cover frame is shifted down 300 px with mirrored fog on top so the block clears the heads. Track uma 1635811 from 0:40. Smoothness check: 0 frozen frames, CV 0.12–0.22.
+**🇺🇦** Шортс из вертикального кадра, оживлённого кодом: туман, свет, пар от дыхания коня. Фигуры не идут. Обложка по стандарту блока; кадр на обложке сдвинут вниз, чтобы иероглиф не закрывал головы.
+
+## Short copy
+Title:
+```
+For a Samurai, the Horse Was a Companion, Not a Tool
+```
+Description:
+```
+Uma (馬), the horse. For the samurai, the horse was a companion on the long road, and the old masters called the bond jinba ittai: horse and man as one. A samurai walks beside his black horse through the morning mist.
+
+Full 2-hour samurai meditation music on the channel: [UMA link]
+
+#shorts #uma #horse #samurai #samuraimusic #zenmusic
+```
+Tags:
+```
+uma, horse, black horse, samurai horse, samurai and horse, jinba ittai, samurai, samurai music, samurai meditation music, japanese zen music, meditation music, shorts
+```
+Pinned:
+```
+🌀 人馬一体 — horse and man as one. Full 2 hours of UMA here: [UMA link] 🌿
+```
+**Upload settings:** Related video → UMA long-form · Playlist "StillWave Shorts" · Not for kids.
