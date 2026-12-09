@@ -13,6 +13,8 @@ API (по документации treblo.com/developers/docs, найдено п
   python treblo_album.py --prompt-file prompt.txt --requests 1 --out treblo1/     # проба, 1 песня
   python treblo_album.py --prompt-file prompt.txt --requests 8 --out treblo1/     # альбом для проверки на заявки
   python treblo_album.py --ids <task_id>,<task_id> --out treblo1/                 # только скачать готовые
+По умолчанию всегда: --prompt-strength 4 и --negative-tags piano,melody,drums,percussion,beats,guitar,vocal
+(утверждено пользователем 09.12.2026; без --prompt-strength Treblo берёт 1 — минимум, промпт держится слабо).
 """
 import argparse
 import json
@@ -41,8 +43,19 @@ def call(method, path, body=None):
         return raw.strip().strip('"')
 
 
-def generate(prompt, instrumental=True):
-    body = {'prompt': prompt}
+# Значения по умолчанию утверждены пользователем 09.12.2026 (проба 2). Теги проверяются по словарю Treblo:
+# «lead» и «vocals» он не принимает (422) — вместо «vocals» «vocal», для «lead» замены нет.
+DEFAULT_PROMPT_STRENGTH = 4.0
+DEFAULT_NEGATIVE_TAGS = 'piano,melody,drums,percussion,beats,guitar,vocal'
+
+
+def generate(prompt, instrumental=True, prompt_strength=DEFAULT_PROMPT_STRENGTH, negative_tags=None):
+    body = {'prompt': prompt, 'prompt_strength': prompt_strength}
+    # правило API (422): больше 1.0 может быть только prompt_strength ИЛИ style_scale (по умолчанию 2.3)
+    if prompt_strength > 1.0:
+        body['style_scale'] = 1.0
+    if negative_tags:
+        body['negative_tags'] = negative_tags
     if instrumental:
         body['instrumental'] = True   # если API не знает это поле — вернёт ошибку, тогда убрать и писать «no vocals» в промпте
     d = call('POST', '/generations/v3', body)
@@ -102,13 +115,18 @@ def main():
     ap.add_argument('--ids', help='скачать готовые: task_id через запятую')
     ap.add_argument('--out', default='treblo_album')
     ap.add_argument('--with-vocals', action='store_true', help='не просить инструментал (по умолчанию — без вокала)')
+    ap.add_argument('--prompt-strength', type=float, default=DEFAULT_PROMPT_STRENGTH,
+                    help=f'сила следования промпту, 1–12 (по умолчанию {DEFAULT_PROMPT_STRENGTH:g}; у Treblo без неё — 1)')
+    ap.add_argument('--negative-tags', default=DEFAULT_NEGATIVE_TAGS,
+                    help=f'запрещённые теги через запятую (по умолчанию {DEFAULT_NEGATIVE_TAGS}); "" — без них')
     a = ap.parse_args()
+    neg = [t.strip() for t in a.negative_tags.split(',') if t.strip()]
     os.makedirs(a.out, exist_ok=True)
     ids = a.ids.split(',') if a.ids else []
     if not ids:
         prompt = open(a.prompt_file, encoding='utf-8').read().strip()
         for i in range(a.requests):
-            tid = generate(prompt, instrumental=not a.with_vocals)
+            tid = generate(prompt, instrumental=not a.with_vocals, prompt_strength=a.prompt_strength, negative_tags=neg)
             print(f'генерация {i + 1}/{a.requests}: {tid}')
             ids.append(tid)
         with open(os.path.join(a.out, 'treblo_ids.txt'), 'a') as f:
