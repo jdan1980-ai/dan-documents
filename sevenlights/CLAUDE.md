@@ -180,6 +180,17 @@ pwsh -File ..\make_long_track.ps1 -In "528 Hz Drift (4).mp3,Miracle Drift.mp3,Mi
 Старое видео 396 от 12.11 (заблокировано, ограниченный доступ) — удалить, чтобы не путать заявки.
 Видео 5 (963 Hz) и 6 (432 + 528, женская фигура) подготовлены, но не загружены.
 
+### Treblo API (пробуем с 09.12.2026) — `tools/treblo_album.py`
+
+Treblo = бывший Sonauto. Аккаунт пользователя: 30 бесплатных песен на сайте (есть ли бесплатные кредиты на API — не ясно).
+Хосты в сети среды «dan-documents» уже добавлены: treblo.com, www.treblo.com, api.treblo.com, api-stream.treblo.com.
+Сайт treblo.com из облака закрыт Cloudflare (403) — документацию читать через поиск, защиту не обходить.
+**Ключ:** пользователь сам добавляет его в настройках среды (название среды в заголовке чата → Edit → Network secrets):
+Host `api.treblo.com`, Header `Authorization`, Prefix `Bearer`, Value — ключ с treblo.com/developers. Подхватывается
+только в НОВОЙ сессии (в длинной сессии форма request_credential не сохраняется). Ключ в чат не просить.
+Дальше: `treblo_album.py --requests 1` (проба полей API) → 8 треков → `album_check.py` → `stress_check.py
+--label "TREBLO · ПРОВЕРКА 1 (длина)"` → пользователь грузит с «Доступ ограничен» → сравнить долю заявок с Musicful (~40%).
+
 ### Генератор на живых сэмплах (`tools/ambient_sampler.py`) — с 15.11.2026
 
 Старый синтезатор (`space_ambient_432.ps1`) пользователю не нравится по звуку («шляпа»). Новый собирает музыку из записей
