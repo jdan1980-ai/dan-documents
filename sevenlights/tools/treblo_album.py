@@ -46,7 +46,8 @@ def generate(prompt, instrumental=True):
     if instrumental:
         body['instrumental'] = True   # если API не знает это поле — вернёт ошибку, тогда убрать и писать «no vocals» в промпте
     d = call('POST', '/generations/v3', body)
-    tid = d.get('task_id') if isinstance(d, dict) else None
+    # проверено 09.12.2026: ответ {"task_ids": [...]} (по одному id на песню, num_songs по умолчанию 1)
+    tid = (d.get('task_ids') or [d.get('task_id')])[0] if isinstance(d, dict) else None
     if not tid:
         raise RuntimeError(f'generate: неожиданный ответ {d}')
     return tid
