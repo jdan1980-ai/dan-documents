@@ -1,6 +1,6 @@
 # MASAMUNE — The Moon of a Clear Heart (2H)
 
-- **Status (2026-12-12):** frame chosen (rider on the castle wall path toward a giant crescent moon, six kagaribi fires on the right; top-right variant of the second generation), Flow clip approved, user built the 2-hour video in CapCut, album delivered. Overlay done; thumbnail, SEO, Short: to do.
+- **Status (2026-12-12):** frame chosen (rider on the castle wall path toward a giant crescent moon, six kagaribi fires on the right; top-right variant of the second generation), Flow clip approved, user built the 2-hour video in CapCut, album delivered. Overlay, thumbnail, SEO, Short copy done; Short video waits for the 9:16 still.
 - **Concept:** Date Masamune, the "One-Eyed Dragon of Ōshū". His helmet carried a golden crescent; his death poem begins 曇りなき 心の月を ("the clear moon of the heart"). A lone rider in black armour with the golden crescent crest rides along the top of a castle wall toward a huge crescent moon, the two crescents on one line. Dragon / fusuma version rejected by the user (dragon used recently, fusuma panels drift in animation).
 - **Facts checked (Wikipedia EN/JA):** smallpox cost him the right eye as a child; black armour and gold crescent helmet; Odawara 1590 (hair tied with mizuhiki, ready to die); 1613 embassy to Rome. White death robes at Odawara and the golden cross are NOT confirmed — do not use.
 
@@ -35,3 +35,85 @@ Cycle 25:53.1 × 4.6 = exactly 2:00:00. −15.7 LUFS, LRA 6.6, peak −1.0 dBFS.
 - MASAMUNE: ryu 1635782, 1635783 (used above)
 - KOI: ryu 1635780, 1635779
 - YOROI: ryu 1635778 + yuki 1635769
+
+## §5 — Thumbnail
+`assets/masamune-compose-thumb-v2.py` → `assets/masamune-2h-thumb-v2.jpg` from frame 0 of the loop (`assets/masamune-2h-source.jpg`), cropped (330,10)-(1770,820) so the rider and moon read on a phone. v2 layout: white brush 政宗, tracked MASAMUNE, rule with circle, SAMURAI MEDITATION MUSIC. Needs `stillwave/assets/fonts/YujiBoku-Regular.ttf` (on the main StillWave branch).
+
+## §7 — Title
+```
+Samurai Meditation Music for Deep Focus — MASAMUNE | The One-Eyed Dragon (2 Hours)
+```
+
+## §8 — Description
+```
+Date Masamune (伊達政宗), the One-Eyed Dragon of Ōshū. As a child he lost the sight of his right eye to smallpox; as a lord he rode in black armour under a golden crescent moon. His last poem begins with "the clear moon of the heart". Here he rides alone along the top of a castle wall at night, past six quiet fires, toward a great crescent moon.
+
+Two hours of samurai meditation music for a long, calm night. A low shakuhachi flute, warm koto plucked one note at a time, a deep dark drone like slow breathing, and long silences between the phrases. No drums, no beats, nothing that rises or builds. One quiet level from the first minute to the last.
+
+Use it for:
+- deep focus, study and long work sessions
+- reading and quiet evening work
+- calm, clear thinking before a decision
+- falling asleep with a quiet, steady mind
+
+0:00 Riding Toward the Moon
+2:57 Six Fires on the Wall
+5:42 The Crescent on His Helmet
+8:42 Black Armor, Quiet Heart
+11:46 Night Over the Castle
+14:22 The One-Eyed Dragon Rests
+17:33 Hoofbeats on Frosted Stone
+20:34 A Clear Moon in the Heart
+23:06 Every Step Is the Path
+(the cycle repeats until 2:00:00)
+
+More from StillWave Zen:
+UMA — Samurai Meditation Music, the Black Horse in the Mist: https://youtu.be/lP3zSErfCuw
+KITSUNE — Samurai Meditation Music, Walking With the Fox: https://youtu.be/esV2qbkdG1c
+MICHI — Samurai Meditation Music for the Long Path: https://youtu.be/09s6xEuu3dQ
+MUSHIN — Japanese Zen Music for Deep Focus: https://youtu.be/CamT9sohYQM
+
+歩歩是道場 — hoho kore dōjō: every step is the path of practice.
+
+New Japanese Zen music every week. Subscribe if you want it in your feed.
+
+#samuraimusic #masamune #samuraimeditation #zenmusic #focusmusic
+```
+
+## §9 — Tags (23 tags, 407 chars)
+```
+stillwave, masamune, date masamune, one eyed dragon, dokuganryu, samurai music, samurai meditation music, samurai relaxing music, japanese zen music, zen music, meditation music, focus music, deep focus music, sleep music, study music, relaxing music, shakuhachi flute music, koto music, japanese meditation music, samurai on horseback, crescent moon, night ambience, samurai riding toward the moon at night
+```
+
+## §11 — Pinned comment
+```
+🌙 政宗 MASAMUNE — the One-Eyed Dragon rode under a golden crescent moon. 歩歩是道場: every step is the path of practice. 🍃 What is your path tonight? Subscribe for more Japanese zen focus sessions every week 🌿
+```
+
+**Upload settings:** Not for kids · Playlists "Japanese Zen Music" + "Samurai Meditation Music — Japanese Zen for Focus & Sleep" · Scheduled, after UMA (17.12) · end screen → MUSHIN. The UMA link in the description works only once UMA is public.
+
+## Short
+Needs the native 9:16 still (generated from the approved 16:9 as reference), then `masamune-short-motion.py` (version B: cover beat 政宗 + MASAMUNE, code loop of the 9:16 still — fires, sparks, stars; the rider does not move). Music: a rejected bank track (masamune 1635790 / 1635793 / 1635797). Publish the day after the long-form; Related video = MASAMUNE.
+
+## Short copy
+Title:
+```
+He Lost an Eye as a Child and Became the One-Eyed Dragon
+```
+Description:
+```
+Date Masamune (伊達政宗). Smallpox took the sight of his right eye when he was a child; he grew up to rule the north of Japan in black armour under a golden crescent moon, remembered as the One-Eyed Dragon. Here he rides alone toward the moon.
+
+Full 2-hour samurai meditation music on the channel: [MASAMUNE link]
+
+#shorts #masamune #samurai #samuraimusic #zenmusic
+```
+Tags:
+```
+masamune, date masamune, one eyed dragon, samurai, samurai history, samurai legend, samurai music, samurai meditation music, japanese zen music, crescent moon, shorts
+```
+Pinned:
+```
+🌙 政宗 — the One-Eyed Dragon. Full 2 hours of MASAMUNE here: [MASAMUNE link] 🌿
+```
+**Upload settings:** Related video → MASAMUNE long-form · Playlist "StillWave Shorts" · Not for kids.
