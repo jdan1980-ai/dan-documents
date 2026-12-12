@@ -95,14 +95,27 @@ stillwave, masamune, date masamune, one eyed dragon, dokuganryu, samurai music, 
 ## Short
 Needs the native 9:16 still (generated from the approved 16:9 as reference), then `masamune-short-motion.py` (version B: cover beat 政宗 + MASAMUNE, code loop of the 9:16 still — fires, sparks, stars; the rider does not move). Music: a rejected bank track (masamune 1635790 / 1635793 / 1635797). Publish the day after the long-form; Related video = MASAMUNE.
 
+**Legend Short script (approved 2026-12-12, ~23 s).** Rule (user): the kanji appears READY (≈0.5 s fade-in), never written stroke by stroke — saves seconds.
+
+| Time | On screen |
+|---|---|
+| 0–2 s | Cover: 政宗 / MASAMUNE |
+| 2–6 s | As a boy, smallpox took his right eye. |
+| 6–11 s | Legend says he had the eye cut out — so no enemy could ever seize it. |
+| 11–14 s | 独眼竜 appears whole + "Dokuganryū — the One-Eyed Dragon" |
+| 14–19 s | He ruled the north in black armour, under a golden moon. |
+| 19–23 s | Yet he asked every portrait to show him with two eyes. |
+
+Fact status: smallpox / right eye — confirmed (EN+JA Wikipedia). Cutting out the eye — told as a legend ("various theories" on EN Wikipedia). Two-eyed portrait by his will — EN Wikipedia, read only via a summary; re-check before publishing. Hook vs. TOMOE (11 views): MUSASHI (467) had a strong hook; this one is "cut out his own eye".
+
 ## Short copy
 Title:
 ```
-He Lost an Eye as a Child and Became the One-Eyed Dragon
+Legend Says He Cut Out His Own Eye — The One-Eyed Dragon
 ```
 Description:
 ```
-Date Masamune (伊達政宗). Smallpox took the sight of his right eye when he was a child; he grew up to rule the north of Japan in black armour under a golden crescent moon, remembered as the One-Eyed Dragon. Here he rides alone toward the moon.
+Date Masamune (伊達政宗). Smallpox took the sight of his right eye when he was a child. Legend says he had the eye cut out so that no enemy could ever seize it. He grew up to rule the north of Japan in black armour under a golden crescent moon, remembered as Dokuganryū, the One-Eyed Dragon.
 
 Full 2-hour samurai meditation music on the channel: [MASAMUNE link]
 
