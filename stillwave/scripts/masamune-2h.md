@@ -95,16 +95,16 @@ stillwave, masamune, date masamune, one eyed dragon, dokuganryu, samurai music, 
 ## Short
 Needs the native 9:16 still (generated from the approved 16:9 as reference), then `masamune-short-motion.py` (version B: cover beat 政宗 + MASAMUNE, code loop of the 9:16 still — fires, sparks, stars; the rider does not move). Music: a rejected bank track (masamune 1635790 / 1635793 / 1635797). Publish the day after the long-form; Related video = MASAMUNE.
 
-**Legend Short script (approved 2026-12-12, ~23 s).** Rule (user): the kanji appears READY (≈0.5 s fade-in), never written stroke by stroke — saves seconds.
+**Legend Short script (approved 2026-12-12, 30 s).** Rules (user): the kanji appears READY, never written stroke by stroke; Shorts stay at ~30 s, never shorter — the saved time goes into soft transitions: every text fades in ≈1 s, holds, fades out ≈1 s before the next.
 
-| Time | On screen |
-|---|---|
-| 0–2 s | Cover: 政宗 / MASAMUNE |
-| 2–6 s | As a boy, smallpox took his right eye. |
-| 6–11 s | Legend says he had the eye cut out — so no enemy could ever seize it. |
-| 11–14 s | 独眼竜 appears whole + "Dokuganryū — the One-Eyed Dragon" |
-| 14–19 s | He ruled the north in black armour, under a golden moon. |
-| 19–23 s | Yet he asked every portrait to show him with two eyes. |
+| Time | On screen | Transitions |
+|---|---|---|
+| 0–2.5 s | Cover: 政宗 / MASAMUNE | fades out 1 s |
+| 2.5–7.5 s | As a boy, smallpox took his right eye. | in 1 s, out 1 s |
+| 7.5–13.5 s | Legend says he had the eye cut out — so no enemy could ever seize it. | in 1 s, out 1 s (longest line) |
+| 13.5–18.5 s | 独眼竜 appears whole + "Dokuganryū — the One-Eyed Dragon" | kanji in 1.2 s, gloss 0.5 s later |
+| 18.5–24 s | He ruled the north in black armour, under a golden moon. | in 1 s, out 1 s |
+| 24–30 s | Yet he asked every portrait to show him with two eyes. | fades out by the end; the rider and moon stay |
 
 Fact status: smallpox / right eye — confirmed (EN+JA Wikipedia). Cutting out the eye — told as a legend ("various theories" on EN Wikipedia). Two-eyed portrait by his will — EN Wikipedia, read only via a summary; re-check before publishing. Hook vs. TOMOE (11 views): MUSASHI (467) had a strong hook; this one is "cut out his own eye".
 
