@@ -1,6 +1,6 @@
 # MASAMUNE — The Moon of a Clear Heart (2H)
 
-- **Status (2026-12-12):** frame chosen (rider on the castle wall path toward a giant crescent moon, six kagaribi fires on the right; top-right variant of the second generation), Flow clip approved, user built the 2-hour video in CapCut, album delivered. Overlay, thumbnail, SEO, Short copy done; Short video waits for the 9:16 still.
+- **Status (2026-12-12):** frame chosen (rider on the castle wall path toward a giant crescent moon, six kagaribi fires on the right; top-right variant of the second generation), Flow clip approved, user built the 2-hour video in CapCut, album delivered. Overlay, thumbnail, SEO, Short (video + copy) done.
 - **Concept:** Date Masamune, the "One-Eyed Dragon of Ōshū". His helmet carried a golden crescent; his death poem begins 曇りなき 心の月を ("the clear moon of the heart"). A lone rider in black armour with the golden crescent crest rides along the top of a castle wall toward a huge crescent moon, the two crescents on one line. Dragon / fusuma version rejected by the user (dragon used recently, fusuma panels drift in animation).
 - **Facts checked (Wikipedia EN/JA):** smallpox cost him the right eye as a child; black armour and gold crescent helmet; Odawara 1590 (hair tied with mizuhiki, ready to die); 1613 embassy to Rome. White death robes at Odawara and the golden cross are NOT confirmed — do not use.
 
@@ -93,7 +93,7 @@ stillwave, masamune, date masamune, one eyed dragon, dokuganryu, samurai music, 
 **Upload settings:** Not for kids · Playlists "Japanese Zen Music" + "Samurai Meditation Music — Japanese Zen for Focus & Sleep" · Scheduled, after UMA (17.12) · end screen → MUSHIN. The UMA link in the description works only once UMA is public.
 
 ## Short
-Needs the native 9:16 still (generated from the approved 16:9 as reference), then `masamune-short-motion.py` (version B: cover beat 政宗 + MASAMUNE, code loop of the 9:16 still — fires, sparks, stars; the rider does not move). Music: a rejected bank track (masamune 1635790 / 1635793 / 1635797). Publish the day after the long-form; Related video = MASAMUNE.
+Built: `assets/masamune-short-motion.py` on the user's 9:16 still (`assets/masamune-916-source.jpg`, 1116×2000 — the chat-compressed copy; re-render from the 2K original if it arrives as a file). Code animation: each fire flickers on its own rhythm with a breathing light pool, sparks rise from the near fire, stars twinkle, the moon glows softly, slow 4.5% push-in; the rider does not move. Cover at 0–2.5 s in the fixed layout (政宗 270 px top y 560, MASAMUNE 88 px, THE ONE-EYED DRAGON 36 px, scrim); legend lines in a left column over the dark valley (safe zone x 70–460, y ≈ 700–1400), 独眼竜 vertical. Music: masamune 1635790 (rejected from the album) from 0:40, −13 LUFS. Cover JPG `assets/masamune-short-cover.jpg` (= frame 1). A first try painted out the moon's faint dark disc and left a visible box around the moon — dropped. Render ~9 min. Publish the day after the long-form; Related video = MASAMUNE.
 
 **Legend Short script (approved 2026-12-12, 30 s).** Rules (user): the kanji appears READY, never written stroke by stroke; Shorts stay at ~30 s, never shorter — the saved time goes into soft transitions: every text fades in ≈1 s, holds, fades out ≈1 s before the next.
 
