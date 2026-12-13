@@ -96,3 +96,6 @@ v5 mask found the dog only by colour; its white legs looked like snow, so frame 
 
 ### v7 fix — "shadow" trailing the dog (2026-12-13) ← CURRENT
 The dog's trot does not repeat on the samurai's 33-frame cycle (dog seam diff 10.4 vs step 4.4 at any loop length), so the linear morph blended two leg positions → a see-through double of legs/tail that trailed the dog. `inu_loop4.py`: same flow warp, but no double exposure — A-warped switches to B-warped over the middle 20 % of the seam only. Checked frame by frame: four legs, no transparent copy. Pipeline: `inu_loop4.py V unit5.mp4 198 238 8` → `inu_cleanplate2.py` → `inu-snow-overlay.py … 9.625`.
+
+### v8 (2026-12-13) ← CURRENT
+The "shadow" behind the dog = the seam frames lost ~50 % sharpness in the warp (smear). `inu_loop5.py`: cubic warp + sharpness of each seam frame restored to its neighbours. `loop_qa.py`: v7 FAIL (0.49 / 0.56), v8 PASS (0.92 / 0.95). Pipeline: `inu_loop5.py V unit6.mp4 198 238 8` → `inu_cleanplate2.py` → `loop_qa.py unit6c.mp4 8` → `inu-snow-overlay.py … 9.625`.

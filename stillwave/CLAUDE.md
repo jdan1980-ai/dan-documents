@@ -142,6 +142,13 @@ Claude checks every point itself (measure the pixels, don't eyeball the preview)
 7. Exactly two swords, thrust through the obi at the left hip, angled back.
 8. **Clean downloaded file only, never a screenshot.** Start frame only — never the same first + last frame (figures then stand still).
 
+### Loop QA — mandatory before sending ANY loop preview to the user
+
+Run `python3 -I stillwave/assets/inu-tools/loop_qa.py <unit.mp4> <morph_frames>` on the loop unit. Send only on `RESULT PASS`. It checks, per region (each subject separately, the ground ring around the feet, the sky):
+- seam step vs that region's own normal frame step (catches jumps, hopping, ground pulled along)
+- sharpness of the seam frames vs the softest real frames (catches double exposure, smear, "shadow" trails)
+Then also look myself at a contrast-boosted contact sheet of every seam frame per subject (extra/frozen limbs, face/mouth state change, mask edges). Every defect the user had to point out on INU (hop, ground drag, frozen paw, trailing shadow) is now one of these checks; add a new check whenever a new kind of defect slips through.
+
 ### Shorts pipeline (unchanged)
 
 | Stage | Tool |
