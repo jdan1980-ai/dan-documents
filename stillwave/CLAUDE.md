@@ -129,6 +129,19 @@ For specific length use `-t 7200` (2H), `-t 10800` (3H), `-t 28800` (8H).
 - **Loop must be perfectly seamless** — last frame matches first frame. The looped audio is 2–3 hours long, so any seam shows up 900+ times. Pick repeating cycles for typewriter screen text and rain to ensure clean loop join.
 - **Subtle, not dramatic** — viewers leave this on for hours. Distracting motion = swipe-away.
 
+### Walking-shot start frame — checklist BEFORE approving a still for Flow / any video model
+
+Claude checks every point itself (measure the pixels, don't eyeball the preview) and rejects the still if one fails. Learned the hard way on INU (5 failed generations):
+
+1. **Walker exactly on the vertical centre line** of the frame, seen straight from behind. Off-centre walker → the model walks him diagonally.
+2. **Goal (gate / temple / moon) on the same centre line, far on the horizon**, small enough not to grow during an 8-s push-in.
+3. **Nothing near the camera** (statues, steps, trees, edges of a path) — anything close slides out of frame and breaks the loop. Foreground = empty, repeating ground (snowfield, path).
+4. **Straight footprint line from bottom centre to the feet** — tells the model the direction.
+5. **Figures ≤ ¼ of frame height**, with room on every side.
+6. **Storm / smoke / fire already at full strength** in the still.
+7. Exactly two swords, thrust through the obi at the left hip, angled back.
+8. **Clean downloaded file only, never a screenshot.** Start frame only — never the same first + last frame (figures then stand still).
+
 ### Shorts pipeline (unchanged)
 
 | Stage | Tool |
