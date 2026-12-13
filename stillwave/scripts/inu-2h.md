@@ -52,3 +52,16 @@ Flow failed 4 times on this concept (unloopable staircase, diagonal walk + buggy
 
 Run: `python3 -I stillwave/assets/inu-animate.py stillwave/assets/inu-2h-source-video.jpg out.mp4 <seconds> 10`
 Seam check: frame 239→240 step 0.87 vs normal 0.5–1.06 → invisible.
+
+## Walking loop — FINAL (2026-12-13)
+
+Still: samurai exactly centred (x 1003/1000), torii above him (x 1001). Generated in **Omni Flash**, start frame only (prompt = the short "Animate this exact image…" one in chat).
+Clip: walking straight, swords stable, but the camera **pushes in** (figure and torii both grow ~22% in 10 s).
+
+Fix (`stillwave/assets/inu-tools/`):
+1. `inu_track.py` — per-frame samurai height → smooth quadratic fit
+2. `inu_stab2.py` — undo the push-in: scale each frame about the vanishing point (960, 320) so the figure keeps one size; torii stays put
+3. `inu_loop.py` — loop frames 136→239, 24-frame optical-flow morph at the seam → 80-frame unit (3.33 s)
+4. `inu-snow-overlay.py` — 3 units (10 s) + code blizzard streaks + ground drift, exact 10-s loop
+
+Seam steps 2.36–2.45 vs normal 2.06 → invisible. 1-min preview sent to the user.
