@@ -13,3 +13,11 @@
 
 ## §3 — 16:9 prompt (v2)
 See chat 2026-12-13 (copied below once the still is approved).
+
+## §3b — Chosen still (2026-12-13)
+`assets/inu-2h-source.jpg` (2000×1116): variant v4, bottom-right — steps run to the camera, the pair mid-flight on the right, temple at the top of the stair, calm snowy slope on the left third (text space), storm streaks across the frame. Risks: figures still large (~half the frame height) and close to the right edge; the temple is not on a far horizon, so it may grow a little during a forward-tracking clip — check the loop seam.
+
+## §4 — Flow prompt (v1)
+```
+Animate this exact image as one continuous, slow, cinematic tracking shot. The snowstorm is already at full strength in the very first frame and stays exactly the same until the last frame: the same dense snow streaks blow across the whole frame from left to right at the same speed, the same gusts lift snow off the cedar branches, nothing builds up and nothing calms down. The camera glides slowly and smoothly up the stone staircase directly behind the samurai and the dog, at exactly their climbing speed, so the samurai and the dog stay the same size and in the same place in the frame from the first frame to the last. The samurai climbs one step after another at a slow, steady, even pace, leaning into the wind; his long dark scarf, his wide sleeves and his hakama keep blowing to the left in the wind the whole time. The Akita climbs beside him on his right at the same pace, step by step, its curled tail steady over its back, snow on its red-fawn fur. The snow-covered steps and the stone Jizo statues with red bibs pass slowly by on both sides as the camera moves up. The temple at the top of the stairs stays far ahead, its warm amber lanterns glowing softly and steadily. The cedar trunks stand still. One single speed from the first frame to the last, steady and unhurried. The lighting, colours and brightness stay exactly as in the image: white snow, dark cedars, charcoal robes, red bibs, red-fawn dog, warm amber temple light.
+```
