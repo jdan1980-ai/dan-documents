@@ -65,3 +65,11 @@ Fix (`stillwave/assets/inu-tools/`):
 4. `inu-snow-overlay.py` — 3 units (10 s) + code blizzard streaks + ground drift, exact 10-s loop
 
 Seam steps 2.36–2.45 vs normal 2.06 → invisible. 1-min preview sent to the user.
+
+## Walking loop v2 — toward the camera (2026-12-13) ← CURRENT
+
+User rejected the torii version: walking toward a gate that never gets closer reads as a treadmill. New rule: **no goal / landmark in a walking loop** — endless field only.
+Still `assets/inu-2h-source-front.jpg` (samurai centred x≈1010, face hidden by kasa + scarf, two swords, empty field). Omni Flash, start frame only.
+Clip: push-in during the first ~4 s (figure 560→670 px), then almost stable. Loop built from the **second half only**:
+`S0=100 inu_track2.py` → `TRK=… VY=240 inu_loop3.py V unit.mp4 114 236 24` (99-frame unit, 4.1 s) → `inu-snow-overlay.py unit.mp4 out.mp4 60 8.25` (2 units).
+Seam steps 1.60–1.64 vs median 1.61 → invisible.
