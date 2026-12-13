@@ -94,23 +94,15 @@ stillwave, masamune, date masamune, one eyed dragon, dokuganryu, samurai music, 
 
 ## §12 — Translations (YouTube Studio → Subtitles → Title & description)
 
-> Rules and keyword bank: `../localization.md`. Long-form only. Description = hook + music + use + phrase + CTA + 2 local + 2 English hashtags (no tracklist).
+> One block per language: title, then description, each in its own copy box. Rules: `../localization.md`. Long-form only.
 
-| Lang | Title |
-|------|-------|
-| ja | 侍の瞑想BGM 伊達政宗 — 独眼竜、月へ向かう夜\|集中・作業用BGM 2時間 |
-| es | Música Samurái para Concentrarse — MASAMUNE \| El Dragón de un Solo Ojo (2 Horas) |
-| pt-BR | Música Samurai para Concentração — MASAMUNE \| O Dragão de Um Olho Só (2 Horas) |
-| ko | 사무라이 명상 음악 — 다테 마사무네(MASAMUNE) \| 외눈의 용 · 집중 음악 2시간 |
-| de | Samurai-Musik zur Konzentration — MASAMUNE \| Der Einäugige Drache (2 Std.) |
-| fr | Musique Samouraï pour se Concentrer — MASAMUNE \| Le Dragon Borgne (2H) |
-| ru | Музыка самураев для концентрации — MASAMUNE \| Одноглазый дракон (2 часа) |
-| id | Musik Samurai untuk Fokus — MASAMUNE \| Naga Bermata Satu (2 Jam) |
-
-**Descriptions:**
-
+### 🇯🇵 Japanese (ja)
+Title:
 ```
-[ja]
+侍の瞑想BGM 伊達政宗 — 独眼竜、月へ向かう夜|集中・作業用BGM 2時間
+```
+Description:
+```
 伊達政宗、奥州の独眼竜。幼いころ疱瘡で右目の光を失い、のちに黒い甲冑と金の三日月の兜で知られる武将となりました。夜の城壁の上、静かな六つのかがり火のそばを、ひとり月へ向かって馬を進めます。
 
 尺八、琴、深く低いドローンだけの、静かな侍の音楽を2時間。太鼓も盛り上がりもありません。
@@ -122,8 +114,15 @@ stillwave, masamune, date masamune, one eyed dragon, dokuganryu, samurai music, 
 毎週新しい和の禅音楽を公開しています。チャンネル登録で見逃さずに。
 
 #作業用BGM #睡眠用BGM #samuraimusic #zenmusic
+```
 
-[es]
+### 🇪🇸 Spanish (es)
+Title:
+```
+Música Samurái para Concentrarse — MASAMUNE | El Dragón de un Solo Ojo (2 Horas)
+```
+Description:
+```
 Date Masamune, el Dragón de un Solo Ojo. De niño perdió la vista del ojo derecho por la viruela; como señor, cabalgaba con armadura negra bajo una media luna dorada. Aquí cabalga solo de noche por lo alto de la muralla de un castillo, junto a seis fuegos tranquilos, hacia la luna.
 
 Dos horas de música samurái tranquila: flauta shakuhachi, koto y un bordón grave y profundo. Sin tambores, nada que crezca.
@@ -135,8 +134,15 @@ Para concentrarte, estudiar, leer o dormir.
 Música zen japonesa nueva cada semana. Suscríbete para no perderte nada.
 
 #musicaparaconcentrarse #musicaparaestudiar #samuraimusic #zenmusic
+```
 
-[pt-BR]
+### 🇧🇷 Portuguese (pt-BR)
+Title:
+```
+Música Samurai para Concentração — MASAMUNE | O Dragão de Um Olho Só (2 Horas)
+```
+Description:
+```
 Date Masamune, o Dragão de Um Olho Só. Quando criança, perdeu a visão do olho direito por causa da varíola; como senhor, cavalgava de armadura negra sob uma lua crescente dourada. Aqui ele cavalga sozinho à noite no alto da muralha de um castelo, passando por seis fogueiras tranquilas, rumo à lua.
 
 Duas horas de música samurai tranquila: flauta shakuhachi, koto e um bordão grave e profundo. Sem tambores, nada que cresça.
@@ -148,8 +154,15 @@ Para focar, estudar, ler ou dormir.
 Música zen japonesa nova toda semana. Inscreva-se para não perder nada.
 
 #musicaparaestudar #musicaparaconcentracao #samuraimusic #zenmusic
+```
 
-[ko]
+### 🇰🇷 Korean (ko)
+Title:
+```
+사무라이 명상 음악 — 다테 마사무네(MASAMUNE) | 외눈의 용 · 집중 음악 2시간
+```
+Description:
+```
 다테 마사무네, 오슈의 외눈의 용. 어린 시절 천연두로 오른쪽 눈의 시력을 잃었고, 훗날 검은 갑옷과 황금 초승달 투구로 이름을 떨친 영주가 되었습니다. 밤의 성벽 위, 고요한 여섯 개의 화톳불 곁을 지나 홀로 달을 향해 말을 몹니다.
 
 샤쿠하치, 고토, 깊고 낮은 드론으로만 이루어진 조용한 사무라이 음악 2시간. 북소리도, 고조되는 부분도 없습니다.
@@ -161,8 +174,15 @@ Música zen japonesa nova toda semana. Inscreva-se para não perder nada.
 매주 새로운 일본 젠 음악이 올라옵니다. 구독하고 놓치지 마세요.
 
 #공부할때듣는음악 #집중음악 #samuraimusic #zenmusic
+```
 
-[de]
+### 🇩🇪 German (de)
+Title:
+```
+Samurai-Musik zur Konzentration — MASAMUNE | Der Einäugige Drache (2 Std.)
+```
+Description:
+```
 Date Masamune, der Einäugige Drache. Als Kind verlor er durch die Pocken das Augenlicht seines rechten Auges; als Fürst ritt er in schwarzer Rüstung unter einer goldenen Mondsichel. Hier reitet er nachts allein über eine Burgmauer, vorbei an sechs ruhigen Feuern, dem Mond entgegen.
 
 Zwei Stunden ruhige Samurai-Musik: Shakuhachi-Flöte, Koto und ein tiefer, dunkler Bordun. Keine Trommeln, nichts, was sich steigert.
@@ -174,8 +194,15 @@ Zum Konzentrieren, Lernen, Lesen oder Einschlafen.
 Jede Woche neue japanische Zen-Musik. Abonniere den Kanal, um nichts zu verpassen.
 
 #musikzumlernen #konzentrationsmusik #samuraimusic #zenmusic
+```
 
-[fr]
+### 🇫🇷 French (fr)
+Title:
+```
+Musique Samouraï pour se Concentrer — MASAMUNE | Le Dragon Borgne (2H)
+```
+Description:
+```
 Date Masamune, le Dragon Borgne. Enfant, il perdit la vue de l'œil droit à cause de la variole ; seigneur, il chevauchait en armure noire sous un croissant de lune doré. Ici, il chevauche seul la nuit au sommet du rempart d'un château, près de six feux paisibles, vers la lune.
 
 Deux heures de musique samouraï apaisante : flûte shakuhachi, koto et un bourdon grave et profond. Pas de tambours, rien qui monte.
@@ -187,8 +214,15 @@ Pour se concentrer, étudier, lire ou s'endormir.
 De la nouvelle musique zen japonaise chaque semaine. Abonnez-vous pour ne rien manquer.
 
 #musiquepourtravailler #musiqueconcentration #samuraimusic #zenmusic
+```
 
-[ru]
+### 🇷🇺 Russian (ru)
+Title:
+```
+Музыка самураев для концентрации — MASAMUNE | Одноглазый дракон (2 часа)
+```
+Description:
+```
 Датэ Масамунэ, Одноглазый дракон. В детстве он ослеп на правый глаз после оспы, а став правителем, ездил в чёрных доспехах под золотым полумесяцем. Здесь он ночью в одиночестве едет по крепостной стене, мимо шести тихих костров, навстречу луне.
 
 Два часа спокойной самурайской музыки: флейта сякухати, кото и глубокий низкий бурдон. Без барабанов и нарастаний.
@@ -200,8 +234,15 @@ De la nouvelle musique zen japonaise chaque semaine. Abonnez-vous pour ne rien m
 Новая японская дзен-музыка каждую неделю. Подписывайтесь, чтобы ничего не пропустить.
 
 #музыкадляконцентрации #музыкадляучебы #samuraimusic #zenmusic
+```
 
-[id]
+### 🇮🇩 Indonesian (id)
+Title:
+```
+Musik Samurai untuk Fokus — MASAMUNE | Naga Bermata Satu (2 Jam)
+```
+Description:
+```
 Date Masamune, Naga Bermata Satu. Saat kecil ia kehilangan penglihatan mata kanannya karena cacar; sebagai penguasa, ia berkuda dengan zirah hitam di bawah bulan sabit emas. Di sini ia berkuda sendirian di atas tembok kastel pada malam hari, melewati enam api yang tenang, menuju bulan.
 
 Dua jam musik samurai yang tenang: seruling shakuhachi, koto, dan dengung rendah yang dalam. Tanpa drum, tanpa klimaks.
