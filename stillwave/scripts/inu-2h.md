@@ -41,3 +41,14 @@ Animate this exact image as one continuous, slow, cinematic tracking shot. From 
 ## Two stills (2026-12-13)
 - **Thumbnail:** `assets/inu-2h-source.jpg` — clean empty left side for the kanji block.
 - **Video (Flow start frame):** `assets/inu-2h-source-video.jpg` — same scene plus a distant dark cedar forest and a lone twisted pine on the far-left horizon (balances the right-heavy frame; far away, so it does not break the loop), storm streaks over the whole frame. Flow prompt: §4 (snowfield).
+
+## Final animation decision (2026-12-13) — code, not Flow
+
+Flow failed 4 times on this concept (unloopable staircase, diagonal walk + buggy swords, screenshot start frame). Decision: **no more Flow for INU**. The still `assets/inu-2h-source-video.jpg` is animated by `assets/inu-animate.py`:
+- 3 layers of white blizzard streaks, each flake wraps an integer number of times per 10 s → mathematically exact loop
+- white ground-drift wisps scrolling one full width per loop on the snowfield
+- faint haze breathing
+- figures stay still (no walking)
+
+Run: `python3 -I stillwave/assets/inu-animate.py stillwave/assets/inu-2h-source-video.jpg out.mp4 <seconds> 10`
+Seam check: frame 239→240 step 0.87 vs normal 0.5–1.06 → invisible.
