@@ -85,3 +85,8 @@ v3 seam matched only one frame; the gait phase differed across the 16-frame morp
 Gait cycle = ~33 frames (hat bob period ~16 frames per step). Final: L = 33 (one full gait cycle), N = 8, frames 198→238 (mouth open throughout).
 `TRK=track80.npz VY=240 inu_loop3.py V unit4.mp4 198 238 8` → `inu-snow-overlay.py unit4.mp4 out.mp4 <sec> 9.625` (7 units).
 Figure-region seam step 4.13 vs median 4.45 → the step flows straight through the seam.
+
+### v5 fix — ground "pulled along" at the seam (2026-12-13) ← CURRENT
+The 8-frame morph also warped the snow under the figures back to its start position → the ground seemed to follow them.
+Fix `inu_cleanplate.py unit4.mp4 unit4c.mp4`: per-frame mask of the figures (dark samurai + warm dog/hat, big blobs only, dilated 41 px + 30 px down for shadows/kicked snow), clean plate = frame 0 with the union of masks inpainted, each frame = figures (feathered 12 px) over the **static** plate. Ground outside the figures changes 0.000 between frames. Then `inu-snow-overlay.py unit4c.mp4 out.mp4 <sec> 9.625`.
+Figure seam 3.32 vs median 3.51.
