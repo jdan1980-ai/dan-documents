@@ -37,7 +37,7 @@ Cycle 25:53.1 × 4.6 = exactly 2:00:00. −15.7 LUFS, LRA 6.6, peak −1.0 dBFS.
 - YOROI: ryu 1635778 + yuki 1635769
 
 ## §5 — Thumbnail
-`assets/masamune-compose-thumb-v2.py` → `assets/masamune-2h-thumb-v2.jpg` from frame 0 of the loop (`assets/masamune-2h-source.jpg`), cropped (330,10)-(1770,820) so the rider and moon read on a phone. v2 layout: white brush 政宗, tracked MASAMUNE, rule with circle, SAMURAI MEDITATION MUSIC. Needs `stillwave/assets/fonts/YujiBoku-Regular.ttf` (on the main StillWave branch).
+`assets/masamune-compose-thumb-v2.py` → `assets/masamune-2h-thumb-v2.jpg` from frame 0 of the loop (`assets/masamune-2h-source.jpg`), cropped (60,24)-(1820,1014): a slight zoom that keeps the whole horse and the moon (the first crop, (330,10)-(1770,820), cut the horse in half — rejected by the user). v2 layout: white brush 政宗, tracked MASAMUNE, rule with circle, SAMURAI MEDITATION MUSIC. Needs `stillwave/assets/fonts/YujiBoku-Regular.ttf` (on the main StillWave branch).
 
 ## §7 — Title
 ```

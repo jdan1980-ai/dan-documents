@@ -16,7 +16,7 @@ SERIF = "/usr/share/fonts/truetype/liberation/LiberationSerif-Regular.ttf"
 W, H = 1280, 720
 WHITE, CREAM = (250, 247, 240, 255), (232, 222, 200, 255)
 
-img = Image.open(SRC).convert("RGB").crop((330, 10, 1770, 820)).resize((W, H), Image.LANCZOS)  # zoom: rider and moon larger
+img = Image.open(SRC).convert("RGB").crop((60, 24, 1820, 1014)).resize((W, H), Image.LANCZOS)  # slight zoom: whole horse and moon in frame
 img = ImageEnhance.Contrast(img).enhance(1.12)
 img = ImageEnhance.Brightness(img).enhance(1.05)
 
