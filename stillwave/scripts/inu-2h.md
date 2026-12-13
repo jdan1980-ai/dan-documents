@@ -93,3 +93,6 @@ Figure seam 3.32 vs median 3.51.
 
 ### v6 fix — dog's white legs (2026-12-13) ← CURRENT
 v5 mask found the dog only by colour; its white legs looked like snow, so frame 0's legs stayed in the plate (a frozen extra paw) and the real legs were cut. `inu_cleanplate2.py`: the dog's warm body blob → its whole box down to the ground is masked. Checked with contrast boost: four legs, no frozen paw, no plate seam.
+
+### v7 fix — "shadow" trailing the dog (2026-12-13) ← CURRENT
+The dog's trot does not repeat on the samurai's 33-frame cycle (dog seam diff 10.4 vs step 4.4 at any loop length), so the linear morph blended two leg positions → a see-through double of legs/tail that trailed the dog. `inu_loop4.py`: same flow warp, but no double exposure — A-warped switches to B-warped over the middle 20 % of the seam only. Checked frame by frame: four legs, no transparent copy. Pipeline: `inu_loop4.py V unit5.mp4 198 238 8` → `inu_cleanplate2.py` → `inu-snow-overlay.py … 9.625`.
