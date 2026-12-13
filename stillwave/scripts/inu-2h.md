@@ -79,3 +79,9 @@ The dog's mouth is closed in source frames 80–160 and open (panting) from ~172
 Final loop: frames 171→234 (open mouth), 16-frame morph → 48-frame unit (2 s); blizzard overlay over 5 units = exact 10-s loop.
 `S0=80 inu_track2.py V track80.npz` → `TRK=track80.npz VY=240 inu_loop3.py V unit3.mp4 171 234 16` → `inu-snow-overlay.py unit3.mp4 out.mp4 <sec> 10`.
 Seams 1.78–1.87 vs median 1.63.
+
+### v4 fix — "hopping" (2026-12-13) ← CURRENT
+v3 seam matched only one frame; the gait phase differed across the 16-frame morph, legs blended and the samurai looked like he hopped. **Rule: match the whole seam window, not one frame** — search loop length L and start s so that frames t and t+L match for every frame of the morph window, on the figure region.
+Gait cycle = ~33 frames (hat bob period ~16 frames per step). Final: L = 33 (one full gait cycle), N = 8, frames 198→238 (mouth open throughout).
+`TRK=track80.npz VY=240 inu_loop3.py V unit4.mp4 198 238 8` → `inu-snow-overlay.py unit4.mp4 out.mp4 <sec> 9.625` (7 units).
+Figure-region seam step 4.13 vs median 4.45 → the step flows straight through the seam.
