@@ -1,6 +1,6 @@
 # MASAMUNE — The Moon of a Clear Heart (2H)
 
-- **Status (2026-12-12):** frame chosen (rider on the castle wall path toward a giant crescent moon, six kagaribi fires on the right; top-right variant of the second generation), Flow clip approved, user built the 2-hour video in CapCut, album delivered. Overlay, thumbnail, SEO, Short (video + copy) done.
+- **Status (2026-12-12):** frame chosen (rider on the castle wall path toward a giant crescent moon, six kagaribi fires on the right; top-right variant of the second generation), Flow clip approved, user built the 2-hour video in CapCut, album delivered. Overlay, thumbnail, SEO, translations (8 languages), Short (video + copy) done.
 - **Concept:** Date Masamune, the "One-Eyed Dragon of Ōshū". His helmet carried a golden crescent; his death poem begins 曇りなき 心の月を ("the clear moon of the heart"). A lone rider in black armour with the golden crescent crest rides along the top of a castle wall toward a huge crescent moon, the two crescents on one line. Dragon / fusuma version rejected by the user (dragon used recently, fusuma panels drift in animation).
 - **Facts checked (Wikipedia EN/JA):** smallpox cost him the right eye as a child; black armour and gold crescent helmet; Odawara 1590 (hair tied with mizuhiki, ready to die); 1613 embassy to Rome. White death robes at Odawara and the golden cross are NOT confirmed — do not use.
 
@@ -91,6 +91,129 @@ stillwave, masamune, date masamune, one eyed dragon, dokuganryu, samurai music, 
 ```
 
 **Upload settings:** Not for kids · Playlists "Japanese Zen Music" + "Samurai Meditation Music — Japanese Zen for Focus & Sleep" · Scheduled, after UMA (17.12) · end screen → MUSHIN. The UMA link in the description works only once UMA is public.
+
+## §12 — Translations (YouTube Studio → Subtitles → Title & description)
+
+> Rules and keyword bank: `../localization.md`. Long-form only. Description = hook + music + use + phrase + CTA + 2 local + 2 English hashtags (no tracklist).
+
+| Lang | Title |
+|------|-------|
+| ja | 侍の瞑想BGM 伊達政宗 — 独眼竜、月へ向かう夜\|集中・作業用BGM 2時間 |
+| es | Música Samurái para Concentrarse — MASAMUNE \| El Dragón de un Solo Ojo (2 Horas) |
+| pt-BR | Música Samurai para Concentração — MASAMUNE \| O Dragão de Um Olho Só (2 Horas) |
+| ko | 사무라이 명상 음악 — 다테 마사무네(MASAMUNE) \| 외눈의 용 · 집중 음악 2시간 |
+| de | Samurai-Musik zur Konzentration — MASAMUNE \| Der Einäugige Drache (2 Std.) |
+| fr | Musique Samouraï pour se Concentrer — MASAMUNE \| Le Dragon Borgne (2H) |
+| ru | Музыка самураев для концентрации — MASAMUNE \| Одноглазый дракон (2 часа) |
+| id | Musik Samurai untuk Fokus — MASAMUNE \| Naga Bermata Satu (2 Jam) |
+
+**Descriptions:**
+
+```
+[ja]
+伊達政宗、奥州の独眼竜。幼いころ疱瘡で右目の光を失い、のちに黒い甲冑と金の三日月の兜で知られる武将となりました。夜の城壁の上、静かな六つのかがり火のそばを、ひとり月へ向かって馬を進めます。
+
+尺八、琴、深く低いドローンだけの、静かな侍の音楽を2時間。太鼓も盛り上がりもありません。
+
+集中・勉強・読書・睡眠用BGMに。
+
+歩歩是道場 — 一歩一歩が修行の場。
+
+毎週新しい和の禅音楽を公開しています。チャンネル登録で見逃さずに。
+
+#作業用BGM #睡眠用BGM #samuraimusic #zenmusic
+
+[es]
+Date Masamune, el Dragón de un Solo Ojo. De niño perdió la vista del ojo derecho por la viruela; como señor, cabalgaba con armadura negra bajo una media luna dorada. Aquí cabalga solo de noche por lo alto de la muralla de un castillo, junto a seis fuegos tranquilos, hacia la luna.
+
+Dos horas de música samurái tranquila: flauta shakuhachi, koto y un bordón grave y profundo. Sin tambores, nada que crezca.
+
+Para concentrarte, estudiar, leer o dormir.
+
+歩歩是道場 — cada paso es el camino de la práctica.
+
+Música zen japonesa nueva cada semana. Suscríbete para no perderte nada.
+
+#musicaparaconcentrarse #musicaparaestudiar #samuraimusic #zenmusic
+
+[pt-BR]
+Date Masamune, o Dragão de Um Olho Só. Quando criança, perdeu a visão do olho direito por causa da varíola; como senhor, cavalgava de armadura negra sob uma lua crescente dourada. Aqui ele cavalga sozinho à noite no alto da muralha de um castelo, passando por seis fogueiras tranquilas, rumo à lua.
+
+Duas horas de música samurai tranquila: flauta shakuhachi, koto e um bordão grave e profundo. Sem tambores, nada que cresça.
+
+Para focar, estudar, ler ou dormir.
+
+歩歩是道場 — cada passo é o caminho da prática.
+
+Música zen japonesa nova toda semana. Inscreva-se para não perder nada.
+
+#musicaparaestudar #musicaparaconcentracao #samuraimusic #zenmusic
+
+[ko]
+다테 마사무네, 오슈의 외눈의 용. 어린 시절 천연두로 오른쪽 눈의 시력을 잃었고, 훗날 검은 갑옷과 황금 초승달 투구로 이름을 떨친 영주가 되었습니다. 밤의 성벽 위, 고요한 여섯 개의 화톳불 곁을 지나 홀로 달을 향해 말을 몹니다.
+
+샤쿠하치, 고토, 깊고 낮은 드론으로만 이루어진 조용한 사무라이 음악 2시간. 북소리도, 고조되는 부분도 없습니다.
+
+집중, 공부, 독서, 수면할 때 틀어 두세요.
+
+歩歩是道場 — 한 걸음 한 걸음이 수행의 길.
+
+매주 새로운 일본 젠 음악이 올라옵니다. 구독하고 놓치지 마세요.
+
+#공부할때듣는음악 #집중음악 #samuraimusic #zenmusic
+
+[de]
+Date Masamune, der Einäugige Drache. Als Kind verlor er durch die Pocken das Augenlicht seines rechten Auges; als Fürst ritt er in schwarzer Rüstung unter einer goldenen Mondsichel. Hier reitet er nachts allein über eine Burgmauer, vorbei an sechs ruhigen Feuern, dem Mond entgegen.
+
+Zwei Stunden ruhige Samurai-Musik: Shakuhachi-Flöte, Koto und ein tiefer, dunkler Bordun. Keine Trommeln, nichts, was sich steigert.
+
+Zum Konzentrieren, Lernen, Lesen oder Einschlafen.
+
+歩歩是道場 — jeder Schritt ist der Weg der Übung.
+
+Jede Woche neue japanische Zen-Musik. Abonniere den Kanal, um nichts zu verpassen.
+
+#musikzumlernen #konzentrationsmusik #samuraimusic #zenmusic
+
+[fr]
+Date Masamune, le Dragon Borgne. Enfant, il perdit la vue de l'œil droit à cause de la variole ; seigneur, il chevauchait en armure noire sous un croissant de lune doré. Ici, il chevauche seul la nuit au sommet du rempart d'un château, près de six feux paisibles, vers la lune.
+
+Deux heures de musique samouraï apaisante : flûte shakuhachi, koto et un bourdon grave et profond. Pas de tambours, rien qui monte.
+
+Pour se concentrer, étudier, lire ou s'endormir.
+
+歩歩是道場 — chaque pas est le chemin de la pratique.
+
+De la nouvelle musique zen japonaise chaque semaine. Abonnez-vous pour ne rien manquer.
+
+#musiquepourtravailler #musiqueconcentration #samuraimusic #zenmusic
+
+[ru]
+Датэ Масамунэ, Одноглазый дракон. В детстве он ослеп на правый глаз после оспы, а став правителем, ездил в чёрных доспехах под золотым полумесяцем. Здесь он ночью в одиночестве едет по крепостной стене, мимо шести тихих костров, навстречу луне.
+
+Два часа спокойной самурайской музыки: флейта сякухати, кото и глубокий низкий бурдон. Без барабанов и нарастаний.
+
+Для концентрации, учёбы, чтения или сна.
+
+歩歩是道場 — каждый шаг есть путь практики.
+
+Новая японская дзен-музыка каждую неделю. Подписывайтесь, чтобы ничего не пропустить.
+
+#музыкадляконцентрации #музыкадляучебы #samuraimusic #zenmusic
+
+[id]
+Date Masamune, Naga Bermata Satu. Saat kecil ia kehilangan penglihatan mata kanannya karena cacar; sebagai penguasa, ia berkuda dengan zirah hitam di bawah bulan sabit emas. Di sini ia berkuda sendirian di atas tembok kastel pada malam hari, melewati enam api yang tenang, menuju bulan.
+
+Dua jam musik samurai yang tenang: seruling shakuhachi, koto, dan dengung rendah yang dalam. Tanpa drum, tanpa klimaks.
+
+Cocok untuk fokus, belajar, membaca, atau tidur.
+
+歩歩是道場 — setiap langkah adalah jalan latihan.
+
+Musik zen Jepang baru setiap minggu. Subscribe biar nggak ketinggalan.
+
+#musikbelajar #musikfokus #samuraimusic #zenmusic
+```
 
 ## Short
 Built: `assets/masamune-short-motion.py` on the user's 9:16 still (`assets/masamune-916-source.jpg`, 1116×2000 — the chat-compressed copy; re-render from the 2K original if it arrives as a file). Code animation: each fire flickers on its own rhythm with a breathing light pool, sparks rise from the near fire, stars twinkle, the moon glows softly, slow 4.5% push-in; the rider does not move. Cover at 0–2.5 s in the fixed layout (政宗 270 px top y 560, MASAMUNE 88 px, THE ONE-EYED DRAGON 36 px, scrim); legend lines in a left column over the dark valley (safe zone x 70–460, y ≈ 700–1400), 独眼竜 vertical. Music: masamune 1635790 (rejected from the album) from 0:40, −13 LUFS. Cover JPG `assets/masamune-short-cover.jpg` (= frame 1). A first try painted out the moon's faint dark disc and left a visible box around the moon — dropped. Render ~9 min. Publish the day after the long-form; Related video = MASAMUNE.
