@@ -90,3 +90,6 @@ Figure-region seam step 4.13 vs median 4.45 → the step flows straight through 
 The 8-frame morph also warped the snow under the figures back to its start position → the ground seemed to follow them.
 Fix `inu_cleanplate.py unit4.mp4 unit4c.mp4`: per-frame mask of the figures (dark samurai + warm dog/hat, big blobs only, dilated 41 px + 30 px down for shadows/kicked snow), clean plate = frame 0 with the union of masks inpainted, each frame = figures (feathered 12 px) over the **static** plate. Ground outside the figures changes 0.000 between frames. Then `inu-snow-overlay.py unit4c.mp4 out.mp4 <sec> 9.625`.
 Figure seam 3.32 vs median 3.51.
+
+### v6 fix — dog's white legs (2026-12-13) ← CURRENT
+v5 mask found the dog only by colour; its white legs looked like snow, so frame 0's legs stayed in the plate (a frozen extra paw) and the real legs were cut. `inu_cleanplate2.py`: the dog's warm body blob → its whole box down to the ground is masked. Checked with contrast boost: four legs, no frozen paw, no plate seam.
