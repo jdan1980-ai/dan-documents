@@ -104,6 +104,23 @@ The "shadow" behind the dog = the seam frames lost ~50 % sharpness in the warp (
 
 # INU — upload package (2026-12-13)
 
+## Album (bank koi 7 + ryu 2)
+Koi 1635836/1635837/1635843 were rejected in the bank check (kept for Short music). Keys by chroma: D minor except 1635839 and 1635842 (G minor), placed apart. Request pairs (38/39, 40/41, 44/45, ryu 79/80) never touch, wrap included. Each track gain-matched to −15.5 LUFS → `make_long_track.py --fade 3 --hours 2` → alimiter −1 dBFS → MP3 320, 4 × 30:00.
+
+| Start | Track | Name |
+|---|---|---|
+| 0:00 | koi 1635838 | Snow on the Straw Hat |
+| 3:15 | koi 1635840 | Two Shadows on White Ground |
+| 5:51 | ryu 1635779 | The Akita Walks Beside Him |
+| 8:47 | koi 1635839 (G min) | Wind Across the Empty Field |
+| 11:47 | koi 1635844 | Footprints Behind Them |
+| 14:56 | koi 1635841 | One Heart, One Body |
+| 17:42 | ryu 1635780 | Breath in the Cold Air |
+| 20:22 | koi 1635842 (G min) | No Road, Only the Next Step |
+| 23:48 | koi 1635845 | Home Is Where We Walk Together |
+
+Cycle 26:55.6 × 4.5 = exactly 2:00:00. −15.8 LUFS, LRA 5.8, peak −0.9 dBFS. Files `INU_2h_part1..4.mp3`. Content ID: the bank passed as a whole (2026-11-29). KOI as a separate album no longer exists — its tracks are here.
+
 ## Overlay
 **一心同体** · *Isshin dōtai* · "One heart, one body" (yojijukugo: two who act as one). Unused on the channel (grep). `assets/inu-isshin-dotai-overlay.png`, upper-left over the mountains (`--scrim 200 --scrim-right 560 --dy -600`), checked on a frame of loop v8: clear of both figures. CapCut 0:03 → 0:14, fade 2/2.
 
@@ -127,6 +144,17 @@ Use it for:
 - calm, steady thinking when the day feels heavy
 - falling asleep with a quiet mind
 
+0:00 Snow on the Straw Hat
+3:15 Two Shadows on White Ground
+5:51 The Akita Walks Beside Him
+8:47 Wind Across the Empty Field
+11:47 Footprints Behind Them
+14:56 One Heart, One Body
+17:42 Breath in the Cold Air
+20:22 No Road, Only the Next Step
+23:48 Home Is Where We Walk Together
+(the cycle repeats until 2:00:00)
+
 More from StillWave Zen:
 MASAMUNE — Samurai Meditation Music, the One-Eyed Dragon
 KITSUNE — Samurai Meditation Music, Walking With the Fox: https://youtu.be/esV2qbkdG1c
@@ -139,7 +167,6 @@ New Japanese Zen music every week. Subscribe if you want it in your feed.
 
 #samuraimusic #akita #samuraimeditation #zenmusic #focusmusic
 ```
-(Track timestamps go after "Use it for" once the album order is known.)
 
 ## Tags (23 tags, 397 chars)
 ```
