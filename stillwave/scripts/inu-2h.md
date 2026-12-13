@@ -99,3 +99,218 @@ The dog's trot does not repeat on the samurai's 33-frame cycle (dog seam diff 10
 
 ### v8 (2026-12-13) ← CURRENT
 The "shadow" behind the dog = the seam frames lost ~50 % sharpness in the warp (smear). `inu_loop5.py`: cubic warp + sharpness of each seam frame restored to its neighbours. `loop_qa.py`: v7 FAIL (0.49 / 0.56), v8 PASS (0.92 / 0.95). Pipeline: `inu_loop5.py V unit6.mp4 198 238 8` → `inu_cleanplate2.py` → `loop_qa.py unit6c.mp4 8` → `inu-snow-overlay.py … 9.625`.
+
+---
+
+# INU — upload package (2026-12-13)
+
+## Overlay
+**一心同体** · *Isshin dōtai* · "One heart, one body" (yojijukugo: two who act as one). Unused on the channel (grep). `assets/inu-isshin-dotai-overlay.png`, upper-left over the mountains (`--scrim 200 --scrim-right 560 --dy -600`), checked on a frame of loop v8: clear of both figures. CapCut 0:03 → 0:14, fade 2/2.
+
+## Thumbnail
+`assets/inu-compose-thumb-v2.py` → `assets/inu-2h-thumb-v2.jpg` (MICHI snow style: white brush 犬, INU, SAMURAI MEDITATION MUSIC on the left scrim). Source `assets/inu-2h-source-front.jpg` cropped (0,85)-(1700,1041) so the pair sits right of the scrim. Brightness 177/255.
+
+## Title
+```
+Samurai Meditation Music for Deep Focus — INU | Through the Snow With the Akita (2 Hours)
+```
+
+## Description
+```
+A samurai and his Akita walk side by side through a heavy snowstorm, across an endless white field, toward you. No road, no gate, no destination in sight, only the next step and the friend beside him. The Akita comes from the snowy mountains of Akita in northern Japan, and it is known everywhere for one thing: loyalty. Hachikō, the dog who waited for his master at Shibuya Station for nearly ten years, was an Akita.
+
+Two hours of samurai meditation music for a long, calm winter day. A low shakuhachi flute, warm koto plucked one note at a time, a deep drone like slow breathing, and long silences between the phrases. No drums, no beats, nothing that rises or builds. One quiet level from the first minute to the last.
+
+Use it for:
+- deep focus, study and long work sessions
+- reading and quiet winter evenings
+- calm, steady thinking when the day feels heavy
+- falling asleep with a quiet mind
+
+More from StillWave Zen:
+MASAMUNE — Samurai Meditation Music, the One-Eyed Dragon
+KITSUNE — Samurai Meditation Music, Walking With the Fox: https://youtu.be/esV2qbkdG1c
+MICHI — Samurai Meditation Music for the Long Path: https://youtu.be/09s6xEuu3dQ
+MUSHIN — Japanese Zen Music for Deep Focus: https://youtu.be/CamT9sohYQM
+
+一心同体 — isshin dōtai: one heart, one body.
+
+New Japanese Zen music every week. Subscribe if you want it in your feed.
+
+#samuraimusic #akita #samuraimeditation #zenmusic #focusmusic
+```
+(Track timestamps go after "Use it for" once the album order is known.)
+
+## Tags (23 tags, 397 chars)
+```
+stillwave, inu, akita, akita inu, samurai and dog, samurai music, samurai meditation music, samurai relaxing music, japanese zen music, zen music, meditation music, focus music, deep focus music, sleep music, study music, relaxing music, shakuhachi flute music, koto music, japanese meditation music, winter meditation music, winter samurai music, loyal dog, samurai walking with akita in the snow
+```
+
+## Pinned comment
+```
+❄️ 犬 INU — a samurai and his Akita, walking through the snow side by side. 一心同体: one heart, one body. 🐾 Who walks beside you through the hard days? Subscribe for more Japanese zen focus sessions every week 🌿
+```
+
+**Upload settings:** Not for kids · Playlists "Japanese Zen Music" + "Samurai Meditation Music — Japanese Zen for Focus & Sleep" · end screen → MICHI.
+
+## Translations (YouTube Studio → Subtitles → Title & description)
+
+### 🇯🇵 Japanese (ja)
+Title:
+```
+侍の瞑想BGM 秋田犬と雪の中を歩く — INU|集中・作業用BGM 2時間
+```
+Description:
+```
+吹雪の中、果てしない雪原を、侍と秋田犬が肩を並べてこちらへ歩いてきます。道も門もなく、あるのは次の一歩と、隣を歩く友だけ。秋田犬は雪深い秋田の山々で生まれ、忠実さで知られる犬です。渋谷駅で主人を十年近く待ち続けたハチ公も秋田犬でした。
+
+尺八、琴、深く低いドローンだけの、静かな侍の音楽を2時間。太鼓も盛り上がりもありません。
+
+集中・勉強・読書・睡眠用BGMに。
+
+一心同体 — 心も体もひとつ。
+
+毎週新しい和の禅音楽を公開しています。チャンネル登録で見逃さずに。
+
+#作業用BGM #睡眠用BGM #samuraimusic #zenmusic
+```
+
+### 🇪🇸 Spanish (es)
+Title:
+```
+Música Samurái para Concentrarse — INU | Caminando con el Akita en la Nieve (2 Horas)
+```
+Description:
+```
+Un samurái y su akita caminan juntos bajo una fuerte nevada, por un campo blanco sin fin, hacia ti. No hay camino ni destino a la vista: solo el siguiente paso y el amigo a su lado. El akita viene de las montañas nevadas de Akita, en el norte de Japón, y es famoso por su lealtad. Hachikō, el perro que esperó a su dueño en la estación de Shibuya durante casi diez años, era un akita.
+
+Dos horas de música samurái tranquila: flauta shakuhachi, koto y un bordón grave y profundo. Sin tambores, sin subidas.
+
+Para concentrarte, estudiar, leer o dormir.
+
+一心同体 — isshin dōtai: un solo corazón, un solo cuerpo.
+
+Música zen japonesa nueva cada semana. Suscríbete para no perdértela.
+
+#musicaparaconcentrarse #musicaparaestudiar #samuraimusic #zenmusic
+```
+
+### 🇧🇷 Portuguese (pt-BR)
+Title:
+```
+Música Samurai para Concentração — INU | Caminhando com o Akita na Neve (2 Horas)
+```
+Description:
+```
+Um samurai e seu akita caminham lado a lado sob uma forte nevasca, por um campo branco sem fim, em sua direção. Não há estrada nem destino à vista: só o próximo passo e o amigo ao lado. O akita vem das montanhas nevadas de Akita, no norte do Japão, e é conhecido pela lealdade. Hachikō, o cachorro que esperou o dono na estação de Shibuya por quase dez anos, era um akita.
+
+Duas horas de música samurai calma: flauta shakuhachi, koto e um bordão grave e profundo. Sem tambores, sem clímax.
+
+Para concentração, estudo, leitura ou para dormir.
+
+一心同体 — isshin dōtai: um só coração, um só corpo.
+
+Música zen japonesa nova toda semana. Se inscreva para não perder.
+
+#musicaparaestudar #musicaparaconcentracao #samuraimusic #zenmusic
+```
+
+### 🇰🇷 Korean (ko)
+Title:
+```
+사무라이 명상 음악 집중 — INU | 아키타견과 눈길을 걷다 (2시간)
+```
+Description:
+```
+거센 눈보라 속, 끝없는 설원을 사무라이와 아키타견이 나란히 이쪽으로 걸어옵니다. 길도 목적지도 보이지 않고, 다음 한 걸음과 곁의 친구만 있을 뿐입니다. 아키타견은 일본 북부 눈 많은 아키타 지방에서 온 개로, 충직함으로 유명합니다. 시부야역에서 주인을 10년 가까이 기다린 하치코도 아키타견이었습니다.
+
+샤쿠하치, 고토, 깊고 낮은 드론으로 만든 잔잔한 사무라이 음악 2시간. 드럼도, 고조되는 부분도 없습니다.
+
+집중, 공부, 독서, 수면할 때 틀어 두세요.
+
+一心同体 — 잇신도타이: 한마음 한몸.
+
+매주 새로운 일본 젠 음악을 올립니다. 구독하고 놓치지 마세요.
+
+#공부할때듣는음악 #집중음악 #samuraimusic #zenmusic
+```
+
+### 🇩🇪 German (de)
+Title:
+```
+Samurai Musik zum Konzentrieren — INU | Mit dem Akita durch den Schnee (2 Stunden)
+```
+Description:
+```
+Ein Samurai und sein Akita gehen Seite an Seite durch einen dichten Schneesturm, über ein endloses weißes Feld, auf dich zu. Kein Weg, kein Ziel in Sicht, nur der nächste Schritt und der Freund an seiner Seite. Der Akita stammt aus den verschneiten Bergen von Akita im Norden Japans und ist vor allem für eines bekannt: Treue. Hachikō, der Hund, der fast zehn Jahre lang am Bahnhof Shibuya auf sein Herrchen wartete, war ein Akita.
+
+Zwei Stunden ruhige Samurai-Musik: Shakuhachi-Flöte, Koto und ein tiefer, warmer Bordun. Keine Trommeln, keine Steigerung.
+
+Zum Konzentrieren, Lernen, Lesen oder Einschlafen.
+
+一心同体 — isshin dōtai: ein Herz, ein Körper.
+
+Jede Woche neue japanische Zen-Musik. Abonniere, um nichts zu verpassen.
+
+#musikzumlernen #konzentrationsmusik #samuraimusic #zenmusic
+```
+
+### 🇫🇷 French (fr)
+Title:
+```
+Musique Samouraï pour se Concentrer — INU | Marcher avec l'Akita dans la Neige (2 Heures)
+```
+Description:
+```
+Un samouraï et son akita marchent côte à côte dans une forte tempête de neige, à travers un champ blanc sans fin, vers vous. Ni route ni but en vue : seulement le pas suivant et l'ami à ses côtés. L'akita vient des montagnes enneigées d'Akita, au nord du Japon, et il est connu partout pour sa fidélité. Hachikō, le chien qui a attendu son maître à la gare de Shibuya pendant près de dix ans, était un akita.
+
+Deux heures de musique samouraï apaisante : flûte shakuhachi, koto et un bourdon grave et profond. Pas de tambours, rien qui monte.
+
+Pour se concentrer, étudier, lire ou s'endormir.
+
+一心同体 — isshin dōtai : un seul cœur, un seul corps.
+
+De la nouvelle musique zen japonaise chaque semaine. Abonnez-vous pour ne rien manquer.
+
+#musiquepourtravailler #musiqueconcentration #samuraimusic #zenmusic
+```
+
+### 🇷🇺 Russian (ru)
+Title:
+```
+Музыка самураев для концентрации — INU | С акитой сквозь снег (2 часа)
+```
+Description:
+```
+Самурай и его акита идут бок о бок сквозь сильную метель, по бескрайнему белому полю, прямо к вам. Ни дороги, ни цели впереди, только следующий шаг и друг рядом. Акита родом из снежных гор префектуры Акита на севере Японии, и эта порода известна прежде всего верностью. Хатико, пёс, который почти десять лет ждал хозяина на станции Сибуя, был акитой.
+
+Два часа спокойной самурайской музыки: флейта сякухати, кото и глубокий низкий бурдон. Без барабанов и нарастаний.
+
+Для концентрации, учёбы, чтения или сна.
+
+一心同体 — иссин дōтай: одно сердце, одно тело.
+
+Новая японская дзен-музыка каждую неделю. Подписывайтесь, чтобы ничего не пропустить.
+
+#музыкадляконцентрации #музыкадляучебы #samuraimusic #zenmusic
+```
+
+### 🇮🇩 Indonesian (id)
+Title:
+```
+Musik Samurai untuk Fokus — INU | Berjalan Bersama Akita di Salju (2 Jam)
+```
+Description:
+```
+Seorang samurai dan anjing akita-nya berjalan berdampingan menembus badai salju, melintasi padang putih tanpa ujung, menuju ke arahmu. Tak ada jalan, tak ada tujuan yang terlihat, hanya langkah berikutnya dan sahabat di sampingnya. Akita berasal dari pegunungan bersalju di Akita, Jepang utara, dan terkenal karena kesetiaannya. Hachikō, anjing yang menunggu tuannya di Stasiun Shibuya hampir sepuluh tahun, adalah seekor akita.
+
+Dua jam musik samurai yang tenang: seruling shakuhachi, koto, dan dengung rendah yang dalam. Tanpa drum, tanpa klimaks.
+
+Cocok untuk fokus, belajar, membaca, atau tidur.
+
+一心同体 — isshin dōtai: satu hati, satu tubuh.
+
+Musik zen Jepang baru setiap minggu. Subscribe biar nggak ketinggalan.
+
+#musikbelajar #musikfokus #samuraimusic #zenmusic
+```
