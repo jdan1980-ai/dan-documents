@@ -73,3 +73,9 @@ Still `assets/inu-2h-source-front.jpg` (samurai centred x≈1010, face hidden by
 Clip: push-in during the first ~4 s (figure 560→670 px), then almost stable. Loop built from the **second half only**:
 `S0=100 inu_track2.py` → `TRK=… VY=240 inu_loop3.py V unit.mp4 114 236 24` (99-frame unit, 4.1 s) → `inu-snow-overlay.py unit.mp4 out.mp4 60 8.25` (2 units).
 Seam steps 1.60–1.64 vs median 1.61 → invisible.
+
+### v3 fix — dog-face glitch (2026-12-13)
+The dog's mouth is closed in source frames 80–160 and open (panting) from ~172. Any loop that crosses that change morphs open ↔ closed at the seam and the muzzle smears. **Rule: pick the loop inside one mouth/face state.**
+Final loop: frames 171→234 (open mouth), 16-frame morph → 48-frame unit (2 s); blizzard overlay over 5 units = exact 10-s loop.
+`S0=80 inu_track2.py V track80.npz` → `TRK=track80.npz VY=240 inu_loop3.py V unit3.mp4 171 234 16` → `inu-snow-overlay.py unit3.mp4 out.mp4 <sec> 10`.
+Seams 1.78–1.87 vs median 1.63.
