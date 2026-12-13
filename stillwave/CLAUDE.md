@@ -142,6 +142,18 @@ Claude checks every point itself (measure the pixels, don't eyeball the preview)
 7. Exactly two swords, thrust through the obi at the left hip, angled back.
 8. **Clean downloaded file only, never a screenshot.** Start frame only — never the same first + last frame (figures then stand still).
 
+### Realism / film look — mandatory for every samurai still (from 2026-12-13)
+
+User feedback on MASAMUNE: it looked like a video game / fairy tale ("детские игры"). Target look: a live-action historical film — the feel of *The Last Samurai* (2003) or Kurosawa — as close to reality as possible. Do NOT put film titles in the prompt; describe the look instead. Every samurai still prompt must include:
+- **Shot on 35 mm film**, natural film grain, slight softness, real lens (no CGI sharpness, no glossy render).
+- **Natural, motivated light only**: overcast daylight, dusk, real firelight; no glowing halos, no magical rim light.
+- **Muted earthy palette**: desaturated greens, browns, greys, cold blue-grey; fire is small and dim-orange, not saturated.
+- **Weathered, imperfect world**: uneven old stones, moss, mud, worn wood, irregular spacing — nothing evenly repeated (no rows of identical lamps).
+- **Real-scale sky**: the moon small and pale, as it really looks; no giant glowing crescent.
+- **Real armour and clothing**: worn lacquer, faded cord, frayed cloth, dirt and snow on the hem; helmet crests heavy and solid, never thin horn-like wires.
+- **Real people and animals proportions**, nothing stylised or cute.
+Reject a still in review if it reads as a game, fantasy poster or toy.
+
 ### Loop QA — mandatory before sending ANY loop preview to the user
 
 Run `python3 -I stillwave/assets/inu-tools/loop_qa.py <unit.mp4> <morph_frames>` on the loop unit. Send only on `RESULT PASS`. It checks, per region (each subject separately, the ground ring around the feet, the sky):
