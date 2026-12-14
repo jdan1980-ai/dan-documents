@@ -52,3 +52,17 @@ Clip `…Samurai_walks_forward_amidst_cranes_941b1310.mp4` (1280×720 only): 0�
 ```
 Tracking shot from behind, the camera following the samurai at a steady distance. Maintain the samurai, the cranes and the scene from the first frame. He walks slowly away from the camera along the straight path toward the rising sun, one calm step after another, never turning around. On the right, the two cranes dance in place: they bow, raise their white wings and lower them again. Light snow falls, white steam drifts from the river. The sun and the light stay the same.
 ```
+
+## §5 — Loop v1 from clip 3 (walking away, static-camera prompt) — 2026-12-14
+
+Clip `Samurai_walking_away_from_camera_e4446ac3_1080p.mp4` (8 s). Findings: no 180° turn, face hidden, but the camera
+pushes in ~33 % over 8 s (cranes grow, ground flows) — not loopable as is. Built in layers, no regeneration:
+- **Plate:** every 4th frame warped into frame 9 by a ground homography, temporal median (removes figures, the clip's flakes, moving steam).
+- **Samurai:** cut from each frame, height locked (quadratic fit), feet anchored at x 960 / y 934; gait loop frames 9→132 (123 frames,
+  silhouette match 0.035 vs normal step 0.05); 8-frame DIS morph at the seam, limited to the figure area; broad shadow ratio
+  scaled to output pixels, its drift spread evenly over the loop.
+- **Cranes:** warped into frame 9 (they stay in place), feathered rect layer, ping-pong over frames 4→127 (no natural long
+  crane loop exists in the clip: best match only at 40 frames). Unit = 246 frames = 10.25 s.
+- **Snow:** code overlay, 3 layers, periodic per unit (`tsuru_snow.py`).
+- Loop QA (`tsuru-tools/loop_qa_tsuru.py`): RESULT PASS. Unit saved as `assets/tsuru-loop-unit-v1.mp4`.
+Tools: `stillwave/assets/tsuru-tools/`.
