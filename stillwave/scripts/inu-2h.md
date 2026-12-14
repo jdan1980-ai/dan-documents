@@ -361,3 +361,29 @@ Nowa japońska muzyka zen co tydzień. Zasubskrybuj, żeby niczego nie przegapi�
 
 #muzykadonauki #muzykadoskupienia #samuraimusic #zenmusic
 ```
+
+## Short (2026-12-14)
+Built from the v8 loop, no new generation: crop 716×1080 at x 556 (figures x 677–1151) → 1080×1630, bottom 290 px = blurred stretch of the snow strip below the feet with a 150-px feathered ramp; the unit repeats 3.2× (joins measured = normal frame step, 0 frozen frames). Text: `assets/inu-short-text.py` — dark ink on snow (white text vanishes on the bright scene); cover 犬 / INU / SAMURAI MEDITATION MUSIC across the top band above the hat (0–2.8 s, first frame = cover, `assets/inu-short-cover.jpg`); legend lines in a left column above the dog's head with 1-s fades: Akita from the snowy north → loyalty → Hachikō (waited ~10 years at Shibuya, 1925–1935) → 一心同体 vertical, ready-made → "INU, 2 hours on the channel". Music koi 1635836 (rejected from the album) from 0:40, −13.5 LUFS. 31 s.
+
+## Short copy
+Title:
+```
+Hachikō Was an Akita: the Most Loyal Dog in Japan
+```
+Description:
+```
+Inu (犬), the dog. The Akita comes from the snowy mountains of northern Japan and is known for one thing above all: loyalty. Hachikō, the Akita who waited for his master at Shibuya Station for almost ten years, became its symbol. A samurai and his Akita walk side by side through the storm: isshin dōtai, one heart, one body.
+
+Full 2-hour samurai meditation music on the channel: [INU link]
+
+#shorts #akita #hachiko #samurai #samuraimusic #zenmusic
+```
+Tags:
+```
+inu, akita, akita inu, hachiko, loyal dog, samurai and dog, samurai dog, isshin dotai, samurai, samurai music, samurai meditation music, japanese zen music, meditation music, shorts
+```
+Pinned:
+```
+🌀 一心同体 — one heart, one body. Full 2 hours of INU here: [INU link] 🌿
+```
+**Upload settings:** Related video → INU long-form · Playlist "StillWave Shorts" · Not for kids · publish the day after INU.
