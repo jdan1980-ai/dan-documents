@@ -91,3 +91,237 @@ Locked-off static camera, no camera movement at all. Maintain the samurai, the c
   re-interpolated 124→131; flow-compensated 1-2-1 temporal smoothing against the generator's detail shimmer.
 - QA: every seam value ok; "worst" flags remain on sky/ground at frames that are the source clip's own shimmer, not the seam.
 - Unit: `assets/tsuru-loop-unit-stand-v1.mp4`. Tool: `tsuru-tools/tsuru_loop_static.py`, QA `loop_qa_tsuru_stand.py`.
+
+## Album (bank tsuru 9; 1635846 kept for the Short)
+Order: 1635848 → 1635850 → 1635852 → 1635854 → 1635847 → 1635849 → 1635851 → 1635853 → 1635855. All D minor except 1635847
+(G minor, in the middle). Request pairs (48/49, 50/51, 52/53, 54/55) never touch, wrap included. Each track
+gain-matched to −15.5 LUFS → `make_long_track.py --fade 3 --hours 2` → alimiter −1 dBFS → MP3 320, 4 × 30:00.
+Cycle 26:43.8 × 4.5 = exactly 2:00:00. −15.7 LUFS, LRA 6.8, peak −1.0 dBFS. Files `TSURU_2h_part1..4.mp3`.
+Video: the user crossfades the 10-s Flow clip on itself in CapCut (1.5 s mix) — simpler and smoother than my 5-s loop.
+
+## Overlay
+`assets/tsuru-tsuru-wa-sennen-overlay.png` — 鶴は千年 · Tsuru wa sennen · the crane lives a thousand years. Lower-left on the
+dark water, clear of the cranes. CapCut 0:03–0:14.
+
+## Thumbnail
+`assets/tsuru-2h-thumb-v1.jpg` (script `tsuru-compose-thumb-v1.py`): white brush 鶴 + TSURU + SAMURAI MEDITATION MUSIC in the
+lower-left on the dark water (the sun in the upper left stays clear). Brightness 151.
+
+## Title
+```
+Samurai Meditation Music for Deep Focus — TSURU | Cranes of the Winter River (2 Hours)
+```
+A/B:
+```
+Japanese Zen Music for Focus & Sleep — TSURU | A Samurai Watches the Cranes Dance (2 Hours)
+```
+
+## Description
+```
+Dawn on a frozen morning in Hokkaido. The river never freezes here, so steam rises from the dark water while red-crowned cranes stand in the shallows, and a lone samurai watches them from the snowy bank. In Japan the crane, tsuru, stands for a long life and for loyalty: a pair stays together for life, and every winter they dance for each other in the snow. A hundred years ago only a few dozen of these cranes were left in Hokkaido. Today there are more than a thousand.
+
+Two hours of samurai meditation music for a quiet winter morning. A low shakuhachi flute, warm koto plucked one note at a time, a deep drone like slow breathing, and long silences between the phrases. No drums, no beats, nothing that rises or builds. One calm level from the first minute to the last.
+
+Use it for:
+- deep focus, study and long work sessions
+- reading and slow winter mornings
+- meditation and calm breathing
+- falling asleep with a quiet mind
+
+0:00 Steam Over the Winter River
+2:58 Five Cranes at Dawn
+6:06 Hoarfrost on the Willows
+9:13 The Courtship Dance
+12:06 A Thousand Years
+14:25 The Samurai on the Riverbank
+17:19 Snow Falling on Still Water
+20:28 Red Crowns in the Morning Light
+23:38 The Crane's Gift
+(the cycle repeats until 2:00:00)
+
+More from StillWave Zen:
+INU — Samurai Meditation Music, Through the Snow With the Akita: [INU link]
+MASAMUNE — Samurai Meditation Music, the One-Eyed Dragon: https://youtu.be/DtnQjBGgexA
+KITSUNE — Samurai Meditation Music, Walking With the Fox: https://youtu.be/esV2qbkdG1c
+MICHI — Samurai Meditation Music for the Long Path: https://youtu.be/09s6xEuu3dQ
+
+鶴は千年 — tsuru wa sennen: the crane lives a thousand years.
+
+New Japanese Zen music every week. Subscribe if you want it in your feed.
+
+#samuraimusic #japanesecrane #samuraimeditation #zenmusic #focusmusic
+```
+
+## Tags
+```
+stillwave, tsuru, japanese crane, red crowned crane, crane dance, samurai music, samurai meditation music, samurai relaxing music, japanese zen music, zen music, meditation music, focus music, deep focus music, sleep music, study music, relaxing music, shakuhachi flute music, koto music, japanese meditation music, winter meditation music, hokkaido winter, samurai and cranes by a winter river
+```
+
+## Pinned comment
+```
+❄️ 鶴 TSURU — a samurai on a snowy riverbank, watching the cranes at dawn. 鶴は千年: the crane lives a thousand years. 🕊️ What would you watch in silence if you had one quiet morning? Subscribe for more Japanese zen focus sessions every week 🌿
+```
+
+**Upload settings:** Not for kids · Playlists "Japanese Zen Music" + "Samurai Meditation Music — Japanese Zen for Focus & Sleep" · end screen → INU.
+
+## Translations (YouTube Studio → Subtitles → Title & description)
+
+### 🇯🇵 Japanese (ja)
+Title:
+```
+侍の瞑想BGM 冬の川と丹頂鶴 — TSURU|集中・作業用BGM 2時間
+```
+Description:
+```
+北海道、凍てつく冬の夜明け。凍らない川から湯気が立ちのぼり、浅瀬には丹頂鶴が立っています。雪の岸辺では、ひとりの侍が静かにその姿を見つめています。鶴は長寿と夫婦の絆の象徴。つがいは一生を共にし、冬になると雪の上で互いに舞います。百年前、北海道の丹頂鶴はわずか数十羽まで減りましたが、今では千羽を超えるまでに戻りました。
+
+尺八、琴、深く低いドローンだけの、静かな侍の音楽を2時間。太鼓も盛り上がりもありません。
+
+集中・勉強・読書・睡眠用BGMに。
+
+鶴は千年 — 鶴は千年生きる。
+
+毎週新しい和の禅音楽を公開しています。チャンネル登録で見逃さずに。
+
+#作業用BGM #睡眠用BGM #samuraimusic #zenmusic
+```
+
+### 🇪🇸 Spanish (es)
+Title:
+```
+Música Samurái para Concentrarse — TSURU | Grullas del Río de Invierno (2 Horas)
+```
+Description:
+```
+Amanece en una mañana helada de Hokkaido. Este río nunca se congela, así que el vapor sube del agua oscura mientras las grullas de corona roja descansan en la orilla, y un samurái solitario las observa desde la nieve. En Japón la grulla, tsuru, simboliza una vida larga y la fidelidad: cada pareja permanece unida toda la vida y en invierno bailan la una para la otra sobre la nieve. Hace cien años apenas quedaban unas decenas en Hokkaido. Hoy son más de mil.
+
+Dos horas de música samurái tranquila: flauta shakuhachi, koto y un bordón grave y profundo. Sin tambores, sin subidas.
+
+Para concentrarte, estudiar, leer o dormir.
+
+鶴は千年 — tsuru wa sennen: la grulla vive mil años.
+
+Música zen japonesa nueva cada semana. Suscríbete para no perdértela.
+
+#musicaparaconcentrarse #musicaparaestudiar #samuraimusic #zenmusic
+```
+
+### 🇧🇷 Portuguese (pt-BR)
+Title:
+```
+Música Samurai para Concentração — TSURU | Grous do Rio de Inverno (2 Horas)
+```
+Description:
+```
+Amanhecer numa manhã gelada em Hokkaido. Esse rio nunca congela, então o vapor sobe da água escura enquanto os grous-da-manchúria ficam parados no raso, e um samurai sozinho observa tudo da margem coberta de neve. No Japão, o grou, tsuru, simboliza vida longa e fidelidade: o casal fica junto a vida inteira e, todo inverno, dança um para o outro na neve. Há cem anos restavam só algumas dezenas em Hokkaido. Hoje são mais de mil.
+
+Duas horas de música samurai tranquila: flauta shakuhachi, koto e um bordão grave e profundo. Sem tambores, sem crescendos.
+
+Para focar, estudar, ler ou dormir.
+
+鶴は千年 — tsuru wa sennen: o grou vive mil anos.
+
+Música zen japonesa nova toda semana. Se inscreve pra não perder.
+
+#musicaparaestudar #musicaparaconcentracao #samuraimusic #zenmusic
+```
+
+### 🇰🇷 Korean (ko)
+Title:
+```
+사무라이 명상 음악 집중 — TSURU | 겨울 강의 두루미 (2시간)
+```
+Description:
+```
+홋카이도의 얼어붙은 겨울 새벽. 이 강은 얼지 않아서 검은 물 위로 김이 피어오르고, 얕은 물가에는 두루미들이 서 있습니다. 눈 덮인 강가에서 한 사무라이가 조용히 그들을 바라봅니다. 일본에서 두루미(츠루)는 장수와 변치 않는 사랑을 뜻합니다. 한 번 짝을 이루면 평생을 함께하고, 겨울마다 눈 위에서 서로를 향해 춤을 춥니다. 백 년 전 홋카이도에는 수십 마리밖에 남지 않았지만, 지금은 천 마리가 넘습니다.
+
+샤쿠하치, 고토, 깊고 낮은 드론만으로 채운 조용한 사무라이 음악 2시간. 북소리도, 고조되는 부분도 없습니다.
+
+집중, 공부, 독서, 수면용으로.
+
+鶴は千年 — 츠루와 센넨: 두루미는 천 년을 산다.
+
+매주 새로운 일본 젠 음악을 올립니다. 구독하고 놓치지 마세요.
+
+#공부할때듣는음악 #집중음악 #samuraimusic #zenmusic
+```
+
+### 🇩🇪 German (de)
+Title:
+```
+Samurai Musik zum Konzentrieren — TSURU | Kraniche am Winterfluss (2 Stunden)
+```
+Description:
+```
+Ein eisiger Wintermorgen auf Hokkaido. Dieser Fluss friert nie zu, deshalb steigt Dampf vom dunklen Wasser auf, während Mandschurenkraniche im flachen Wasser stehen und ein einsamer Samurai sie vom verschneiten Ufer aus beobachtet. In Japan steht der Kranich, Tsuru, für ein langes Leben und für Treue: Ein Paar bleibt ein Leben lang zusammen, und jeden Winter tanzen die beiden füreinander im Schnee. Vor hundert Jahren gab es auf Hokkaido nur noch ein paar Dutzend dieser Kraniche. Heute sind es über tausend.
+
+Zwei Stunden ruhige Samurai-Musik: Shakuhachi-Flöte, Koto und ein tiefer, langsamer Bordun. Keine Trommeln, keine Steigerungen.
+
+Zum Konzentrieren, Lernen, Lesen oder Einschlafen.
+
+鶴は千年 — tsuru wa sennen: Der Kranich lebt tausend Jahre.
+
+Jede Woche neue japanische Zen-Musik. Abonniere, damit du nichts verpasst.
+
+#musikzumlernen #konzentrationsmusik #samuraimusic #zenmusic
+```
+
+### 🇫🇷 French (fr)
+Title:
+```
+Musique Samouraï pour se Concentrer — TSURU | Les Grues de la Rivière d'Hiver (2 Heures)
+```
+Description:
+```
+L'aube d'un matin glacé à Hokkaido. Cette rivière ne gèle jamais : la vapeur monte de l'eau sombre pendant que des grues du Japon se tiennent dans les hauts-fonds, et un samouraï seul les regarde depuis la rive enneigée. Au Japon, la grue, tsuru, symbolise la longévité et la fidélité : un couple reste uni toute sa vie et, chaque hiver, les deux dansent l'un pour l'autre dans la neige. Il y a cent ans, il n'en restait que quelques dizaines à Hokkaido. Aujourd'hui, elles sont plus d'un millier.
+
+Deux heures de musique samouraï apaisante : flûte shakuhachi, koto et un bourdon grave et profond. Pas de tambours, rien qui monte.
+
+Pour se concentrer, étudier, lire ou s'endormir.
+
+鶴は千年 — tsuru wa sennen : la grue vit mille ans.
+
+De la nouvelle musique zen japonaise chaque semaine. Abonnez-vous pour ne rien manquer.
+
+#musiquepourtravailler #musiqueconcentration #samuraimusic #zenmusic
+```
+
+### 🇷🇺 Russian (ru)
+Title:
+```
+Музыка самураев для концентрации — TSURU | Журавли зимней реки (2 часа)
+```
+Description:
+```
+Морозный зимний рассвет на Хоккайдо. Эта река никогда не замерзает, поэтому над тёмной водой поднимается пар, на мелководье стоят японские журавли, а с заснеженного берега на них молча смотрит одинокий самурай. В Японии журавль, цуру, означает долгую жизнь и верность: пара остаётся вместе всю жизнь, и каждую зиму журавли танцуют друг для друга на снегу. Сто лет назад на Хоккайдо их оставалось всего несколько десятков. Сегодня их больше тысячи.
+
+Два часа спокойной самурайской музыки: флейта сякухати, кото и глубокий низкий бурдон. Без барабанов и нарастаний.
+
+Для концентрации, учёбы, чтения или сна.
+
+鶴は千年 — цуру ва сэннэн: журавль живёт тысячу лет.
+
+Новая японская дзен-музыка каждую неделю. Подписывайтесь, чтобы ничего не пропустить.
+
+#музыкадляконцентрации #музыкадляучебы #samuraimusic #zenmusic
+```
+
+### 🇮🇩 Indonesian (id)
+Title:
+```
+Musik Samurai untuk Fokus — TSURU | Bangau di Sungai Musim Dingin (2 Jam)
+```
+Description:
+```
+Fajar di pagi yang membeku di Hokkaido. Sungai ini tak pernah membeku, jadi uap naik dari airnya yang gelap, sementara bangau mahkota merah berdiri di air dangkal, dan seorang samurai menatap mereka dari tepi sungai yang bersalju. Di Jepang, bangau atau tsuru melambangkan umur panjang dan kesetiaan: sepasang bangau hidup bersama seumur hidup, dan setiap musim dingin mereka menari untuk satu sama lain di atas salju. Seratus tahun lalu, hanya tersisa beberapa puluh ekor di Hokkaido. Sekarang jumlahnya lebih dari seribu.
+
+Dua jam musik samurai yang tenang: seruling shakuhachi, koto, dan dengung rendah yang dalam. Tanpa drum, tanpa klimaks.
+
+Cocok untuk fokus, belajar, membaca, atau tidur.
+
+鶴は千年 — tsuru wa sennen: bangau hidup seribu tahun.
+
+Musik zen Jepang baru setiap minggu. Subscribe biar nggak ketinggalan.
+
+#musikbelajar #musikfokus #samuraimusic #zenmusic
+```
