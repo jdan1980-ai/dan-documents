@@ -66,3 +66,10 @@ pushes in ~33 % over 8 s (cranes grow, ground flows) — not loopable as is. Bui
 - **Snow:** code overlay, 3 layers, periodic per unit (`tsuru_snow.py`).
 - Loop QA (`tsuru-tools/loop_qa_tsuru.py`): RESULT PASS. Unit saved as `assets/tsuru-loop-unit-v1.mp4`.
 Tools: `stillwave/assets/tsuru-tools/`.
+
+## §6 — Variant 3 chosen (2026-12-14): samurai stands, cranes in the steaming river
+
+Loop v1 rejected by the user: walking on a static ground plate reads as walking on the spot ("нереально, несмотрибельно").
+Lesson: a walker AWAY from the camera toward a visible goal on a fixed plate looks fake; only use the plate trick when there
+are no ground landmarks (INU blizzard). Chosen: static camera, samurai standing, motion from steam, snow, cloth, cranes.
+Video: Flow with the same still as first AND last frame (figures stay in place -> natural loop).
