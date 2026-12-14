@@ -83,3 +83,11 @@ ear and back of head visible, no eyes/nose. Risk: head turn in the video -> prom
 ```
 Locked-off static camera, no camera movement at all. Maintain the samurai, the cranes and the whole scene exactly as in the first frame. The samurai stands completely still, his head does not turn; only the loose end of his scarf stirs slightly and a faint breath of vapour rises in the cold air. The cranes stay in place in the water, moving gently: they slowly turn their heads, one preens its feathers, the two in the middle raise and lower their beaks. Thin steam drifts slowly over the river, the water flows with soft ripples, fine snow falls. The light stays the same.
 ```
+
+### §6c — Loop from the standing clip (`Samurai_and_cranes_by_river_d3137151_1080p.mp4`, 10 s)
+- Camera static (≤0.5 px). The model ignored the same-last-frame request (first vs last differ by 10.4) and turned his head
+  into a near-profile in the first ~1.5 s (cheek and ear, no eyes/nose); from frame ~40 the head stays almost still.
+- Loop: frames 81→201 (5 s), 20-frame DIS morph before frame 81; glitch frame 127→128 (whole-figure detail re-render)
+  re-interpolated 124→131; flow-compensated 1-2-1 temporal smoothing against the generator's detail shimmer.
+- QA: every seam value ok; "worst" flags remain on sky/ground at frames that are the source clip's own shimmer, not the seam.
+- Unit: `assets/tsuru-loop-unit-stand-v1.mp4`. Tool: `tsuru-tools/tsuru_loop_static.py`, QA `loop_qa_tsuru_stand.py`.
