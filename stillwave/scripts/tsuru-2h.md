@@ -73,3 +73,13 @@ Loop v1 rejected by the user: walking on a static ground plate reads as walking 
 Lesson: a walker AWAY from the camera toward a visible goal on a fixed plate looks fake; only use the plate trick when there
 are no ground landmarks (INU blizzard). Chosen: static camera, samurai standing, motion from steam, snow, cloth, cranes.
 Video: Flow with the same still as first AND last frame (figures stay in place -> natural loop).
+
+### §6a — Still chosen (user pick): `assets/tsuru-2h-source-stand.jpg` (2000×1125, brightness 157)
+Review: cranes large on the sun path (two in courtship pose, one preening), steam, hoarfrost, film look; swords correct
+(two, hilts forward, scabbards back at the left hip); samurai ~3/4 frame height on the right, three-quarter back view —
+ear and back of head visible, no eyes/nose. Risk: head turn in the video -> prompt locks his head.
+
+### §6b — Flow prompt (Frames to Video, SAME still as first AND last frame)
+```
+Locked-off static camera, no camera movement at all. Maintain the samurai, the cranes and the whole scene exactly as in the first frame. The samurai stands completely still, his head does not turn; only the loose end of his scarf stirs slightly and a faint breath of vapour rises in the cold air. The cranes stay in place in the water, moving gently: they slowly turn their heads, one preens its feathers, the two in the middle raise and lower their beaks. Thin steam drifts slowly over the river, the water flows with soft ripples, fine snow falls. The light stays the same.
+```
