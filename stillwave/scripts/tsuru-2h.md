@@ -44,3 +44,11 @@ Pinned:
 
 ## §4c — 16:9 clip v2 analysis and the switch to "walking away" (2026-12-14)
 Clip `…Samurai_walks_forward_amidst_cranes_941b1310.mp4` (1280×720 only): 0–2.5 s he walks AWAY toward the sun, ~2.7 s turns 180° (profile frame, swords sticking out), 3.3–8 s walks toward the camera growing ~20%; cranes dance well. Cause: the backlit still is ambiguous front/back. User rejected salvaging the 3.3–8 s part: the face shows and looks bad; rule = face never visible. New plan: the samurai walks AWAY from the camera toward the rising sun on the centre line (a goal at infinity — no treadmill feel), back view made unambiguous in the still; cranes dance on the right.
+
+## §1b — Hero still v2: walking AWAY toward the sun (2026-12-14) ← CURRENT
+`assets/tsuru-2h-source-away.jpg` (2000×1125). Measured: samurai centre x 1000, sun x 999 (same vertical line), height 46% (y 470–988), 137 px below the feet; back view unambiguous (obi knot at the back, two scabbards pointing back on the left of the image); straight trodden path from the bottom centre to the sun; cranes dancing on the right, large and sharp; steaming river on the left; brightness 142, upper-left sky 131 (white text OK with a scrim). Verdict: take.
+
+## §4d — Video prompt v3 (short, camera first, motion only — visual-skills rules)
+```
+Tracking shot from behind, the camera following the samurai at a steady distance. Maintain the samurai, the cranes and the scene from the first frame. He walks slowly away from the camera along the straight path toward the rising sun, one calm step after another, never turning around. On the right, the two cranes dance in place: they bow, raise their white wings and lower them again. Light snow falls, white steam drifts from the river. The sun and the light stay the same.
+```
