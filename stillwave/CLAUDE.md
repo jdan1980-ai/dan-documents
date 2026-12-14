@@ -142,6 +142,7 @@ Claude checks every point itself (measure the pixels, don't eyeball the preview)
 7. Exactly two swords, thrust through the obi at the left hip, angled back.
 8. **Clean downloaded file only, never a screenshot.** Start frame only — never the same first + last frame (figures then stand still).
 9. **Video prompt for a walker toward the camera:** never write "the camera moves at his speed so he stays the same size" — on TSURU 16:9 the model then kept him in place and walked him BACKWARD. Describe his front explicitly (chest, crossed kimono collar, hilts at the front of the belt, toes toward the camera), "steps forward toward the camera", and let the camera pull back a little slower than he walks; the growth is removed in post (scale lock about the vanishing point, as on INU).
+10. **Face never visible** (user rule). A walker toward the camera always risks the model rendering a face (TSURU 16:9: an ugly face once he turned toward us). Prefer walking AWAY from the camera toward a goal at infinity (the sun, the moon) on the centre line. If the still is backlit (dark silhouette, face hidden), front vs back is ambiguous — the model then picks a side and may turn the figure 180° mid-clip (TSURU: walked away 0–2.5 s, turned, walked toward us). So the still must show the side unambiguously: back view = obi knot at the back, scabbards pointing back toward the camera, soles of the lifted foot.
 
 ### Realism / film look — mandatory for every samurai still (from 2026-12-13)
 

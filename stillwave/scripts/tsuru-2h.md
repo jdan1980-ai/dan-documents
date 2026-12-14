@@ -41,3 +41,6 @@ Pinned:
 🌀 鶴は千年 — the crane lives a thousand years. Full 2 hours of TSURU here: [TSURU link] 🌿
 ```
 **Upload settings:** Related video → TSURU long-form · Playlist "StillWave Shorts" · Not for kids · publish the day after TSURU.
+
+## §4c — 16:9 clip v2 analysis and the switch to "walking away" (2026-12-14)
+Clip `…Samurai_walks_forward_amidst_cranes_941b1310.mp4` (1280×720 only): 0–2.5 s he walks AWAY toward the sun, ~2.7 s turns 180° (profile frame, swords sticking out), 3.3–8 s walks toward the camera growing ~20%; cranes dance well. Cause: the backlit still is ambiguous front/back. User rejected salvaging the 3.3–8 s part: the face shows and looks bad; rule = face never visible. New plan: the samurai walks AWAY from the camera toward the rising sun on the centre line (a goal at infinity — no treadmill feel), back view made unambiguous in the still; cranes dance on the right.
