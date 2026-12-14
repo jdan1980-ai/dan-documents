@@ -141,6 +141,7 @@ Claude checks every point itself (measure the pixels, don't eyeball the preview)
 6. **Storm / smoke / fire already at full strength** in the still.
 7. Exactly two swords, thrust through the obi at the left hip, angled back.
 8. **Clean downloaded file only, never a screenshot.** Start frame only — never the same first + last frame (figures then stand still).
+9. **Video prompt for a walker toward the camera:** never write "the camera moves at his speed so he stays the same size" — on TSURU 16:9 the model then kept him in place and walked him BACKWARD. Describe his front explicitly (chest, crossed kimono collar, hilts at the front of the belt, toes toward the camera), "steps forward toward the camera", and let the camera pull back a little slower than he walks; the growth is removed in post (scale lock about the vanishing point, as on INU).
 
 ### Realism / film look — mandatory for every samurai still (from 2026-12-13)
 
