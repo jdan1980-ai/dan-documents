@@ -154,6 +154,16 @@ User feedback on MASAMUNE: it looked like a video game / fairy tale ("детск
 - **Real people and animals proportions**, nothing stylised or cute.
 Reject a still in review if it reads as a game, fantasy poster or toy.
 
+### Image review standard — every still the user sends (from 2026-12-14)
+
+The user wants only proven, optimized images that pull in new viewers. Review every still as a **professional photographer AND a YouTube growth expert**, unprompted and in full — never stop at the technical checklist. Always check and report:
+- **Click power / channel fit:** does it stand out in a phone feed at thumbnail size? Is the hero subject (the animal, the title object) big enough to read? Is it too similar to a recent upload (same outfit + same setting + same direction = reads as a repeat)? Does the scene match the title?
+- **Photography:** horizon / strong lines must not cut through the neck or chest; light direction consistent (backlit subject = dark with a rim light, not evenly front-lit); clear focal point; balance; depth (foreground / subject / background); contrast with the sky for text.
+- **Realism:** the film-look rule above.
+- **Animation readiness:** the walking-shot checklist above; enough motion already in the still (snow, steam, breath, fire) so the loop is alive.
+- **Thumbnail space:** a calm, text-friendly area (dark enough for white text, or plan dark ink).
+Give a clear verdict (take / regenerate), the reasons ranked by impact, and — if regenerating — the full corrected prompt. Image generations cost the user nothing, so recommend another round whenever a flaw would cost clicks or break the video.
+
 ### Loop QA — mandatory before sending ANY loop preview to the user
 
 Run `python3 -I stillwave/assets/inu-tools/loop_qa.py <unit.mp4> <morph_frames>` on the loop unit. Send only on `RESULT PASS`. It checks, per region (each subject separately, the ground ring around the feet, the sky):
