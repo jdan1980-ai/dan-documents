@@ -9,3 +9,29 @@
 ```
 Animate this exact image. The samurai walks slowly and steadily straight toward the camera along the straight path in the snow, exactly on the centre line of the frame. He is already walking in the first frame and keeps the same slow, even pace until the last frame. The camera moves backward in front of him at exactly his walking speed, so he stays the same size and in the same place in the frame the whole time, never turning left or right. His face stays hidden under the hat and scarf; a faint breath of vapour rises from his scarf now and then. His two sheathed swords stay at his left hip exactly as in the image. On the right, the two red-crowned cranes keep dancing in the same place in the snow: they bow, lift their wide white wings and lower them again in a slow, repeating rhythm, staying the same size and in the same spot. Light snow falls gently through the whole frame from the first frame to the last, and the white steam keeps rising slowly from the river on the left. The low sun stays behind him, the sky and the light stay exactly the same. Same composition, colours and brightness as the image. Calm, slow, cinematic.
 ```
+
+## Short (2026-12-14)
+Source: the user's 9:16 Omni Flash clip made with the §4 prompt (`…Samurai_walks_in_snow_0d6d9179_1080p.mp4`, 8 s): the samurai walks toward the camera, the cranes dance (one enters from the right at ~1 s), heavy snowflakes, breath vapour rising above the hat (the user likes it: "breath through the straw hat"). The camera pulls back faster than he walks (he shrinks ~2× over 8 s) — fine for a Short, would not loop. Slowed 3.75× with motion-compensated interpolation (ffmpeg minterpolate mci/aobmc) → 30 s; checked on a zoom: snow, cranes and legs clean. Text `assets/tsuru-short-text.py`: white with a soft dark scrim (the big flakes cross the text), centred in the sky above the hat; cover 鶴 / TSURU (first frame), then Tsuru no ongaeshi in four lines, then 鶴は千年 (tsuru wa sennen, the crane lives a thousand years), then the channel line. Music tsuru 1635846 from 0:30.
+
+## Short copy
+Title:
+```
+The Crane Who Wove With Her Own Feathers
+```
+Description:
+```
+Tsuru (鶴), the red-crowned crane. In the old Japanese tale Tsuru no Ongaeshi, a poor man frees a crane from a trap. That winter a young woman comes to his door and weaves cloth of wonder, asking only that he never watch her work. When he looks, he sees a crane at the loom, weaving with her own feathers. In Japan the crane is a sign of long life and faithful love: tsuru wa sennen, the crane lives a thousand years.
+
+Full 2-hour samurai meditation music on the channel: [TSURU link]
+
+#shorts #tsuru #crane #japanesefolklore #samuraimusic #zenmusic
+```
+Tags:
+```
+tsuru, crane, red crowned crane, japanese crane, tsuru no ongaeshi, crane wife, japanese folklore, japanese legend, crane dance, samurai, samurai music, samurai meditation music, japanese zen music, shorts
+```
+Pinned:
+```
+🌀 鶴は千年 — the crane lives a thousand years. Full 2 hours of TSURU here: [TSURU link] 🌿
+```
+**Upload settings:** Related video → TSURU long-form · Playlist "StillWave Shorts" · Not for kids · publish the day after TSURU.
