@@ -341,3 +341,23 @@ Musik zen Jepang baru setiap minggu. Subscribe biar nggak ketinggalan.
 
 #musikbelajar #musikfokus #samuraimusic #zenmusic
 ```
+
+### 🇵🇱 Polish (pl) — added 2026-12-14 on request
+Title:
+```
+Muzyka samurajów do skupienia — INU | Z akitą przez śnieżycę (2 godziny)
+```
+Description:
+```
+Samuraj i jego akita idą ramię w ramię przez gęstą śnieżycę, po bezkresnym białym polu, prosto w twoją stronę. Nie ma drogi ani celu na horyzoncie, jest tylko następny krok i przyjaciel obok. Akita pochodzi ze śnieżnych gór prefektury Akita na północy Japonii i słynie przede wszystkim z wierności. Hachikō, pies, który przez prawie dziesięć lat czekał na swojego pana na stacji Shibuya, był akitą.
+
+Dwie godziny spokojnej muzyki samurajów: flet shakuhachi, koto i głęboki, niski dźwięk w tle. Bez bębnów i bez narastania.
+
+Do skupienia, nauki, czytania albo zasypiania.
+
+一心同体 — isshin dōtai: jedno serce, jedno ciało.
+
+Nowa japońska muzyka zen co tydzień. Zasubskrybuj, żeby niczego nie przegapić.
+
+#muzykadonauki #muzykadoskupienia #samuraimusic #zenmusic
+```
