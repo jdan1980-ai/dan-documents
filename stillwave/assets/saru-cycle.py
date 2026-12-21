@@ -77,7 +77,7 @@ enc = subprocess.Popen(['ffmpeg', '-v', 'error', '-y', '-f', 'rawvideo', '-pix_f
                         '-c:v', 'libx264', '-preset', 'slow', '-crf', '14', '-x264-params', 'keyint=240:ipratio=1.1',
                         '-pix_fmt', 'yuv420p', out], stdin=subprocess.PIPE)
 for i in range(N):
-    t = i / FPS; p = t / T; st = steam(p)
+    t = (i / FPS + XF / 2) % T; p = t / T; st = steam(p)   # start just after the 6->1 dissolve: file begins and ends on a clean shot 1
     k = int(t // HOLD); u = t - k * HOLD
     if u < XF / 2:   fr = cv2.addWeighted(shot(k - 1, t, st), 1 - smooth((u + XF / 2) / XF), shot(k, t, st), smooth((u + XF / 2) / XF), 0)
     elif u > HOLD - XF / 2:
