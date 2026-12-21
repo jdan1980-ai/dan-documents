@@ -329,3 +329,33 @@ Description:
 
 #музикадляконцентрації #музикадлянавчання #samuraimusic #zenmusic
 ```
+
+## Short (2026-12-21)
+`assets/saru-short.py ASSETS MUSIC OUT` — 1080×1920, 32 s, no video model: vertical crops of shots 6 → 4 → 3 (steam, snow,
+4 % push-in, 1-s dissolves), white text with a soft dark top band, 1-s fades. Cover = frame 1 (猿 / SARU / SAMURAI MEDITATION
+MUSIC above the hat, `assets/saru-short-cover.jpg`). Lines: northernmost monkeys → Nagano hot springs all winter → mother and
+baby → samurai stops to rest → 無事是貴人 vertical, ready-made → "SARU — 2 hours on the channel". Music yoroi 1635822
+(rejected from the album) from 0:40, −13.5 LUFS. Facts: Japanese macaques are the northernmost non-human primates; Jigokudani (Nagano).
+
+## Short copy
+Title:
+```
+Snow Monkeys Bathe in Hot Springs All Winter 🐒♨️
+```
+Description:
+```
+Saru (猿), the monkey. Japanese macaques live farther north than any other monkey on Earth, and in the mountains of Nagano they warm themselves in hot springs all winter. A samurai on a long road stops to rest beside them: buji kore kinin, free of all doing, that is the noble one.
+
+Full 2-hour samurai meditation music on the channel: [SARU link]
+
+#shorts #snowmonkeys #onsen #samurai #samuraimusic #zenmusic
+```
+Tags:
+```
+saru, snow monkeys, japanese macaque, snow monkey hot spring, jigokudani, onsen, nagano, samurai, samurai music, samurai meditation music, japanese zen music, meditation music, shorts
+```
+Pinned:
+```
+♨️ 無事是貴人 — free of all doing, that is the noble one. Full 2 hours of SARU here: [SARU link] 🌿
+```
+**Upload settings:** Related video → SARU long-form · Playlist "StillWave Shorts" · Not for kids · publish the day after SARU.
