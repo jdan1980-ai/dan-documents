@@ -34,6 +34,8 @@ Not a magic switch — it widens the funnel; retention and thumbnails still deci
 | 6 | French | `fr` | High-RPM market + Africa/Canada reach |
 | 7 | Russian | `ru` | Large CIS audience, few localized ambient channels |
 | 8 | Indonesian | `id` | Fast-growing YouTube market, big study-music demand |
+| 9 | Hebrew | `he` (Studio: Hebrew) | Test from 2026-12-21: the channel country is Israel. RTL text; keep kanji, romaji, brand and English hashtags as is |
+| + | Polish | `pl` | Added on request (INU, KITSUNE, UMA) |
 
 Re-check after 30 days in **Studio → Analytics → Audience → Top geographies**; swap out languages that bring nothing and add the countries that show up.
 
@@ -61,6 +63,7 @@ Start translated titles with one of these.
 | fr | musique de concentration, musique pour travailler | musique pour étudier | musique pour dormir, musique relaxante | bruit de pluie, méditation |
 | ru | музыка для концентрации, музыка для работы | музыка для учёбы | музыка для сна, спокойная музыка | звуки дождя, медитация |
 | id | musik fokus, musik kerja | musik untuk belajar | musik tidur, musik santai | suara hujan, meditasi |
+| he | מוזיקה לריכוז, מוזיקה לעבודה | מוזיקה ללימודים | מוזיקה לשינה, מוזיקה מרגיעה | צלילי גשם, מדיטציה |
 
 **Title formula:** `[native keyword] — [scene, translated] | [length] [2–3 use cases]` — max 100 chars.
 
