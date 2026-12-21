@@ -24,6 +24,8 @@ Not a magic switch — it widens the funnel; retention and thumbnails still deci
 
 ## Target languages (priority order)
 
+**From 2026-12-21 every NEW long-form video gets all 11 below (8 standard + Polish, Hebrew, Ukrainian). Published videos are not back-filled.**
+
 | # | Language | Studio code | Why |
 |---|----------|-------------|-----|
 | 1 | Japanese | `ja` | Matches channel aesthetic; 作業用BGM is one of the biggest music-for-work niches on YouTube |

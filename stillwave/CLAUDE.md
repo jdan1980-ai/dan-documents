@@ -250,7 +250,7 @@ StillWave — Lantern Glow Focus | 3H Late Night Coding
 - **No text on thumbnail image** — the title handles itself in YouTube UI
 - **No glow / effects on text anywhere** — plain solid colors only when text is needed
 - **Default YouTube copy in English** (descriptions, titles, tags, hashtags, pinned comment)
-- **Every long-form video also gets localized title + short description** in 8 languages (ja, es, pt-BR, ko, de, fr, ru, id), added via YouTube Studio → Subtitles → Title & description — never as a multi-language wall in the main description. Rules, keyword bank and channel About translations: `localization.md`
+- **Every long-form video also gets localized title + short description** in 11 languages (ja, es, pt-BR, ko, de, fr, ru, id, pl, he, uk — pl/he/uk for every NEW long-form video from 2026-12-21; already-published videos are not back-filled), added via YouTube Studio → Subtitles → Title & description — never as a multi-language wall in the main description. Rules, keyword bank and channel About translations: `localization.md`
 
 ---
 
@@ -279,7 +279,7 @@ When the user types one of these in chat, follow the trigger spec exactly.
 9. **Hashtags** (3-5)
 10. **Pinned Comment** (subscription CTA + engagement question)
 11. **A/B Title Variant**
-12. **🌍 Translations** — title + short description in 8 languages per `localization.md` (native keyword first, not literal translation)
+12. **🌍 Translations** — title + short description in 11 languages per `localization.md` (8 standard + pl, he, uk) (native keyword first, not literal translation)
 
 ### `SWS: [тема]` → SHORTS package
 
