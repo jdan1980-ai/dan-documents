@@ -28,7 +28,7 @@ Description:
 ```
 Tsuru (鶴), the red-crowned crane. In the old Japanese tale Tsuru no Ongaeshi, a poor man frees a crane from a trap. That winter a young woman comes to his door and weaves cloth of wonder, asking only that he never watch her work. When he looks, he sees a crane at the loom, weaving with her own feathers. In Japan the crane is a sign of long life and faithful love: tsuru wa sennen, the crane lives a thousand years.
 
-Full 2-hour samurai meditation music on the channel: [TSURU link]
+Full 2-hour samurai meditation music on the channel: https://youtu.be/zbtuZPssE0g
 
 #shorts #tsuru #crane #japanesefolklore #samuraimusic #zenmusic
 ```
@@ -38,7 +38,7 @@ tsuru, crane, red crowned crane, japanese crane, tsuru no ongaeshi, crane wife, 
 ```
 Pinned:
 ```
-🌀 鶴は千年 — the crane lives a thousand years. Full 2 hours of TSURU here: [TSURU link] 🌿
+🌀 鶴は千年 — the crane lives a thousand years. Full 2 hours of TSURU here: https://youtu.be/zbtuZPssE0g 🌿
 ```
 **Upload settings:** Related video → TSURU long-form · Playlist "StillWave Shorts" · Not for kids · publish the day after TSURU.
 
@@ -140,7 +140,7 @@ Use it for:
 (the cycle repeats until 2:00:00)
 
 More from StillWave Zen:
-INU — Samurai Meditation Music, Through the Snow With the Akita: [INU link]
+INU — Samurai Meditation Music, Through the Snow With the Akita: https://youtu.be/SwRNFkhkulA
 MASAMUNE — Samurai Meditation Music, the One-Eyed Dragon: https://youtu.be/DtnQjBGgexA
 KITSUNE — Samurai Meditation Music, Walking With the Fox: https://youtu.be/esV2qbkdG1c
 MICHI — Samurai Meditation Music for the Long Path: https://youtu.be/09s6xEuu3dQ

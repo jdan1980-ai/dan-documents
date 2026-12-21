@@ -374,7 +374,7 @@ Description:
 ```
 Inu (犬), the dog. The Akita comes from the snowy mountains of northern Japan and is known for one thing above all: loyalty. Hachikō, the Akita who waited for his master at Shibuya Station for almost ten years, became its symbol. A samurai and his Akita walk side by side through the storm: isshin dōtai, one heart, one body.
 
-Full 2-hour samurai meditation music on the channel: [INU link]
+Full 2-hour samurai meditation music on the channel: https://youtu.be/SwRNFkhkulA
 
 #shorts #akita #hachiko #samurai #samuraimusic #zenmusic
 ```
@@ -384,6 +384,6 @@ inu, akita, akita inu, hachiko, loyal dog, samurai and dog, samurai dog, isshin 
 ```
 Pinned:
 ```
-🌀 一心同体 — one heart, one body. Full 2 hours of INU here: [INU link] 🌿
+🌀 一心同体 — one heart, one body. Full 2 hours of INU here: https://youtu.be/SwRNFkhkulA 🌿
 ```
 **Upload settings:** Related video → INU long-form · Playlist "StillWave Shorts" · Not for kids · publish the day after INU.
