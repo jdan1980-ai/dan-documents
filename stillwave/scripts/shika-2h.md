@@ -1,0 +1,136 @@
+# SHIKA — The Deer at First Snow (2 Hours)
+
+Video: 14 storyboard stills, `assets/shika-cycle.py`, 20 s per shot (4:40 loop).
+Thumbnail: `assets/shika-2h-thumb.jpg` (frame 14). Music: not chosen yet, so no tracklist/timestamps.
+
+## Title
+```
+Samurai Meditation Music for Deep Focus — SHIKA | The Deer at First Snow (2 Hours)
+```
+## A/B title
+```
+Japanese Zen Music for Sleep & Focus — SHIKA | A Samurai and a Deer in the Snow (2 Hours)
+```
+## Description
+```
+Samurai meditation music for deep focus, study and sleep: two hours of calm Japanese zen music in a cedar forest at first snow.
+
+A samurai walks alone among the old cedars. Across the stream a deer is watching him. He sits down, stays still and asks for nothing, and after a while the deer comes to stand beside him. When it leaves, he does not follow.
+
+閑坐聴松風 — kanza shōfū o kiku: sit quietly and listen to the wind in the pines.
+
+In Nara, deer have long been honoured as messengers of the gods.
+
+Use this Japanese ambient music for deep work, studying, reading, meditation or falling asleep. Shakuhachi, koto and soft nature ambience, no vocals.
+
+Follow StillWave for new samurai meditation music.
+
+#samuraimusic #japanesemusic #meditationmusic #zenmusic #deepfocus #studymusic #sleepmusic
+```
+## Tags
+```
+samurai meditation music,japanese zen music,samurai music,japanese music,zen music,deep focus music,study music,sleep music,meditation music,shakuhachi music,koto music,japanese flute music,japanese ambient,relaxing music,calming music,samurai,japanese deer,sika deer,winter ambience,snow forest ambience,focus music,stress relief music,shika
+```
+## Pinned comment
+```
+鹿 SHIKA. The samurai did not call the deer. He only sat still long enough for it to come.
+What are you working on while this plays? 🦌❄️
+```
+## Translations (title / description)
+
+### Japanese
+```
+侍の瞑想音楽 — 鹿 SHIKA｜初雪の鹿（2時間）
+```
+```
+初雪の杉林で聴く、集中・勉強・睡眠のための侍の瞑想音楽。尺八と琴の静かな和風アンビエント、2時間。
+```
+### Spanish
+```
+Música samurái para meditar y concentrarse — SHIKA | El ciervo en la primera nieve (2 horas)
+```
+```
+Dos horas de música zen japonesa para concentrarse, estudiar y dormir, en un bosque de cedros con la primera nieve.
+```
+### Portuguese (Brazil)
+```
+Música samurai para meditação e foco — SHIKA | O cervo na primeira neve (2 horas)
+```
+```
+Duas horas de música zen japonesa para foco, estudo e sono, numa floresta de cedros sob a primeira neve.
+```
+### Korean
+```
+사무라이 명상 음악 — SHIKA | 첫눈 속의 사슴 (2시간)
+```
+```
+첫눈 내리는 삼나무 숲에서 듣는 집중·공부·수면을 위한 일본 선 음악 2시간.
+```
+### German
+```
+Samurai-Meditationsmusik zum Fokussieren — SHIKA | Der Hirsch im ersten Schnee (2 Std.)
+```
+```
+Zwei Stunden japanische Zen-Musik zum Konzentrieren, Lernen und Einschlafen, in einem Zedernwald im ersten Schnee.
+```
+### French
+```
+Musique samouraï pour méditer et se concentrer — SHIKA | Le cerf et la première neige (2 h)
+```
+```
+Deux heures de musique zen japonaise pour se concentrer, étudier et dormir, dans une forêt de cèdres sous la première neige.
+```
+### Russian
+```
+Самурайская музыка для медитации и концентрации — SHIKA | Олень и первый снег (2 часа)
+```
+```
+Два часа японской дзен-музыки для работы, учёбы и сна в кедровом лесу под первым снегом.
+```
+### Indonesian
+```
+Musik Meditasi Samurai untuk Fokus — SHIKA | Rusa di Salju Pertama (2 Jam)
+```
+```
+Dua jam musik zen Jepang untuk fokus, belajar, dan tidur, di hutan cedar saat salju pertama turun.
+```
+### Polish
+```
+Samurajska muzyka do medytacji i skupienia — SHIKA | Jeleń w pierwszym śniegu (2 godz.)
+```
+```
+Dwie godziny japońskiej muzyki zen do skupienia, nauki i snu w cedrowym lesie w pierwszym śniegu.
+```
+### Hebrew
+```
+מוזיקת מדיטציה סמוראית לריכוז — SHIKA | האייל בשלג הראשון (שעתיים)
+```
+```
+שעתיים של מוזיקת זן יפנית לריכוז, ללמידה ולשינה, ביער ארזים בשלג הראשון.
+```
+### Ukrainian
+```
+Самурайська музика для медитації та зосередження — SHIKA | Олень і перший сніг (2 години)
+```
+```
+Дві години японської дзен-музики для роботи, навчання та сну в кедровому лісі під першим снігом.
+```
+
+## Short
+
+Title:
+```
+He Sat Still Until the Deer Came 🦌❄️
+```
+Description:
+```
+A samurai, a deer and the first snow. 閑坐聴松風: sit quietly, listen to the wind in the pines.
+
+Full 2-hour samurai meditation music: [SHIKA link]
+
+#shorts #samurai #japanesemusic #zenmusic #deer
+```
+Pinned comment:
+```
+Would you have stayed still? 🦌 Full 2 hours here: [SHIKA link]
+```
