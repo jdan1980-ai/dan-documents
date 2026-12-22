@@ -1,23 +1,22 @@
 #!/usr/bin/env python3
-"""SHIKA story cycle (16:9): the saru-cycle.py method on six storyboard stills: brightened and upscaled
+"""SHIKA story cycle (16:9): the saru-cycle.py method on the picked storyboard stills: brightened and upscaled
 here, low mist, falling snow, slow push-in, soft dissolves, seamless loop. No video model.
-Usage: python3 -I shika-cycle.py ASSETS_DIR OUT.mp4 [hold_seconds=30] [width=1920]
+Usage: python3 -I shika-cycle.py ASSETS_DIR OUT.mp4 [hold_seconds=20] [width=1920]
 """
 import sys, os, subprocess
 import numpy as np, cv2
 D, out = sys.argv[1], sys.argv[2]
-HOLD = float(sys.argv[3]) if len(sys.argv) > 3 else 30.0
+HOLD = float(sys.argv[3]) if len(sys.argv) > 3 else 20.0
 W = int(sys.argv[4]) if len(sys.argv) > 4 else 1920
 FPS, XF, ZOOM = 24, 2.0, 0.035                  # dissolve seconds, push-in amount per shot
 H = W * 9 // 16 // 2 * 2; S = W / 1000.0        # layouts measured on a 1000 x 562 preview
 
 # file, push-in focus (x, y), steam: x0, x1, top (fully faded), peak, bottom (fades out by), strength
-SHOTS = [('shika-02.jpg', (500, 300), (0, 1000, 120, 280, 400, 0.18)),
-         ('shika-06.jpg', (700, 320), (0, 640, 180, 330, 430, 0.26)),
-         ('shika-07.jpg', (660, 250), (0, 1000, 250, 430, 540, 0.14)),
-         ('shika-10.jpg', (620, 340), (0, 640, 180, 340, 450, 0.26)),
-         ('shika-14.jpg', (520, 330), (0, 1000, 200, 370, 470, 0.20)),
-         ('shika-16.jpg', (600, 340), (350, 1000, 220, 350, 430, 0.24))]
+# frame number in the storyboard, push-in focus (x, y), mist strength (close-ups get less)
+PICK = [(1, (480, 330), .18), (3, (560, 300), .08), (4, (620, 300), .22), (5, (660, 250), .20), (6, (700, 320), .24),
+        (7, (660, 250), .14), (9, (540, 240), .04), (10, (620, 340), .24), (12, (640, 300), .20), (14, (520, 330), .20),
+        (16, (500, 360), .22), (17, (540, 340), .18), (20, (500, 320), .18), (21, (500, 420), .10)]
+SHOTS = [(f'shika-{n:02d}.jpg', f, (0, 1000, 170, 350, 470, k)) for n, f, k in PICK]
 K = len(SHOTS); T = K * HOLD; N = int(round(T * FPS))
 yy, xx = np.mgrid[0:H, 0:W].astype(np.float32) / S
 
@@ -30,7 +29,8 @@ def grade(path):
     """1376 px storyboard frame -> delivery size, lifted shadows, a little less blue."""
     f = cv2.resize(cv2.imread(path), (W, H), interpolation=cv2.INTER_LANCZOS4).astype(np.float32)
     f = np.clip(f * 1.25 - cv2.GaussianBlur(f, (0, 0), 1.2) * 0.25, 0, 255)       # mild unsharp mask
-    f = 255 * (f / 255) ** 0.80
+    g = 0.70 if path.endswith('-21.jpg') else 0.80
+    f = 255 * (f / 255) ** g
     return np.clip(f * np.array([0.96, 1.0, 1.035], np.float32), 0, 255).astype(np.float32)   # BGR
 IMG = [grade(os.path.join(D, f)) for f, _, _ in SHOTS]
 MSK = [mask(*m) for _, _, m in SHOTS]
