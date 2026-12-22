@@ -1,6 +1,6 @@
 # SHIKA — The Deer at First Snow (2 Hours)
 
-Video: 14 storyboard stills, `assets/shika-cycle.py`, 20 s per shot (4:40 loop).
+Video: 11 storyboard stills, `assets/shika-cycle.py`, 20 s per shot (3:40 loop). Frames 3, 5, 14 removed (face / hand).
 Thumbnail: `assets/shika-2h-thumb.jpg` (frame 14). Music: not chosen yet, so no tracklist/timestamps.
 
 ## Title
