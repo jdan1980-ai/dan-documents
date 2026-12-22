@@ -28,6 +28,34 @@ A = cv2.GaussianBlur(cv2.dilate(m, np.ones((3, 3), np.uint8)).astype(np.float32)
 if len(sys.argv) > 6:
     cv2.imwrite(sys.argv[6], (A * 255).astype(np.uint8))
 
+# the plate has big concentric rings where the monkeys were: soften them vertically (they are flat arcs)
+def ellipse(cx_, cy_, rx, ry):        # soft ellipse, coordinates on a 1000-wide preview
+    return np.clip(1.6 - 1.6 * np.sqrt(((xx - cx_) / rx) ** 2 + ((yy - cy_) / ry) ** 2), 0, 1).astype(np.float32)
+R = ellipse(425, 470, 150, 62)[..., None]
+P = P * (1 - R) + cv2.GaussianBlur(P, (0, 0), sigmaX=2 * S, sigmaY=9 * S) * R
+
+# living water: small rings travel out from each monkey's waterline plus a faint overall swell
+WATER = np.zeros((H, W), np.float32)
+cv2.fillPoly(WATER, [(np.array([(0, 405), (190, 382), (350, 372), (500, 370), (600, 380), (700, 397), (780, 418),
+                                (712, 452), (690, 478), (600, 484), (515, 530), (540, 563), (0, 563)]) * S).astype(np.int32)], 1.0)
+WATER = cv2.GaussianBlur(WATER, (0, 0), 5 * S)
+RINGS = []
+for mx, my in ((355, 478), (458, 447), (545, 505)):      # monkeys: centre x, waterline y
+    dx, dy = xx - mx, (yy - my) * 3.2
+    r = np.sqrt(dx * dx + dy * dy)
+    RINGS.append((r, np.exp(-r / 70) * np.clip((r - 30) / 20, 0, 1), dy / (r + 1e-3)))
+BODY = np.zeros((H, W), np.float32)                      # monkey bodies above water must not wobble
+for mx, my in ((355, 478), (458, 447), (545, 505)):
+    BODY = np.maximum(BODY, ((np.abs(xx - mx) < 55) & (yy < my)).astype(np.float32))
+def water(fr, a, k):
+    p = k[1] / T
+    off = 0.35 * np.sin(2 * np.pi * (yy / 9 + xx / 140 - 6 * p)) + 0.25 * np.sin(2 * np.pi * (yy / 15 - xx / 90 - 4 * p))
+    for r, fall, direction in RINGS:
+        off = off + 2.4 * fall * direction * np.sin(2 * np.pi * (r / 24 - 9 * p))
+    w_ = warp(WATER, near, k[0]) * (1 - warp(BODY, near, k[0]) * np.clip(a * 2, 0, 1))
+    off = (off * w_ * S).astype(np.float32)
+    return cv2.remap(fr, X.astype(np.float32), (Y + off).astype(np.float32), cv2.INTER_LINEAR, borderMode=cv2.BORDER_REFLECT)
+
 # depth: how much each pixel grows at the top of the push-in
 NEAR, FAR = 0.045, 0.008
 def smooth(a, b, v):
@@ -101,6 +129,7 @@ for i in range(N):
     a = np.clip(a, 0, 1)
     fg = warp(O, near, k) * (1 - 0.3 * st) + STEAM_RGB * 0.3 * st
     fr = fr * (1 - a) + fg * a
+    fr = water(fr, a[..., 0], (k, t))
     sn = snow(t)[..., None]
     fr = fr * (1 - sn) + SNOW_RGB * sn
     enc.stdin.write(np.clip(fr, 0, 255).astype(np.uint8).tobytes())
