@@ -36,8 +36,9 @@ P = P * (1 - R) + cv2.GaussianBlur(P, (0, 0), sigmaX=2 * S, sigmaY=9 * S) * R
 
 # living water: small rings travel out from each monkey's waterline plus a faint overall swell
 WATER = np.zeros((H, W), np.float32)
-cv2.fillPoly(WATER, [(np.array([(0, 405), (190, 382), (350, 372), (500, 370), (600, 380), (700, 397), (780, 418),
-                                (712, 452), (690, 478), (600, 484), (515, 530), (540, 563), (0, 563)]) * S).astype(np.int32)], 1.0)
+cv2.fillPoly(WATER, [(np.array([(0, 412), (190, 394), (350, 382), (500, 379), (600, 388), (690, 402), (740, 418),
+                                (680, 448), (640, 478), (560, 486), (515, 505), (495, 535), (505, 563), (0, 563)]) * S).astype(np.int32)], 1.0)
+SAMURAI = A * (xx > 625)                                 # never wobble the samurai
 WATER = cv2.GaussianBlur(WATER, (0, 0), 5 * S)
 RINGS = []
 for mx, my in ((355, 478), (458, 447), (545, 505)):      # monkeys: centre x, waterline y
@@ -53,6 +54,7 @@ def water(fr, a, k):
     for r, fall, direction in RINGS:
         off = off + 2.4 * fall * direction * np.sin(2 * np.pi * (r / 24 - 9 * p))
     w_ = warp(WATER, near, k[0]) * (1 - warp(BODY, near, k[0]) * np.clip(a * 2, 0, 1))
+    w_ = w_ * (1 - np.clip(warp(cv2.dilate(SAMURAI, np.ones((15, 15), np.uint8)), near, k[0]), 0, 1))
     off = (off * w_ * S).astype(np.float32)
     return cv2.remap(fr, X.astype(np.float32), (Y + off).astype(np.float32), cv2.INTER_LINEAR, borderMode=cv2.BORDER_REFLECT)
 
