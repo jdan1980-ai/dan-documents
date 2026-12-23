@@ -10,6 +10,8 @@ This file provides guidance to Claude Code when working in this repository.
 
 ### BrainCatAI (`/braincatai`)
 
+**Paused (noted 2026-12-23):** no videos for about six months. Do not suggest it or plan work for it unless the user brings it up.
+
 YouTube Shorts channel — animated AI cat (Brain) explains cat psychology and brain-bending facts.
 
 **Pipeline:** 8 scenes → image in Nano Banana → animation in Veo 3 → assembly in Google Vids.
@@ -30,6 +32,10 @@ KEY=$(cat /root/.config/youtube-api-key)
 curl -s "https://www.googleapis.com/youtube/v3/channels?key=$KEY&id=UCMKcrIw1l1u_WU0M9Cv-DKw&part=statistics" | jq
 curl -s "https://www.googleapis.com/youtube/v3/playlistItems?key=$KEY&playlistId=UUMKcrIw1l1u_WU0M9Cv-DKw&maxResults=50&part=contentDetails" | jq
 ```
+
+### Seven Lights (`/sevenlights`)
+
+Active ambient channel (Solfeggio / chakra sleep music, ~3-hour videos, launched 2026-11-06). Rules: `sevenlights/CLAUDE.md`, currently on branch `claude/healing-hour-new-album-5PSAR`.
 
 ### StillWave (`/stillwave`)
 
