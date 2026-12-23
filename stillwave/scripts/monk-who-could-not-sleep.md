@@ -1,7 +1,7 @@
 # The Monk Who Could Not Sleep — Zen Story for Sleep #1
 
-**Status:** 📝 script ready · voice, image, music, upload: not started
-**Series:** Zen Stories for Sleep (test of 4) · **Length:** ~52 min at 105 words/min, pauses included (estimate)
+**Status:** 📝 script ready · 🎙️ voice ready · image, music, upload: not started
+**Series:** Zen Stories for Sleep (test of 4) · **Length:** 42 min 10 s (finished voice track, pauses included)
 **Clean text for the voice generator:** `monk-who-could-not-sleep-voice.txt`
 
 ## О чём история (кратко по-русски)
@@ -718,7 +718,8 @@ Good night.
 ## 2. Voice direction
 
 - One low, warm, unhurried voice (male or female). Use the same voice for all 4 test stories.
-- About 105 words/min; slow to about 90 from Part 10 on. No acted character voices.
+- **Used for #1:** George (British, vidIQ, `JBFqnCBsd6RMkjVDRZzb`), slowed to 85%, and to 80% from Part 10 on. Level about -20 LUFS.
+- No acted character voices.
 - Pronunciation: Ren (ren), Genkai (GEN-kai, hard g), Daigo (DYE-go), Sōta (SOH-ta), Rōshi (ROH-shee), unsui (OON-swee), tenzo (TEN-zo), Dōgen (DOH-gen, hard g), karesansui (KA-reh-SAN-swee), mujō (moo-JOH), Jizō (jee-ZOH), Hōgejaku (HOH-geh-JAH-koo).
 - Generate part by part, so a mispronounced name means redoing one part only.
 
@@ -797,16 +798,16 @@ For nights when:
 
 Chapters
 00:00 Welcome
-01:40 The nineteenth night
-05:47 The strange job
-10:01 The kitchen
-14:52 The garden
-20:12 The pond
-26:05 The bell
-31:09 The gate
-37:31 The report
-41:45 Off duty
-46:21 The night goes on without you
+01:20 The nineteenth night
+04:26 The strange job
+07:45 The kitchen
+11:29 The garden
+15:40 The pond
+20:26 The bell
+24:24 The gate
+29:18 The report
+32:45 Off duty
+36:44 The night goes on without you
 
 放下 — put it down.
 
@@ -815,7 +816,7 @@ Chapters
 #zenstories #sleepstory #buddhistwisdom #lettinggo #stillwave
 ```
 
-> Главы рассчитаны по темпу 105 слов/мин. **Замените на реальные таймкоды после монтажа.**
+> Таймкоды сняты с готовой озвучки. Они верны, если голос начинается с 00:00; если добавите заставку, сдвиньте их.
 
 ## 9. Tags
 
