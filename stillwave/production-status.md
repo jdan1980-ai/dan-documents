@@ -27,6 +27,14 @@ After publish (May 10, 14:00):
 | `bonsai-desk-night-2h` | Deep Focus Music — Bonsai Desk Late Night | 2H | ✅ | ⏳ | ⏳ | ⏳ | ⏳ | ⏳ |
 | `lantern-glow-study-3h` | Quiet Hours Focus Music — Lantern Glow Study | 3H | ✅ | ⏳ | ⏳ | ⏳ | ⏳ | ⏳ |
 
+## Zen Stories for Sleep — test of 4 (narrated)
+
+Compare each story with the music videos at the same age (28 days) before deciding on a separate channel.
+
+| # | Slug | Length | 📝 | 🎙️ voice | 🎵 | 🎨 | 🎬 | 🎞️ | 📤 |
+|---|------|--------|----|----|----|----|----|----|----|
+| 1 | `monk-who-could-not-sleep` | ~52 min (est.) | ✅ | ⏳ | ⏳ | ⏳ | ⏳ | ⏳ | ⏳ |
+
 ## Phase 1 batch — week of May 13–19
 
 These are the first 3 hybrid-format videos for the gradual transition (Phase 1 = 1 of 4 / week, but we're running 3 as a test batch). Each script file under `scripts/` has the full 11-item `SW:` package: Suno A + Suno B + NanoBanana 16:9 + NanoBanana 9:16 + ffmpeg command + Title + Description + Tags + Hashtags + Pinned comment + A/B variant.
