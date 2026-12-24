@@ -4,7 +4,6 @@ Usage: python3 -I sleep8h-compose-thumb.py   -> sleep8h-thumb.jpg (1280x720), sl
 from pathlib import Path
 from PIL import Image, ImageDraw, ImageFilter, ImageFont, ImageEnhance
 HERE = Path(__file__).parent
-KANJI = str(HERE / "fonts" / "YujiBoku-Regular.ttf")
 BOLD = "/usr/share/fonts/truetype/liberation/LiberationSerif-Bold.ttf"
 src = Image.open(HERE / "sleep8h-source.jpg").convert("RGB")
 src.resize((1920, 1080), Image.LANCZOS).save(HERE / "sleep8h-intro.jpg", "JPEG", quality=93)
@@ -23,7 +22,6 @@ def line(text, size, x, y, fill, font=BOLD):
 
 line("8 HOURS", 150, 50, 40, WHITE)
 line("SLEEP MUSIC", 88, 54, 205, GOLD)
-line("BLACK SCREEN", 66, 56, 315, WHITE)
-line("眠", 150, 1090, 34, WHITE, KANJI)
+line("BLACK SCREEN", 82, 54, 315, WHITE)
 img.convert("RGB").save(HERE / "sleep8h-thumb.jpg", "JPEG", quality=92, optimize=True)
 print("saved")
