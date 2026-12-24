@@ -10,6 +10,8 @@ This file provides guidance to Claude Code when working in this repository.
 
 ### BrainCatAI (`/braincatai`)
 
+**Paused (noted 2026-12-23):** no videos for about six months. Do not suggest it or plan work for it unless the user brings it up.
+
 YouTube Shorts channel — animated AI cat (Brain) explains cat psychology and brain-bending facts.
 
 **Pipeline:** 8 scenes → image in Nano Banana → animation in Veo 3 → assembly in Google Vids.
@@ -31,6 +33,10 @@ curl -s "https://www.googleapis.com/youtube/v3/channels?key=$KEY&id=UCMKcrIw1l1u
 curl -s "https://www.googleapis.com/youtube/v3/playlistItems?key=$KEY&playlistId=UUMKcrIw1l1u_WU0M9Cv-DKw&maxResults=50&part=contentDetails" | jq
 ```
 
+### Seven Lights (`/sevenlights`)
+
+Active ambient channel (Solfeggio / chakra sleep music, ~3-hour videos, launched 2026-11-06). Rules: `sevenlights/CLAUDE.md`, currently on branch `claude/healing-hour-new-album-5PSAR`.
+
 ### StillWave (`/stillwave`)
 
 YouTube channel — Japanese ambient · meditation · sleep · focus music. Handle: @stillwavezen.
@@ -43,10 +49,11 @@ YouTube channel — Japanese ambient · meditation · sleep · focus music. Hand
 - `stillwave/competitor-tracker.md` — 5 tracked competitors
 - `stillwave/content-ideas.md` — backlog (output of GAP/CAL runs)
 - `stillwave/production-status.md` — pipeline tracker
+- `stillwave/localization.md` — titles/descriptions in 8 languages (ja, es, pt-BR, ko, de, fr, ru, id) — long-form videos only
 
 **Trigger summary** (full spec in `stillwave/CLAUDE.md`):
-- `SW: [тема]` → 11-item long-video package (Suno + Nano + Flow + YouTube copy)
-- `SWS: [тема]` → 11-item Shorts package
+- `SW: [тема]` → 12-item long-video package (Suno + Nano + Flow + YouTube copy + translations)
+- `SWS: [тема]` → 11-item Shorts package (no translations)
 - `GAP: SW` → top 10 unused themes + top 3 recommendations
 - `CAL: [месяц]` → analytics + monthly calendar (4 videos / week)
 - `THUMB: [тема]` → 4 Canva variants
@@ -84,6 +91,13 @@ If editing the script's title, scenes, or VO, **re-verify tags reflect the new t
 - VO must work for kids AND adults — no jargon, no scary words. See `style-guide.md` §9 swap table.
 - Scientist/doctor/detective/etc. costume scenes — see `style-guide.md` §2 thematic costumes table. Wardrobe must keep collar + heart tag visible at the V-cut neckline.
 - **Visualize the VO literally — show, don't pose.** If the VO names a concrete thing or action, the visual must literally show it (Brain licking the hair, holographic mother+kitten, thought-bubble of clumsy kitten, etc.). Generic "Brain sits with X expression" wastes Veo 3 credits. See `style-guide.md` §5d for tools (holograms, thought-bubbles, off-frame humans, costumes).
+
+## Long tasks on the user's computer (agreed 2026-12-24)
+
+- **Before** giving a command or export to run on the user's computer, work out the **total** time for the full job (not just a short test) and say it first. Extrapolate from the test run.
+- Offer the **fastest** way first. Do not render hours of identical frames: encode one short piece and repeat it with `-c copy`.
+- Their Windows PC (PowerShell 5.1, ffmpeg installed) encodes 1080p at only ~2-3x (about 20-30 fps). CapCut export of an 8-hour video is 16-48 GB.
+- Make it **one pasteable PowerShell block** (downloading `.bat` files fails for them). Windows hides extensions, so check for names like `.jpg.jpg`.
 
 ## Notes
 

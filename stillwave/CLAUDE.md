@@ -129,6 +129,50 @@ For specific length use `-t 7200` (2H), `-t 10800` (3H), `-t 28800` (8H).
 - **Loop must be perfectly seamless** — last frame matches first frame. The looped audio is 2–3 hours long, so any seam shows up 900+ times. Pick repeating cycles for typewriter screen text and rain to ensure clean loop join.
 - **Subtle, not dramatic** — viewers leave this on for hours. Distracting motion = swipe-away.
 
+### Walking-shot start frame — checklist BEFORE approving a still for Flow / any video model
+
+Claude checks every point itself (measure the pixels, don't eyeball the preview) and rejects the still if one fails. Learned the hard way on INU (5 failed generations):
+
+1. **Walker exactly on the vertical centre line** of the frame, seen straight from behind. Off-centre walker → the model walks him diagonally.
+2. **Goal (gate / temple / moon) on the same centre line, far on the horizon**, small enough not to grow during an 8-s push-in.
+3. **Nothing near the camera** (statues, steps, trees, edges of a path) — anything close slides out of frame and breaks the loop. Foreground = empty, repeating ground (snowfield, path).
+4. **Straight footprint line from bottom centre to the feet** — tells the model the direction.
+5. **Figures ≤ ¼ of frame height**, with room on every side.
+6. **Storm / smoke / fire already at full strength** in the still.
+7. Exactly two swords, thrust through the obi at the left hip, angled back.
+8. **Clean downloaded file only, never a screenshot.** Start frame only — never the same first + last frame (figures then stand still).
+9. **Video prompt for a walker toward the camera:** never write "the camera moves at his speed so he stays the same size" — on TSURU 16:9 the model then kept him in place and walked him BACKWARD. Describe his front explicitly (chest, crossed kimono collar, hilts at the front of the belt, toes toward the camera), "steps forward toward the camera", and let the camera pull back a little slower than he walks; the growth is removed in post (scale lock about the vanishing point, as on INU).
+10. **Face never visible** (user rule). A walker toward the camera always risks the model rendering a face (TSURU 16:9: an ugly face once he turned toward us). Prefer walking AWAY from the camera toward a goal at infinity (the sun, the moon) on the centre line. If the still is backlit (dark silhouette, face hidden), front vs back is ambiguous — the model then picks a side and may turn the figure 180° mid-clip (TSURU: walked away 0–2.5 s, turned, walked toward us). So the still must show the side unambiguously: back view = obi knot at the back, scabbards pointing back toward the camera, soles of the lifted foot.
+
+### Realism / film look — mandatory for every samurai still (from 2026-12-13)
+
+User feedback on MASAMUNE: it looked like a video game / fairy tale ("детские игры"). Target look: a live-action historical film — the feel of *The Last Samurai* (2003) or Kurosawa — as close to reality as possible. Do NOT put film titles in the prompt; describe the look instead. Every samurai still prompt must include:
+- **Shot on 35 mm film**, natural film grain, slight softness, real lens (no CGI sharpness, no glossy render).
+- **Natural, motivated light only**: overcast daylight, dusk, real firelight; no glowing halos, no magical rim light.
+- **Muted earthy palette**: desaturated greens, browns, greys, cold blue-grey; fire is small and dim-orange, not saturated.
+- **Weathered, imperfect world**: uneven old stones, moss, mud, worn wood, irregular spacing — nothing evenly repeated (no rows of identical lamps).
+- **Real-scale sky**: the moon small and pale, as it really looks; no giant glowing crescent.
+- **Real armour and clothing**: worn lacquer, faded cord, frayed cloth, dirt and snow on the hem; helmet crests heavy and solid, never thin horn-like wires.
+- **Real people and animals proportions**, nothing stylised or cute.
+Reject a still in review if it reads as a game, fantasy poster or toy.
+
+### Image review standard — every still the user sends (from 2026-12-14)
+
+The user wants only proven, optimized images that pull in new viewers. Review every still as a **professional photographer AND a YouTube growth expert**, unprompted and in full — never stop at the technical checklist. Always check and report:
+- **Click power / channel fit:** does it stand out in a phone feed at thumbnail size? Is the hero subject (the animal, the title object) big enough to read? Is it too similar to a recent upload (same outfit + same setting + same direction = reads as a repeat)? Does the scene match the title?
+- **Photography:** horizon / strong lines must not cut through the neck or chest; light direction consistent (backlit subject = dark with a rim light, not evenly front-lit); clear focal point; balance; depth (foreground / subject / background); contrast with the sky for text.
+- **Realism:** the film-look rule above.
+- **Animation readiness:** the walking-shot checklist above; enough motion already in the still (snow, steam, breath, fire) so the loop is alive.
+- **Thumbnail space:** a calm, text-friendly area (dark enough for white text, or plan dark ink).
+Give a clear verdict (take / regenerate), the reasons ranked by impact, and — if regenerating — the full corrected prompt. Image generations cost the user nothing, so recommend another round whenever a flaw would cost clicks or break the video.
+
+### Loop QA — mandatory before sending ANY loop preview to the user
+
+Run `python3 -I stillwave/assets/inu-tools/loop_qa.py <unit.mp4> <morph_frames>` on the loop unit. Send only on `RESULT PASS`. It checks, per region (each subject separately, the ground ring around the feet, the sky):
+- seam step vs that region's own normal frame step (catches jumps, hopping, ground pulled along)
+- sharpness of the seam frames vs the softest real frames (catches double exposure, smear, "shadow" trails)
+Then also look myself at a contrast-boosted contact sheet of every seam frame per subject (extra/frozen limbs, face/mouth state change, mask edges). Every defect the user had to point out on INU (hop, ground drag, frozen paw, trailing shadow) is now one of these checks; add a new check whenever a new kind of defect slips through.
+
 ### Shorts pipeline (unchanged)
 
 | Stage | Tool |
@@ -205,7 +249,8 @@ StillWave — Lantern Glow Focus | 3H Late Night Coding
 - **Photorealistic cinematic** style (NOT sumi-e / illustration)
 - **No text on thumbnail image** — the title handles itself in YouTube UI
 - **No glow / effects on text anywhere** — plain solid colors only when text is needed
-- **All YouTube copy in English** (descriptions, titles, tags, hashtags)
+- **Default YouTube copy in English** (descriptions, titles, tags, hashtags, pinned comment)
+- **Every long-form video also gets localized title + short description** in 11 languages (ja, es, pt-BR, ko, de, fr, ru, id, pl, he, uk — pl/he/uk for every NEW long-form video from 2026-12-21; already-published videos are not back-filled), added via YouTube Studio → Subtitles → Title & description — never as a multi-language wall in the main description. Rules, keyword bank and channel About translations: `localization.md`
 
 ---
 
@@ -221,7 +266,7 @@ When the user types one of these in chat, follow the trigger spec exactly.
 2. Search top 3 competitor videos on the same topic
 3. Identify content gap before proceeding
 
-**Deliver this 11-item package:**
+**Deliver this 12-item package:**
 
 1. **Suno Prompt A** — Style field (instruments / atmosphere / BPM + locked tail)
 2. **Suno Prompt B** — Lyrics field ([no lyrics, no vocals, instrumental only] + scene structure)
@@ -234,12 +279,13 @@ When the user types one of these in chat, follow the trigger spec exactly.
 9. **Hashtags** (3-5)
 10. **Pinned Comment** (subscription CTA + engagement question)
 11. **A/B Title Variant**
+12. **🌍 Translations** — title + short description in 11 languages per `localization.md` (8 standard + pl, he, uk) (native keyword first, not literal translation)
 
 ### `SWS: [тема]` → SHORTS package
 
 **Pre-production:** Google Trends + competitor Shorts check, identify gap.
 
-**Deliver this 11-item package:**
+**Deliver this 11-item package** (no translations for Shorts — long-form only):
 
 1. **Concept & Hook** (first 2 seconds)
 2. **NanoBanana prompt 9:16** (vertical, 4K, hybrid aesthetic)
@@ -289,6 +335,8 @@ Use Canva ONLY when a special variant is needed (e.g., text overlay for a viral 
 - `competitor-tracker.md` — tracked competitors (Hikari Zen, RollinSound, MERSO, Power Hour Focus, etc.)
 - `content-ideas.md` — backlog (output of `GAP:` and `CAL:` runs)
 - `production-status.md` — pipeline tracker per video
+- `localization.md` — multi-language titles/descriptions: rules, languages, keyword bank, channel About translations
+- `translations-long-videos.md` — translated titles for every long-form video (most viewed first) + description templates
 - `scripts/<slug>.md` — one file per video
 
 ---
