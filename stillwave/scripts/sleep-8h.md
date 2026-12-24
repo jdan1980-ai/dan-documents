@@ -16,6 +16,8 @@ Japanese Sleep Music, Black Screen — Fall Asleep Like a Samurai (8 Hours)
 ```
 Japanese sleep music with a black screen: 8 hours of calm samurai meditation music for deep sleep.
 
+🔥 If this music helps you rest, please Hype this video — it helps our small channel reach more people.
+
 The picture stays for the first two minutes, then the screen fades to black, so no light disturbs you. Soft Japanese flute, koto and slow deep drones. No drums, no vocals, one quiet level from the first minute to the last.
 
 Use this black screen sleep music to fall asleep, to rest with insomnia, for night meditation or quiet night work.
