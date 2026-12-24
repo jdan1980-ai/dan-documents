@@ -1,12 +1,23 @@
 # The Monk Who Could Not Sleep — Zen Story for Sleep #1
 
-**Status:** 📝 script ready · 🎙️ voice ready · image, music, upload: not started
-**Series:** Zen Stories for Sleep (test of 4) · **Length:** 42 min 10 s (finished voice track, pauses included)
+**Status:** 📝 1-hour script ready · 🎙️ voice: 42-min version exists, 1-hour version needs 67 of 194 fragments voiced · image, upload: not started · no music in this video
+**Series:** Zen Stories for Sleep (test of 4) · **Length:** ~60 min (estimate from the real pace of the 42-min track)
 **Clean text for the voice generator:** `monk-who-could-not-sleep-voice.txt`
 
 ## О чём история (кратко по-русски)
 
-Молодой монах Рэн не спит девятнадцатую ночь. Старый учитель Гэнкай даёт ему фонарь и поручение: обойти храм и узнать, что ещё нужно сделать до утра. На кухне рис замачивается сам. В саду лист падает на идеально разровненный гравий. В пруду разбитая луна собирается без чьей-либо помощи. Звук колокола затихает сам. Ворота открыты уже сто лет, и рядом стоит маленький Дзидзо. Рэн понимает, что всё это время «сторожил» завтрашний день, а ночь справляется без него. Он отдаёт фонарь и засыпает. Последние 10 минут почти без сюжета: расслабление тела и медленные повторы.
+Молодой монах Рэн не спит девятнадцатую ночь. Старый учитель Гэнкай даёт ему фонарь и поручение: обойти храм и узнать, что ещё нужно сделать до утра. И добавляет: где-то есть **ещё один сторож**, передай ему привет. Эта загадка ведёт слушателя через весь час.
+
+1. **Кухня:** рис замачивается сам.
+2. **Зал медитации:** подушка Рэна продавлена сильнее всех, но расправляется сама, стоит ему встать.
+3. **Комната сутр:** переписчик Экō нарочно бросает работу на середине строки, чтобы утром было легко начать.
+4. **Сад:** лист падает на идеально разровненный гравий.
+5. **Пруд:** разбитая луна собирается без чьей-либо помощи.
+6. **Баня:** Рэн опускает ноги в тёплую воду и впервые ни о чём не думает.
+7. **Колокол:** звук затихает сам.
+8. **Ворота:** они открыты уже сто лет. Второй сторож найден: это каменный Дзидзо, который триста лет просто стоит и улыбается.
+
+Рэн отдаёт фонарь и засыпает. Последние 10 минут почти без сюжета: расслабление тела и медленные повторы.
 
 **Сюжет и персонажи вымышлены.** Настоящие элементы японского буддизма:
 
@@ -20,6 +31,10 @@
 | Мудзё (無常) | Непостоянство |
 | Луна в воде | Образ из «Гэндзёкоан» Догэна, в пересказе |
 | 108 ударов | Дзёя-но канэ (除夜の鐘), колокол в новогоднюю ночь |
+| Мондзю (文殊) | Бодхисаттва мудрости на льве, статуя в зале медитации |
+| «Врата покоя и радости» | Слова Догэна о сидячей медитации (安楽の法門) |
+| Великая сутра мудрости, 600 свитков | Дайханнякё (大般若経) |
+| Шестнадцать в бане | Дзен-история о 16 бодхисаттвах, понявших истину, войдя в воду |
 | Дзидзо (地蔵) | Покровитель путников и детей |
 | Хōгэдзяку (放下著) | «Положи это», диалог Дзёсю, в пересказе |
 
@@ -35,7 +50,7 @@ Tonight, there is a story from the mountains of old Japan, about a young Zen mon
 
 [pause 3s]
 
-He had tried everything he knew. And then an old man handed him a lantern, and gave him a very strange job.
+He had tried everything he knew. And then, in the middle of the night, an old man handed him a lantern, gave him a very strange job, and told him that somebody else was already doing it.
 
 [pause 4s]
 
@@ -63,7 +78,7 @@ Good. Let us begin.
 
 High in the mountains, where the road becomes a path and the path becomes a stair, there was once a small Zen temple among the cedars.
 
-It was not a famous temple. No lord had ever slept there. No great painting hung on its walls. It had a hall for sitting in silence, a kitchen, a garden of raked gravel, a pond, a bell, and a gate. Eleven monks lived there, and one cat, who belonged to nobody.
+It was not a famous temple. No lord had ever slept there. No great painting hung on its walls. It had a kitchen, a long hall for sitting in silence, a room full of old books, a garden of raked gravel, a pond, a bathhouse, a bell, and a gate. Eleven monks lived there, and one cat, who belonged to nobody.
 
 [pause 4s]
 
@@ -89,7 +104,7 @@ Sleep does not like to be listened for. It stayed away.
 
 [pause 5s]
 
-By the nineteenth night, Ren had become an expert in the ceiling. He knew each beam. He knew the knot in the wood that looked like an eye, and the stain that looked like a small island. Around him, ten monks breathed in and out, slow as tides, and he hated them a little, and then he felt sorry for hating them, and then he lay awake feeling sorry.
+By the nineteenth night, Ren had become an expert in the ceiling. He knew each beam. He knew the knot in the wood that looked like an eye, and the stain that looked like a small island. Around him, the other monks breathed in and out, slow as tides, and he hated them a little, and then he felt sorry for hating them, and then he lay awake feeling sorry.
 
 [pause 5s]
 
@@ -143,7 +158,7 @@ Genkai poured the water. The steam went up and became nothing.
 
 He reached behind him and took a paper lantern from its hook. It was an old one, patched in three places, with a short candle inside. He lit it from the fire, and he held it out.
 
-"Each night, someone should walk through the temple and find out what needs to be watched. I am too old for the stairs. Go to the kitchen. Go to the garden, and the pond, and the bell. Go all the way to the gate. At each place, ask what still needs doing before morning. Then come back and tell me."
+"Each night, someone should walk through the temple and find out what needs to be watched. I am too old for the stairs. Go to the kitchen, and the long hall. Go to the garden, and the pond, and the bell. Go all the way to the gate. At each place, ask what still needs doing before morning. Then come back and tell me."
 
 [pause 4s]
 
@@ -156,6 +171,16 @@ He reached behind him and took a paper lantern from its hook. It was an old one,
 Genkai blew softly across the top of his tea.
 
 "Then walk to the next place," he said.
+
+[pause 4s]
+
+Ren had reached the door when the old man spoke again. "Oh, and there is another watchman. He has been here a good deal longer than you. If you meet him, give him my regards."
+
+[pause 3s]
+
+"Where will I find him?"
+
+"Where he always is," said Genkai. And that, it seemed, was all he was going to say.
 
 [pause 8s]
 
@@ -207,6 +232,12 @@ He put the lid back. It made a small, round, wooden sound.
 
 [pause 6s]
 
+"Are you, by any chance, the other watchman?" asked Ren.
+
+"Me?" said Daigo. "I'm the cook."
+
+[pause 4s]
+
 Then he yawned, an enormous, honest yawn, and he said good night, and he went off to bed. And Ren stood for a moment in the warm dark, beside the tub, and the ash, and the faint red glow.
 
 He listened. He could not hear the rice soaking. But he knew that it was.
@@ -219,11 +250,171 @@ So he walked to the next place.
 
 [pause 9s]
 
-### Part 5 — The garden
+### Part 5 — The long hall
+
+Beyond the kitchen was the long hall, where the monks sat every morning and every evening, in silence, facing the wall.
+
+[pause 4s]
+
+Ren slid the door open, very gently. He half expected to find the other watchman here, sitting up perfectly straight in the dark.
+
+[pause 3s]
+
+But there was nobody. There were only the cushions, eleven of them, in two rows, round and black, like stones in a river.
+
+[pause 5s]
+
+In the middle of the hall sat a wooden figure of Monju, who stands for wisdom. Monju rides on the back of a lion. And whoever had carved this one, long ago, had given the lion closed eyes. It was a lion with nothing to prove.
+
+[pause 6s]
+
+In front of the lion was a bowl of ash. Nobody counted the minutes, in this hall. One stick of incense was one sitting. When it had burned all the way down, a small bell was struck, and you could get up.
+
+Ren remembered this evening's stick very well. He had watched it out of the corner of his eye, and he had urged it on. It had not burned any faster.
+
+[pause 5s]
+
+He walked along the row with his lantern, looking for something that needed doing. And he found it. One of the cushions was still flat. It had a deep, stubborn dent in the middle, as if somebody had been trying to push it through the floor.
+
+[pause 3s]
+
+It was his own.
+
+[pause 5s]
+
+He knelt down, and he turned it, and he pressed the edges in with his palms until it was round again. And then, only to test it, he sat down.
+
+[pause 4s]
+
+He didn't face the wall. He didn't straighten his back. He sat the way you might sit on a step, on a warm evening, when you are not waiting for anyone.
+
+[pause 6s]
+
+No stick was burning. No bell was going to ring. There was nobody here to impress.
+
+[pause 6s]
+
+Dōgen once wrote that sitting is the gate of ease and joy. Ren had always supposed that this was a copying mistake.
+
+[pause 4s]
+
+Now he wasn't so sure.
+
+[pause 7s]
+
+When he stood up, there was a dent in the cushion again. But it was only a small one. And as he watched, it began to rise, slowly, with a tiny sigh, until the cushion was as round as all the others.
+
+[pause 5s]
+
+It had needed nothing from him, except that he get up.
+
+[pause 5s]
+
+And he walked to the next place.
+
+[pause 9s]
+
+### Part 6 — The half-finished line
+
+At the end of the hall, there was a light. And it was not his own.
+
+[pause 4s]
+
+It came from the sutra room, where the old books were kept. Ren walked a little faster. Here, surely, was the other watchman.
+
+[pause 3s]
+
+The room smelled of ink and cedar wood. There were scrolls from the floor to the ceiling. And at a low desk, in a small pool of lamplight, sat an old monk named Ekō, with a brush in his hand, and his nose almost touching the paper.
+
+"Are you the other watchman?" whispered Ren.
+
+"Shh," said Ekō. "I am in the middle of a word."
+
+[pause 5s]
+
+Ren waited. The brush came down, as lightly as an insect landing on water. It moved. It lifted.
+
+[pause 3s]
+
+"There," said the old monk. "No, I'm only the copyist. Is there a watchman?"
+
+"There are two, apparently. I'm the other one."
+
+"Ah," said Ekō, as if this were perfectly reasonable.
+
+[pause 4s]
+
+He was copying the Great Sutra of Perfect Wisdom, which fills six hundred scrolls.
+
+"Which one are you working on?" asked Ren.
+
+"Number two hundred and twelve."
+
+[pause 3s]
+
+Ren did the sum in his head. He was the sort of person who did the sum. "And how long have you been copying?"
+
+"Thirty-one years."
+
+"But then," said Ren, "you will never..." And he stopped, because it didn't seem polite.
+
+"Finish?" said Ekō cheerfully. "Oh, goodness, no."
+
+[pause 5s]
+
+He reached for an older scroll, and he unrolled it under the lamp. "Look. This is my teacher's hand. You see how all of his words lean a little, like grass. And here, in the middle of this line, he stops. And here, I begin."
+
+Ren bent closer. Between the one hand and the other, there was only a small, clean space, no wider than a grain of rice.
+
+[pause 5s]
+
+"Didn't it trouble him, to stop in the middle of a line?"
+
+"He did it on purpose. He did it every night. He said, if you stop at the end of a page, then in the morning there is only a blank page, and that's a cold thing to wake up to. But leave half a line, and your hand will know just where to begin."
+
+[pause 7s]
+
+Ren looked at that little space for a long time.
+
+He thought of all the nights he had tried to finish everything before he lay down. Every thought folded. Every question answered. The whole of his life swept clean, from top to bottom, before he would let himself close his eyes.
+
+[pause 5s]
+
+And perhaps a day was not a thing that you finished. Perhaps you could put it down in the middle of a line. Somebody would come along in the morning, and pick up the brush. And it would be him.
+
+[pause 7s]
+
+"What still needs doing here, before morning?" he asked.
+
+Ekō considered the page. "The ink has to dry."
+
+"How can I help it?"
+
+"You could stop breathing on it," said Ekō.
+
+[pause 5s]
+
+So they both sat back. And they watched the ink. At first it was wet and bright, and there was a tiny lamp shining in every stroke.
+
+[pause 5s]
+
+And then, one after another, the tiny lamps went out.
+
+[pause 7s]
+
+"There," said the old monk softly. And he laid down his brush, in the middle of a line, and went to bed.
+
+[pause 5s]
+
+And Ren walked to the next place.
+
+[pause 9s]
+
+### Part 7 — The garden
 
 A door slid open, and there was the night.
 
-It was larger than he remembered. For nineteen nights he had known only the ceiling, and all that time, this had been out here. A half moon. The black shapes of the cedars. The air smelled of cold stone and resin, and, very faintly, of rain that had fallen somewhere else.
+It was larger than he remembered. For nineteen nights he had known only the ceiling, and all that time, this had been out here. A round, white moon. The black shapes of the cedars. The air smelled of cold stone and resin, and, very faintly, of rain that had fallen somewhere else.
 
 [pause 6s]
 
@@ -234,6 +425,10 @@ Ren knew this garden well. He raked it himself, every third morning. And as he l
 [pause 4s]
 
 At the far end of the prints sat the cat, washing one foot.
+
+[pause 4s]
+
+She did not look like a watchman. She looked like someone who had never lost a night's sleep in her life.
 
 [pause 4s]
 
@@ -281,7 +476,7 @@ And he walked to the next place.
 
 [pause 10s]
 
-### Part 6 — The pond
+### Part 8 — The pond
 
 The path to the pond went down through ferns. They brushed against his robe as he passed, and they left a little of the dew behind.
 
@@ -363,7 +558,73 @@ And he walked to the next place.
 
 [pause 10s]
 
-### Part 7 — The bell
+### Part 9 — The bathhouse
+
+Between the pond and the bell, there stood a low wooden building, with a little warmth still coming through its walls. This was the bathhouse.
+
+[pause 4s]
+
+In a Zen temple, the bath is a place of silence. Nobody may speak there. So if the other watchman was inside, thought Ren, he wouldn't be able to say so.
+
+[pause 4s]
+
+He slid the door open. There was no one.
+
+There was only the big cedar tub, still half full. The fire beneath it had gone out hours ago. The last of the steam hung over the water, not going anywhere in particular.
+
+[pause 6s]
+
+On the wall was a painting, so faded by steam that you had to know it was there. It showed sixteen people, stepping into a bath. It's a very old story. Sixteen seekers went to bathe together one day, just as they always did. And as they stepped into the water, all of them, all at once, understood.
+
+They hadn't been studying. They hadn't been trying. They felt the water, and that was all.
+
+[pause 6s]
+
+Ren had often wondered what it was that they understood.
+
+[pause 4s]
+
+He sat down on the edge of the tub. His feet were cold from the wet ferns. He looked over his shoulder, once. And then he tucked up his robe, and he put them in.
+
+[pause 5s]
+
+"Oh," said Ren.
+
+[pause 4s]
+
+It was against the rules. But it was a very small oh.
+
+[pause 6s]
+
+The water was warm. Earlier, it would have been too hot, and by morning, it would be cold. Nobody could have told him the right moment to come. He had only happened to walk in, and here it was.
+
+[pause 6s]
+
+He felt that he ought to be having a wise thought. He waited for it, politely. But the warmth came up through his feet, and into his ankles, and slowly, slowly, up through his tired legs. And no wise thought came at all.
+
+[pause 6s]
+
+Only, warm.
+
+[pause 9s]
+
+After a while, he noticed that his shoulders were lower than they had been. He hadn't lowered them. They had gone down by themselves, like the water.
+
+[pause 7s]
+
+What still needed doing here, before morning?
+
+The bath was cooling. It was giving its heat away to the night, a little at a time. And it knew exactly how fast to go.
+
+[pause 6s]
+
+Ren dried his feet on the hem of his robe, which was probably against the rules as well.
+
+And he walked, on warm feet, to the next place.
+
+[pause 10s]
+
+### Part 10 — The bell
 
 The bell hung in its own small house, at the top of eleven steps. It was taller than Ren, and older than the temple. No one knew how it had been carried up the mountain.
 
@@ -423,11 +684,15 @@ That was something that needed doing. And now it was done.
 
 [pause 5s]
 
+If this was the other watchman, he was not taking it very seriously.
+
+[pause 4s]
+
 And he walked to the next place.
 
 [pause 11s]
 
-### Part 8 — The gate
+### Part 11 — The gate
 
 The last place was the gate.
 
@@ -457,7 +722,21 @@ Somebody, it seemed, was already on watch.
 
 [pause 5s]
 
-Ren looked at the gate again. It was not broken. It had simply been left open, both of its great doors folded back against the wall. Moss had grown over the hinges. A small fern was living in the place where the bar should go. Nobody had closed this gate in a hundred years.
+Ren had walked past him every day, and he had never once thought of him as being at work. Now he put his hands together, and he bowed.
+
+"Good evening," he said. "The old master sends his regards."
+
+[pause 4s]
+
+The little stone figure went on smiling.
+
+[pause 5s]
+
+He had stood here for three hundred years. In all that time, he had never chased anything away. He had never called out in the night. As far as Ren could tell, his whole way of keeping watch was to be there, and to be kind, and to let everything go by.
+
+[pause 8s]
+
+Ren looked at the gate again. It was not broken. It had simply been left open, both of its great doors folded back against the wall. Moss had grown over the hinges. A small fern was living in the place where the bar should go. Nobody had closed this gate in a hundred years. And Ren, who swept these steps every morning, had never noticed.
 
 [pause 7s]
 
@@ -497,13 +776,13 @@ And for the first time in a long while, he wasn't watching. He was only looking.
 
 [pause 12s]
 
-### Part 9 — The report
+### Part 12 — The report
 
 After a time, he picked up the lantern, and he walked back.
 
 [pause 4s]
 
-He passed the bell, and the sleeping monk. He passed the pond, with the whole moon in it. He passed the garden, where there were now six leaves, and the cat, curled up in the center, on the finest of his lines. He passed the kitchen, where the rice lay quietly in the dark.
+He passed the bell, and the sleeping monk. He passed the bathhouse, where the last of the steam was gone. He passed the pond, with the whole moon in it. He passed the garden, where there were now six leaves, and the cat, curled up in the center, on the finest of his lines. He passed the dark sutra room, and the long hall, and the kitchen, where the rice lay quietly under its lid.
 
 [pause 6s]
 
@@ -523,11 +802,23 @@ Ren knelt down on the mat. He found that he had to look for the words, and that 
 
 [pause 3s]
 
+"The ink is dry."
+
+"Good."
+
+[pause 3s]
+
 "The leaves are falling."
 
 "Good."
 
 [pause 3s]
+
+"The bath is cooling. I may have put my feet in it."
+
+"Good," said Genkai.
+
+[pause 4s]
 
 "The pond is still. The bell has stopped, I think. The gate is open."
 
@@ -541,7 +832,15 @@ Ren considered it. He was a careful young man, and he wanted to be accurate.
 
 [pause 6s]
 
-The old man smiled into his cup.
+"And did you meet the other watchman?"
+
+"Yes," said Ren. "He was smiling."
+
+"He's very good at it," said the old man.
+
+[pause 6s]
+
+Genkai looked down into his cup.
 
 "I have been walking around this temple for sixty years," he said, "and that's what I found too. But no one ever believes me. They always have to go and look."
 
@@ -567,7 +866,7 @@ The old man took it. The candle was now no more than a small blue bead, floating
 
 [pause 10s]
 
-### Part 10 — Off duty
+### Part 13 — Off duty
 
 And now, Ren is walking back along the corridor.
 
@@ -637,7 +936,7 @@ The breath goes in. And the breath goes out. You're not doing it. It was doing t
 
 [pause 12s]
 
-### Part 11 — The night goes on without you
+### Part 14 — The night goes on without you
 
 In the kitchen, the rice is soaking.
 
@@ -646,6 +945,14 @@ In the kitchen, the rice is soaking.
 No one is stirring it. The water is going in, a little at a time.
 
 [pause 11s]
+
+In the long hall, the cushions are round, and nobody is sitting on them.
+
+[pause 11s]
+
+In the sutra room, there is half a line on the page. It will keep until morning.
+
+[pause 12s]
 
 In the garden, a leaf comes down.
 
@@ -662,6 +969,10 @@ In the pond, the rings go out, and out, and touch the reeds.
 And the water is flat. And the moon is whole.
 
 [pause 13s]
+
+In the bathhouse, the water has given all of its warmth to the night.
+
+[pause 12s]
 
 In the bell house, the last of the sound is still traveling, somewhere, over the trees.
 
@@ -688,6 +999,10 @@ Tomorrow is a long way off. It will come when it is light.
 [pause 14s]
 
 The rice is soaking.
+
+[pause 14s]
+
+The ink is dry.
 
 [pause 14s]
 
@@ -718,12 +1033,14 @@ Good night.
 ## 2. Voice direction
 
 - One low, warm, unhurried voice (male or female). Use the same voice for all 4 test stories.
-- **Used for #1:** George (British, vidIQ, `JBFqnCBsd6RMkjVDRZzb`), slowed to 85%, and to 80% from Part 10 on. Level about -20 LUFS.
+- **Used for #1:** George (British, vidIQ, `JBFqnCBsd6RMkjVDRZzb`), slowed to 85%, and to 80% from Part 13 on. Level about -20 LUFS.
 - No acted character voices.
-- Pronunciation: Ren (ren), Genkai (GEN-kai, hard g), Daigo (DYE-go), Sōta (SOH-ta), Rōshi (ROH-shee), unsui (OON-swee), tenzo (TEN-zo), Dōgen (DOH-gen, hard g), karesansui (KA-reh-SAN-swee), mujō (moo-JOH), Jizō (jee-ZOH), Hōgejaku (HOH-geh-JAH-koo).
+- Pronunciation: Ren (ren), Genkai (GEN-kai, hard g), Daigo (DYE-go), Sōta (SOH-ta), Ekō (EH-koh), Monju (MON-joo), Rōshi (ROH-shee), unsui (OON-swee), tenzo (TEN-zo), Dōgen (DOH-gen, hard g), karesansui (KA-reh-SAN-swee), mujō (moo-JOH), Jizō (jee-ZOH), Hōgejaku (HOH-geh-JAH-koo).
 - Generate part by part, so a mispronounced name means redoing one part only.
 
-## 3. Suno — music bed
+## 3. Suno — music bed (NOT used in video #1: voice only)
+
+> Можно попробовать во втором видео.
 
 **Style:**
 ```
@@ -760,24 +1077,22 @@ Camera completely locked. Perfectly seamless 8-second loop. Only three things mo
 ## 6. ffmpeg
 
 ```bash
-# voice.mp3 = finished narration with pauses; music.mp3 loops underneath and fades out
+# voice only: picture loop + narration, plus 20 seconds of quiet picture at the end
 D=$(ffprobe -v error -show_entries format=duration -of csv=p=0 voice.mp3)
-END=$(echo "$D + 60" | bc); FADE=$(echo "$D + 20" | bc)
-ffmpeg -stream_loop -1 -i loop.mp4 -i voice.mp3 -stream_loop -1 -i music.mp3 \
-  -filter_complex "[1:a]apad[v];[2:a]volume=0.15[m];[v][m]amix=inputs=2:duration=longest:normalize=0,afade=t=out:st=$FADE:d=40[a]" \
-  -map 0:v -map "[a]" -t "$END" -c:v libx264 -preset medium -crf 23 -pix_fmt yuv420p \
-  -c:a aac -b:a 192k monk-who-could-not-sleep.mp4
+END=$(python3 -c "print($D + 20)")
+ffmpeg -stream_loop -1 -i loop.mp4 -i voice.mp3 -map 0:v -map 1:a -af apad -t "$END" \
+  -c:v libx264 -preset medium -crf 23 -pix_fmt yuv420p -c:a aac -b:a 192k monk-who-could-not-sleep.mp4
 ```
 
 ## 7. Title
 
 ```
-The Monk Who Could Not Sleep | Zen Sleep Story for Letting Go
+The Monk Who Could Not Sleep | 1 Hour Zen Sleep Story for Letting Go
 ```
 
 **A/B:**
 ```
-Put It Down: A Zen Buddhist Sleep Story for a Busy Mind
+Put It Down: 1 Hour Zen Buddhist Sleep Story for a Busy Mind
 ```
 
 > vidIQ, 2026-12-23: "zen sleep stories" ≈ 29k searches/month, competition 27; "zen stories for sleep" ≈ 19k, competition 37; "buddhist stories for sleep" ≈ 13k, competition 25.
@@ -785,9 +1100,9 @@ Put It Down: A Zen Buddhist Sleep Story for a Busy Mind
 ## 8. Description
 
 ```
-A young monk has not slept for nineteen nights. His old teacher hands him a lantern and a strange job: walk through the temple, and find out what still needs doing before morning.
+A young monk has not slept for nineteen nights. His old teacher hands him a lantern and a strange job: walk through the temple, and find out what still needs doing before morning. Somewhere, he says, there is another watchman. If you meet him, give him my regards.
 
-This is a slow Zen sleep story from the mountains of old Japan, told in a calm voice over soft ambient music. It is an original tale, woven with ideas from Japanese Buddhism: mujō (impermanence), Dōgen's moon in the water, and hōgejaku, "put it down".
+This is a slow, one-hour Zen sleep story from the mountains of old Japan, told in a calm voice, with no music. It is an original tale, woven with ideas from Japanese Buddhism: mujō (impermanence), Dōgen's moon in the water, and hōgejaku, "put it down".
 
 There is nothing to learn and nothing to remember. The last part grows slower and quieter, so you can drift off whenever you like.
 
@@ -798,30 +1113,33 @@ For nights when:
 
 Chapters
 00:00 Welcome
-01:20 The nineteenth night
-04:26 The strange job
-07:45 The kitchen
-11:29 The garden
-15:40 The pond
-20:26 The bell
-24:24 The gate
-29:18 The report
-32:45 Off duty
-36:44 The night goes on without you
+01:29 The nineteenth night
+04:38 The strange job
+08:24 The kitchen
+12:21 The long hall
+16:25 The half-finished line
+21:38 The garden
+26:03 The pond
+30:47 The bathhouse
+35:00 The bell
+39:07 The gate
+45:12 The report
+49:18 Off duty
+53:24 The night goes on without you
 
 放下 — put it down.
 
-▶ Subscribe for more Zen sleep stories and Japanese ambient music.
+▶ Subscribe for more Zen sleep stories.
 
 #zenstories #sleepstory #buddhistwisdom #lettinggo #stillwave
 ```
 
-> Таймкоды сняты с готовой озвучки. Они верны, если голос начинается с 00:00; если добавите заставку, сдвиньте их.
+> Расчётные главы. **Заменить на точные после озвучки часовой версии.**
 
 ## 9. Tags
 
 ```
-zen sleep story, zen sleep stories, zen stories for sleep, buddhist stories for sleep, buddhist teachings for sleep, sleep story, sleep stories for adults, bedtime story for adults, zen buddhism, japanese buddhism, buddhist wisdom, zen story, letting go, calm overthinking, fall asleep, deep sleep story, japanese zen, stillwave zen
+zen sleep story, zen sleep stories, 1 hour sleep story, zen stories for sleep, buddhist stories for sleep, buddhist teachings for sleep, sleep story, sleep stories for adults, bedtime story for adults, zen buddhism, japanese buddhism, buddhist wisdom, zen story, letting go, calm overthinking, fall asleep, deep sleep story, japanese zen, stillwave zen
 ```
 
 ## 10. Hashtags

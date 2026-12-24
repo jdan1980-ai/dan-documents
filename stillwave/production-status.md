@@ -33,7 +33,7 @@ Compare each story with the music videos at the same age (28 days) before decidi
 
 | # | Slug | Length | 📝 | 🎙️ voice | 🎵 | 🎨 | 🎬 | 🎞️ | 📤 |
 |---|------|--------|----|----|----|----|----|----|----|
-| 1 | `monk-who-could-not-sleep` | 42 min | ✅ | ✅ George | ⏳ | ⏳ | ⏳ | ⏳ | ⏳ |
+| 1 | `monk-who-could-not-sleep` | ~60 min | ✅ | ⏳ George, 1-hour version | ⏳ | ⏳ | ⏳ | ⏳ | ⏳ |
 
 ## Phase 1 batch — week of May 13–19
 
