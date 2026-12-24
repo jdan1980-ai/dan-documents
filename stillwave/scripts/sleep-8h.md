@@ -1,0 +1,113 @@
+# 8-hour sleep compilation (Musicful bank)
+
+Audio: `tools/sleep_compilation.py`, 8 parts of 1 h (74 tracks, second pass reshuffled).
+Picture: `assets/sleep8h-intro.jpg` for the first 2 minutes, then fade to black. Thumbnail: `assets/sleep8h-thumb.jpg`.
+Keywords and title scores: vidIQ, 2026-12-24.
+
+## Title (vidIQ 94/100)
+```
+Japanese Sleep Music, Black Screen — Fall Asleep Like a Samurai (8 Hours)
+```
+## A/B title (vidIQ 85/100)
+```
+8 Hours Japanese Sleep Music | Black Screen | Samurai Meditation for Deep Sleep
+```
+## Description
+```
+Japanese sleep music with a black screen: 8 hours of calm samurai meditation music for deep sleep.
+
+The picture stays for the first two minutes, then the screen fades to black, so no light disturbs you. Soft Japanese flute, koto and slow deep drones. No drums, no vocals, one quiet level from the first minute to the last.
+
+Use this black screen sleep music to fall asleep, to rest with insomnia, for night meditation or quiet night work.
+
+眠 (nemuri) means sleep. Good night.
+
+#japanesesleepmusic #blackscreen #sleepmusic #deepsleep #japanesemusic #zenmusic #8hourssleepmusic
+```
+## Tags (in this order)
+```
+black screen sleep music,japanese sleep music,sleep music black screen,8 hours sleep music,sleep music,deep sleep music,japanese music,japanese zen music,japanese flute music,japanese meditation music,koto music,japanese ambient music,traditional japanese music,relaxing japanese music,zen sleep music,relaxing sleep music,calming sleep music,music for sleep,sleep meditation music,meditation music,black screen
+```
+## Pinned comment
+```
+眠 Good night. What time did you press play? 🌙
+```
+## Translations (title / description)
+
+### Japanese
+```
+日本の睡眠音楽・黒い画面 — 侍のように眠りにつく（8時間）
+```
+```
+深い眠りのための静かな和風音楽8時間。最初の2分のあと画面は暗くなります。歌も太鼓もありません。
+```
+### Spanish
+```
+Música japonesa para dormir, pantalla negra — duerme como un samurái (8 horas)
+```
+```
+8 horas de música japonesa tranquila para un sueño profundo. Tras dos minutos la pantalla se vuelve negra.
+```
+### Portuguese (Brazil)
+```
+Música japonesa para dormir, tela preta — adormeça como um samurai (8 horas)
+```
+```
+8 horas de música japonesa calma para um sono profundo. Depois de dois minutos a tela fica preta.
+```
+### Korean
+```
+일본 수면 음악, 검은 화면 — 사무라이처럼 잠들기 (8시간)
+```
+```
+깊은 잠을 위한 잔잔한 일본 음악 8시간. 처음 2분 후 화면이 어두워집니다.
+```
+### German
+```
+Japanische Einschlafmusik, schwarzer Bildschirm — schlafen wie ein Samurai (8 Std.)
+```
+```
+8 Stunden ruhige japanische Musik für tiefen Schlaf. Nach zwei Minuten wird der Bildschirm schwarz.
+```
+### French
+```
+Musique japonaise pour dormir, écran noir — endormez-vous en samouraï (8 h)
+```
+```
+8 heures de musique japonaise paisible pour un sommeil profond. Après deux minutes, l'écran devient noir.
+```
+### Russian
+```
+Японская музыка для сна, чёрный экран — засыпайте как самурай (8 часов)
+```
+```
+8 часов спокойной японской музыки для глубокого сна. Через две минуты экран гаснет.
+```
+### Indonesian
+```
+Musik Tidur Jepang, Layar Hitam — Terlelap seperti Samurai (8 Jam)
+```
+```
+8 jam musik Jepang yang tenang untuk tidur nyenyak. Setelah dua menit layar menjadi hitam.
+```
+### Polish
+```
+Japońska muzyka do snu, czarny ekran — zaśnij jak samuraj (8 godz.)
+```
+```
+8 godzin spokojnej japońskiej muzyki do głębokiego snu. Po dwóch minutach ekran gaśnie.
+```
+### Hebrew
+```
+מוזיקה יפנית לשינה, מסך שחור — להירדם כמו סמוראי (8 שעות)
+```
+```
+8 שעות של מוזיקה יפנית שקטה לשינה עמוקה. אחרי שתי דקות המסך מחשיך.
+```
+### Ukrainian
+```
+Японська музика для сну, чорний екран — засинайте як самурай (8 годин)
+```
+```
+8 годин спокійної японської музики для глибокого сну. Через дві хвилини екран гасне.
+```
