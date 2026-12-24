@@ -281,7 +281,7 @@ When the user types one of these in chat, follow the trigger spec exactly.
 11. **A/B Title Variant**
 12. **🌍 Translations** — title + short description in 11 languages per `localization.md` (8 standard + pl, he, uk) (native keyword first, not literal translation)
 
-**Hype line (from 2026-12-24):** every NEW long-form description carries this line right after the first paragraph (the Hype button works on this channel's long videos for 7 days; never on Shorts):
+**Hype line (from 2026-12-24):** every NEW long-form PINNED COMMENT ends with this line (not the description) (the Hype button works on this channel's long videos for 7 days; never on Shorts):
 ```
 🔥 If this music helps you rest, please Hype this video — it helps our small channel reach more people.
 ```
