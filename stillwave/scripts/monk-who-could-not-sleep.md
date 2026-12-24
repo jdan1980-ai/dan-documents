@@ -1,6 +1,6 @@
 # The Monk Who Could Not Sleep — Zen Story for Sleep #1
 
-**Status:** 📝 1-hour script ready · 🎙️ 1-hour voice ready · image, upload: not started · no music in this video
+**Status:** 📝 1-hour script ready · 🎙️ 1-hour voice ready · image ready · 1-hour video ready · thumbnail, upload: not started · no music in this video
 **Series:** Zen Stories for Sleep (test of 4) · **Length:** 60 min 10 s (finished voice track, pauses included)
 **Clean text for the voice generator:** `monk-who-could-not-sleep-voice.txt`
 
@@ -9,8 +9,8 @@
 - [x] Сценарий на час
 - [x] Озвучка: `monk-who-could-not-sleep-1hour-george.mp3` (файл в чате, в репозитории его нет, скачать к себе)
 - [ ] **1. Послушать озвучку.** Если фрагмент звучит плохо, записать время и прислать Claude.
-- [ ] **2. Сделать картинку 16:9** в NanoBanana: промпт в [разделе 4](#4-nanobanana-169-одна-картинка-для-видео-и-обложки).
-- [ ] **3. Прислать картинку Claude.** Он соберёт часовое видео: картинка видна 2,5 минуты, потом плавно темнеет ([раздел 6](#6-ffmpeg-сборка-делает-claude)).
+- [x] **2. Сделать картинку 16:9** в NanoBanana: промпт в [разделе 4](#4-nanobanana-169-одна-картинка-для-видео-и-обложки).
+- [x] **3. Часовое видео собрано:** `monk-who-could-not-sleep-1hour.mp4` (файл в чате, в репозитории его нет). Картинка видна 2,5 минуты, за минуту темнеет до 10% яркости, фонарь остаётся чуть ярче (около 30%).
 - [ ] **4. Обложка:** та же картинка, но светлее, без текста.
 - [ ] **5. Загрузить на YouTube** и скопировать из этого файла: [название](#7-title), [описание с главами](#8-description), [теги](#9-tags).
 - [ ] **6. Добавить видео в плейлист** «Zen Stories for Sleep» и закрепить [комментарий](#11-pinned-comment).
