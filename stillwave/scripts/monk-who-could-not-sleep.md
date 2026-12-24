@@ -1092,8 +1092,8 @@ Photorealistic cinematic 16:9, 4K. A small old Japanese Zen temple among tall ce
 # still picture + voice: full picture for 2.5 min, then a 60 s fade down to 12% brightness, 20 s of quiet at the end
 D=$(ffprobe -v error -show_entries format=duration -of csv=p=0 voice.mp3)
 END=$(python3 -c "print($D + 20)")
-ffmpeg -loop 1 -framerate 24 -i temple.png -i voice.mp3 -f lavfi -i "color=black@0.88:s=1920x1080:r=24,format=rgba" \
-  -filter_complex "[0:v]scale=1920:1080:force_original_aspect_ratio=increase,crop=1920:1080[p];[2:v]fade=t=in:st=150:d=60:alpha=1[k];[p][k]overlay,format=yuv420p[v]" \
+ffmpeg -loop 1 -framerate 24 -i temple.png -i voice.mp3 -f lavfi -i "color=black:s=1920x1080:r=24,format=rgba" \
+  -filter_complex "[0:v]scale=1920:1080:force_original_aspect_ratio=increase,crop=1920:1080[p];[2:v]fade=t=in:st=150:d=60:alpha=1,colorchannelmixer=aa=0.88[k];[p][k]overlay,format=yuv420p[v]" \
   -map "[v]" -map 1:a -af apad -t "$END" -c:v libx264 -preset veryfast -crf 20 -c:a aac -b:a 192k monk-who-could-not-sleep.mp4
 ```
 
