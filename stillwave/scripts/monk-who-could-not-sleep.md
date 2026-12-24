@@ -1,7 +1,7 @@
 # The Monk Who Could Not Sleep — Zen Story for Sleep #1
 
-**Status:** 📝 1-hour script ready · 🎙️ voice: 42-min version exists, 1-hour version needs 67 of 194 fragments voiced · image, upload: not started · no music in this video
-**Series:** Zen Stories for Sleep (test of 4) · **Length:** ~60 min (estimate from the real pace of the 42-min track)
+**Status:** 📝 1-hour script ready · 🎙️ 1-hour voice ready · image, upload: not started · no music in this video
+**Series:** Zen Stories for Sleep (test of 4) · **Length:** 60 min 10 s (finished voice track, pauses included)
 **Clean text for the voice generator:** `monk-who-could-not-sleep-voice.txt`
 
 ## О чём история (кратко по-русски)
@@ -1113,19 +1113,19 @@ For nights when:
 
 Chapters
 00:00 Welcome
-01:29 The nineteenth night
+01:26 The nineteenth night
 04:38 The strange job
-08:24 The kitchen
-12:21 The long hall
-16:25 The half-finished line
-21:38 The garden
-26:03 The pond
-30:47 The bathhouse
-35:00 The bell
-39:07 The gate
-45:12 The report
-49:18 Off duty
-53:24 The night goes on without you
+08:30 The kitchen
+12:28 The long hall
+16:26 The half-finished line
+21:42 The garden
+26:07 The pond
+30:56 The bathhouse
+35:08 The bell
+39:16 The gate
+45:15 The report
+49:24 Off duty
+53:27 The night goes on without you
 
 放下 — put it down.
 
@@ -1134,7 +1134,7 @@ Chapters
 #zenstories #sleepstory #buddhistwisdom #lettinggo #stillwave
 ```
 
-> Расчётные главы. **Заменить на точные после озвучки часовой версии.**
+> Таймкоды сняты с готовой часовой озвучки и верны, если голос начинается с 00:00.
 
 ## 9. Tags
 
