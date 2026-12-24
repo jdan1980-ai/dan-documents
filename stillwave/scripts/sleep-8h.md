@@ -111,3 +111,12 @@ Japońska muzyka do snu, czarny ekran — cicha zimowa noc w Japonii (8 godz.)
 ```
 8 годин спокійної японської музики для глибокого сну. Через дві хвилини екран гасне.
 ```
+
+## Assembly on the user's PC (fast method — use this one)
+The PC encodes 1080p at only ~2x (8 h single pass took ~3.5 h). Encode 2 min of picture and 1 min of black once, then join by stream copy (about 5–10 min). PowerShell, in the folder with the parts, `sleep8h-intro.jpg` and `list.txt`:
+```
+ffmpeg -y -loop 1 -framerate 10 -i sleep8h-intro.jpg -t 120 -vf "scale=1920:1080,format=yuv420p,fade=t=out:st=114:d=6" -c:v libx264 -preset veryfast -tune stillimage -crf 23 a.mp4
+ffmpeg -y -loop 1 -framerate 10 -i sleep8h-intro.jpg -t 60 -vf "scale=1920:1080,format=yuv420p,drawbox=color=black:t=fill" -c:v libx264 -preset veryfast -tune stillimage -crf 23 b.mp4
+@("file 'a.mp4'") + (1..478 | % { "file 'b.mp4'" }) | Set-Content -Encoding ascii video.txt
+ffmpeg -y -f concat -safe 0 -i video.txt -f concat -safe 0 -i list.txt -map 0:v -map 1:a -c copy -t 28800 -movflags +faststart sleep8h_fast.mp4
+```
