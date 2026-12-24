@@ -4,13 +4,13 @@ Audio: `tools/sleep_compilation.py`, 8 parts of 1 h (74 tracks, second pass resh
 Picture: `assets/sleep8h-intro.jpg` for the first 2 minutes, then fade to black. Thumbnail: `assets/sleep8h-thumb.jpg`.
 Keywords and title scores: vidIQ, 2026-12-24.
 
-## Title (vidIQ 94/100)
+## Title (vidIQ 96/100)
+```
+Japanese Sleep Music, Black Screen — A Quiet Winter Night in Japan (8 Hours)
+```
+## A/B title (vidIQ 94/100)
 ```
 Japanese Sleep Music, Black Screen — Fall Asleep Like a Samurai (8 Hours)
-```
-## A/B title (vidIQ 85/100)
-```
-8 Hours Japanese Sleep Music | Black Screen | Samurai Meditation for Deep Sleep
 ```
 ## Description
 ```
@@ -36,77 +36,77 @@ black screen sleep music,japanese sleep music,sleep music black screen,8 hours s
 
 ### Japanese
 ```
-日本の睡眠音楽・黒い画面 — 侍のように眠りにつく（8時間）
+日本の睡眠音楽・黒い画面 — 静かな日本の冬の夜（8時間）
 ```
 ```
 深い眠りのための静かな和風音楽8時間。最初の2分のあと画面は暗くなります。歌も太鼓もありません。
 ```
 ### Spanish
 ```
-Música japonesa para dormir, pantalla negra — duerme como un samurái (8 horas)
+Música japonesa para dormir, pantalla negra — una tranquila noche de invierno en Japón (8 horas)
 ```
 ```
 8 horas de música japonesa tranquila para un sueño profundo. Tras dos minutos la pantalla se vuelve negra.
 ```
 ### Portuguese (Brazil)
 ```
-Música japonesa para dormir, tela preta — adormeça como um samurai (8 horas)
+Música japonesa para dormir, tela preta — uma noite calma de inverno no Japão (8 horas)
 ```
 ```
 8 horas de música japonesa calma para um sono profundo. Depois de dois minutos a tela fica preta.
 ```
 ### Korean
 ```
-일본 수면 음악, 검은 화면 — 사무라이처럼 잠들기 (8시간)
+일본 수면 음악, 검은 화면 — 일본의 고요한 겨울밤 (8시간)
 ```
 ```
 깊은 잠을 위한 잔잔한 일본 음악 8시간. 처음 2분 후 화면이 어두워집니다.
 ```
 ### German
 ```
-Japanische Einschlafmusik, schwarzer Bildschirm — schlafen wie ein Samurai (8 Std.)
+Japanische Einschlafmusik, schwarzer Bildschirm — eine stille Winternacht in Japan (8 Std.)
 ```
 ```
 8 Stunden ruhige japanische Musik für tiefen Schlaf. Nach zwei Minuten wird der Bildschirm schwarz.
 ```
 ### French
 ```
-Musique japonaise pour dormir, écran noir — endormez-vous en samouraï (8 h)
+Musique japonaise pour dormir, écran noir — une paisible nuit d'hiver au Japon (8 h)
 ```
 ```
 8 heures de musique japonaise paisible pour un sommeil profond. Après deux minutes, l'écran devient noir.
 ```
 ### Russian
 ```
-Японская музыка для сна, чёрный экран — засыпайте как самурай (8 часов)
+Японская музыка для сна, чёрный экран — тихая зимняя ночь в Японии (8 часов)
 ```
 ```
 8 часов спокойной японской музыки для глубокого сна. Через две минуты экран гаснет.
 ```
 ### Indonesian
 ```
-Musik Tidur Jepang, Layar Hitam — Terlelap seperti Samurai (8 Jam)
+Musik Tidur Jepang, Layar Hitam — Malam Musim Dingin yang Tenang di Jepang (8 Jam)
 ```
 ```
 8 jam musik Jepang yang tenang untuk tidur nyenyak. Setelah dua menit layar menjadi hitam.
 ```
 ### Polish
 ```
-Japońska muzyka do snu, czarny ekran — zaśnij jak samuraj (8 godz.)
+Japońska muzyka do snu, czarny ekran — cicha zimowa noc w Japonii (8 godz.)
 ```
 ```
 8 godzin spokojnej japońskiej muzyki do głębokiego snu. Po dwóch minutach ekran gaśnie.
 ```
 ### Hebrew
 ```
-מוזיקה יפנית לשינה, מסך שחור — להירדם כמו סמוראי (8 שעות)
+מוזיקה יפנית לשינה, מסך שחור — לילה חורפי שקט ביפן (8 שעות)
 ```
 ```
 8 שעות של מוזיקה יפנית שקטה לשינה עמוקה. אחרי שתי דקות המסך מחשיך.
 ```
 ### Ukrainian
 ```
-Японська музика для сну, чорний екран — засинайте як самурай (8 годин)
+Японська музика для сну, чорний екран — тиха зимова ніч у Японії (8 годин)
 ```
 ```
 8 годин спокійної японської музики для глибокого сну. Через дві хвилини екран гасне.
