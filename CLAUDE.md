@@ -92,6 +92,13 @@ If editing the script's title, scenes, or VO, **re-verify tags reflect the new t
 - Scientist/doctor/detective/etc. costume scenes — see `style-guide.md` §2 thematic costumes table. Wardrobe must keep collar + heart tag visible at the V-cut neckline.
 - **Visualize the VO literally — show, don't pose.** If the VO names a concrete thing or action, the visual must literally show it (Brain licking the hair, holographic mother+kitten, thought-bubble of clumsy kitten, etc.). Generic "Brain sits with X expression" wastes Veo 3 credits. See `style-guide.md` §5d for tools (holograms, thought-bubbles, off-frame humans, costumes).
 
+## Long tasks on the user's computer (agreed 2026-12-24)
+
+- **Before** giving a command or export to run on the user's computer, work out the **total** time for the full job (not just a short test) and say it first. Extrapolate from the test run.
+- Offer the **fastest** way first. Do not render hours of identical frames: encode one short piece and repeat it with `-c copy`.
+- Their Windows PC (PowerShell 5.1, ffmpeg installed) encodes 1080p at only ~2-3x (about 20-30 fps). CapCut export of an 8-hour video is 16-48 GB.
+- Make it **one pasteable PowerShell block** (downloading `.bat` files fails for them). Windows hides extensions, so check for names like `.jpg.jpg`.
+
 ## Notes
 
 - Add project-specific conventions, commands, and context here as the repository grows.
