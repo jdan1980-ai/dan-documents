@@ -1080,6 +1080,11 @@ very slow Japanese zen ambient bed for a spoken sleep story, low warm drone, rar
 Photorealistic cinematic 16:9, 4K. A small old Japanese Zen temple among tall cedars at night, seen from the open wooden mountain gate. A young monk in a simple dark robe sits on the top stone step, seen from behind, a glowing patched paper lantern beside him. Next to the gate, a small weathered stone Jizo statue with a red cloth bib. Below, a valley filled with moonlit mist, round full moon above. Warm amber lantern light against deep blue night, moss on stone, ferns, shallow depth of field, large calm negative space on the left. No text, no logos, no watermarks.
 ```
 
+**Обложка** (загрузить готовую картинку в NanoBanana и дать этот промпт):
+```
+Edit this image into a YouTube thumbnail, 16:9. Keep the same temple, monk, lantern, Jizo statue, valley and full moon in the same places. Make the whole scene clearly brighter and more contrasted so it reads at a very small size: stronger warm glow from the lantern on the monk and the stone steps, brighter moonlit mist, clear silhouette of the monk. Keep it calm and photorealistic. No text, no logos, no watermarks.
+```
+
 **9:16:** same prompt, replace the first words with `Photorealistic cinematic vertical 9:16, 4K` and `large calm negative space on the left` with `large calm night sky above`.
 
 ## 5. Видеопетля — не нужна
