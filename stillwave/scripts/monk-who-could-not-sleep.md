@@ -4,6 +4,20 @@
 **Series:** Zen Stories for Sleep (test of 4) · **Length:** 60 min 10 s (finished voice track, pauses included)
 **Clean text for the voice generator:** `monk-who-could-not-sleep-voice.txt`
 
+## ✅ Что делать (по шагам)
+
+- [x] Сценарий на час
+- [x] Озвучка: `monk-who-could-not-sleep-1hour-george.mp3` (файл в чате, в репозитории его нет, скачать к себе)
+- [ ] **1. Послушать озвучку.** Если фрагмент звучит плохо, записать время и прислать Claude.
+- [ ] **2. Сделать картинку 16:9** в NanoBanana: промпт в [разделе 4](#4-nanobanana-169-одна-картинка-для-видео-и-обложки).
+- [ ] **3. Прислать картинку Claude.** Он соберёт часовое видео: картинка видна 2,5 минуты, потом плавно темнеет ([раздел 6](#6-ffmpeg-сборка-делает-claude)).
+- [ ] **4. Обложка:** та же картинка, но светлее, без текста.
+- [ ] **5. Загрузить на YouTube** и скопировать из этого файла: [название](#7-title), [описание с главами](#8-description), [теги](#9-tags).
+- [ ] **6. Добавить видео в плейлист** «Zen Stories for Sleep» и закрепить [комментарий](#11-pinned-comment).
+- [ ] **7. Через 48 часов, 7 и 28 дней** записать цифры в [таблицу](#post-publish-metrics).
+
+Не нужны для этого видео: музыка (раздел 3) и видеопетля (раздел 5). Полный текст истории в разделе 1, читать его не обязательно.
+
 ## О чём история (кратко по-русски)
 
 Молодой монах Рэн не спит девятнадцатую ночь. Старый учитель Гэнкай даёт ему фонарь и поручение: обойти храм и узнать, что ещё нужно сделать до утра. И добавляет: где-то есть **ещё один сторож**, передай ему привет. Эта загадка ведёт слушателя через весь час.
@@ -1058,30 +1072,29 @@ very slow Japanese zen ambient bed for a spoken sleep story, low warm drone, rar
 [texture: warm, soft, no sharp attacks]
 ```
 
-## 4. NanoBanana 16:9 (thumbnail + start frame)
+## 4. NanoBanana 16:9 (одна картинка для видео и обложки)
 
 > Осознанное отступление от «пентхауса» StillWave: история происходит в горном храме. Для этой серии храм ночью = единый стиль.
 
 ```
-Photorealistic cinematic 16:9, 4K. A small old Japanese Zen temple among tall cedars at night, seen from the open wooden mountain gate. A young monk in a simple dark robe sits on the top stone step, seen from behind, a glowing patched paper lantern beside him. Next to the gate, a small weathered stone Jizo statue with a red cloth bib. Below, a valley filled with moonlit mist, half moon above. Warm amber lantern light against deep blue night, moss on stone, ferns, shallow depth of field, large calm negative space on the left. No text, no logos, no watermarks.
+Photorealistic cinematic 16:9, 4K. A small old Japanese Zen temple among tall cedars at night, seen from the open wooden mountain gate. A young monk in a simple dark robe sits on the top stone step, seen from behind, a glowing patched paper lantern beside him. Next to the gate, a small weathered stone Jizo statue with a red cloth bib. Below, a valley filled with moonlit mist, round full moon above. Warm amber lantern light against deep blue night, moss on stone, ferns, shallow depth of field, large calm negative space on the left. No text, no logos, no watermarks.
 ```
 
 **9:16:** same prompt, replace the first words with `Photorealistic cinematic vertical 9:16, 4K` and `large calm negative space on the left` with `large calm night sky above`.
 
-## 5. Flow / Kling — 8-second loop
+## 5. Видеопетля — не нужна
 
-```
-Camera completely locked. Perfectly seamless 8-second loop. Only three things move: the lantern flame flickers very gently, the valley mist drifts slowly, fern tips stir slightly. The monk, statue, gate, trees and moon stay completely still. No new objects, no camera move, no brightness jumps. Dark, calm, photorealistic.
-```
+Под эту историю засыпают, на экран не смотрят. Вместо анимации одна картинка, которая темнеет.
 
-## 6. ffmpeg
+## 6. ffmpeg (сборка, делает Claude)
 
 ```bash
-# voice only: picture loop + narration, plus 20 seconds of quiet picture at the end
+# still picture + voice: full picture for 2.5 min, then a 60 s fade down to 12% brightness, 20 s of quiet at the end
 D=$(ffprobe -v error -show_entries format=duration -of csv=p=0 voice.mp3)
 END=$(python3 -c "print($D + 20)")
-ffmpeg -stream_loop -1 -i loop.mp4 -i voice.mp3 -map 0:v -map 1:a -af apad -t "$END" \
-  -c:v libx264 -preset medium -crf 23 -pix_fmt yuv420p -c:a aac -b:a 192k monk-who-could-not-sleep.mp4
+ffmpeg -loop 1 -framerate 24 -i temple.png -i voice.mp3 -f lavfi -i "color=black@0.88:s=1920x1080:r=24,format=rgba" \
+  -filter_complex "[0:v]scale=1920:1080:force_original_aspect_ratio=increase,crop=1920:1080[p];[2:v]fade=t=in:st=150:d=60:alpha=1[k];[p][k]overlay,format=yuv420p[v]" \
+  -map "[v]" -map 1:a -af apad -t "$END" -c:v libx264 -preset veryfast -crf 20 -c:a aac -b:a 192k monk-who-could-not-sleep.mp4
 ```
 
 ## 7. Title
