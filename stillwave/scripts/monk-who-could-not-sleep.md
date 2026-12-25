@@ -1185,7 +1185,11 @@ I've started a new playlist on the channel, Zen & Buddhist Sleep Stories. A new 
 The first one is about a young monk who can't sleep. His teacher gives him a lantern and sends him to check on the temple. It's an hour long, so put it on when you go to bed and tell me tomorrow how far you got.
 
 If you like it, press Hype under the video. It's free, but it only works for the first seven days.
+
+https://youtu.be/kWwNaeWtcyM
 ```
+
+> Запланировать на 28 декабря 2026, 03:30 по Израилю (воскресенье, 20:30 в Нью-Йорке), через полчаса после выхода видео. Картинка: `monk-post-square.jpg`, без надписи.
 
 ## Post-publish metrics
 
