@@ -1,0 +1,1098 @@
+# The Cup Nobody Came For — Zen Sleep Story #2
+
+**Status:** 📝 DRAFT, waiting for the user's approval. Nothing voiced yet.
+**Estimated length:** about 66 min at George's pace (trim to about 60)
+**Fiction:** Okiku, Haru, the guests and the house are invented. Baisaō (1675–1763), the old tea seller, was a real former Zen priest who sold tea in Kyoto; his meeting with Okiku is invented. To check before voicing: the wording of his price notice and the burning of his baskets.
+
+## 1. Narration
+
+### Part 1 — Welcome
+
+Tonight, there is a story from old Kyoto, about a woman who kept a tea house beside a stream.
+
+[pause 3s]
+
+Every evening, when the last guest had gone, she set out one more cup of tea. She had done it for thirty years. And she could no longer remember who it was for.
+
+[pause 4s]
+
+You don't have to work it out. She will do that, and she has all night. If you fall asleep before she gets there, the tea will be kept warm.
+
+[pause 4s]
+
+So let your head be heavy on the pillow. Unclench your teeth, if you find that they are clenched.
+
+[pause 5s]
+
+Breathe in, as if you were smelling something good.
+
+[pause 5s]
+
+And breathe out, as if you were cooling it.
+
+[pause 7s]
+
+That's it. Now, listen. It has started to rain.
+
+[pause 8s]
+
+
+### Part 2 — The house by the stream
+
+This was about two hundred and sixty years ago, in the autumn, in the eastern part of the city, where the streets begin to lean toward the hills.
+
+[pause 4s]
+
+There is a stream there called the Shirakawa. The name means white river, because of the pale sand that it carries down from the mountains. It is a very small river to have such a name. In most places you could cross it in four steps, and in some places the willow trees very nearly do.
+
+[pause 5s]
+
+The tea house stood on the bank, between a man who sold combs and a man who mended umbrellas. It was narrow in front and very long behind, as the old houses of Kyoto are. People there say that such a house is an eel's bed.
+
+[pause 5s]
+
+It had six low tables, and a step for taking off your sandals. It had a window over the water. In the daytime you smelled roasted tea from halfway down the street, and people who had been in a hurry would slow down without knowing why.
+
+[pause 5s]
+
+The woman who kept it was called Okiku.
+
+[pause 4s]
+
+She was sixty-one, and small, and quick. She could carry four cups in one hand. She knew who liked their tea strong, and who only said so. She knew who wanted to talk, and who wanted to be left beside the window with his back to everyone, and she had never once confused the two.
+
+[pause 5s]
+
+If you asked her how she was, she would tell you that the kettle was nearly ready.
+
+[pause 5s]
+
+That spring, her knees had begun to complain about the stairs. So she had taken on a girl to help her, a farmer's daughter named Haru, who had round cheeks and broke very little. And Haru had a habit that nobody had warned Okiku about.
+
+[pause 4s]
+
+Haru asked questions.
+
+[pause 7s]
+
+
+### Part 3 — One cup too many
+
+On the evening of our story, the rain had come early, and the guests had gone home early to be ahead of it. The street was already dark. Okiku was washing cups, and Haru was drying them and putting them on the shelf.
+
+[pause 4s]
+
+There were eleven. Haru had counted them every night since the spring.
+
+[pause 3s]
+
+And then, as she did every night, Okiku reached up to the end of the shelf and took down a twelfth. She put it on the little table by the window. She poured tea into it, very carefully, nearly to the top. And she went back to her washing.
+
+[pause 5s]
+
+Haru watched the steam go up.
+
+[pause 3s]
+
+"Who is that for?" she said.
+
+[pause 4s]
+
+"Hm?" said Okiku.
+
+[pause 2s]
+
+"The cup. You put it there every night. In the morning it's cold, and you pour it on the fern."
+
+[pause 4s]
+
+"It's a very healthy fern," said Okiku.
+
+[pause 4s]
+
+"But who is it for?"
+
+[pause 4s]
+
+Okiku opened her mouth to tell her. It was such a simple question. She had her mouth open for quite some time.
+
+[pause 5s]
+
+"Well," she said. "It's for..."
+
+[pause 5s]
+
+The rain ran along the edge of the roof. Somewhere in the back of the house, a drop fell into a bucket, thought about it, and was followed by another.
+
+[pause 5s]
+
+"How strange," said Okiku. "I used to know that."
+
+[pause 6s]
+
+She dried her hands. She looked at the cup, and the cup, as far as one could tell, looked at the window.
+
+[pause 4s]
+
+"Was it somebody you liked?" asked Haru.
+
+[pause 3s]
+
+"I think it must have been. You don't pour thirty years of tea for a person you can't stand."
+
+[pause 5s]
+
+"Then you'll remember," said Haru. "My grandmother says you should never chase a thing like that. She says, do something else with your hands, and it'll come and sit down next to you."
+
+[pause 5s]
+
+It was good advice. And there was, as it happened, plenty to do. A tea house has to be put to bed every night, a piece at a time, like a large family.
+
+[pause 4s]
+
+"We'll close up, then," said Okiku. "Slowly. And we'll see who comes."
+
+[pause 8s]
+
+
+### Part 4 — The curtain
+
+They began with the curtain.
+
+[pause 4s]
+
+Every shop in the city had one, hanging over the doorway. While it was out, you were open. When it came in, you were closed, and nobody needed to shout about it.
+
+[pause 4s]
+
+Okiku lifted down the bamboo pole, and the wet cloth came with it, heavy and cold and smelling of rain. It was blue. It had been washed by thirty years of weather, and it was the kind of blue that the sky has a little while after the sun has gone.
+
+[pause 5s]
+
+"Jinbei made this," she said. And there he was.
+
+[pause 5s]
+
+Jinbei was a dyer. In those days, the dyers of Kyoto took their long silks down to the river and rinsed them there, standing up to the knee in the current. On a clear winter morning you could look down from the bridge and see the cloth lying out on the water, yards and yards of it, red and green and gold, all pulling gently downstream, like something the river was dreaming.
+
+[pause 6s]
+
+He used to come in afterward to get warm. He was a big man and he said very little. He would put both hands around the cup and hold it, and he wouldn't drink until his fingers had stopped aching.
+
+[pause 5s]
+
+And his hands were blue. They were blue to the wrist, summer and winter. It never came off. When he paid, the coins were a bit blue. When he patted the neighbor's white dog, well, everyone knew who had done it.
+
+[pause 5s]
+
+"Didn't he mind?" asked Haru.
+
+[pause 4s]
+
+"I asked him that. I said, Jinbei, doesn't it trouble you, that you can't wash it off? And he looked at his hands for a while. He said that he put blue on cloth all day long. It would be odd, he said, if the cloth didn't put a little on him."
+
+[pause 6s]
+
+They folded the curtain between them, corner to corner. Then they walked toward each other, and folded it again.
+
+[pause 5s]
+
+Okiku thought about that as the cloth grew smaller. You spend your days beside certain people. You hand them things. You ask about their mother's cough. And after some years, you are partly their color, and they are partly yours, and nobody could tell you when it happened.
+
+[pause 6s]
+
+"So is it his cup?" said Haru.
+
+[pause 4s]
+
+They both went over to look. It was a plain cup, brownish gray, the color of a sparrow. Okiku turned it to the lamp, all the way around.
+
+[pause 4s]
+
+There wasn't a trace of blue on it anywhere.
+
+[pause 4s]
+
+"No," she said. "Not Jinbei."
+
+[pause 4s]
+
+She laid the folded curtain on its shelf, and smoothed it once with the flat of her hand. That was one thing done.
+
+[pause 8s]
+
+
+### Part 5 — The sandals
+
+Next was the step, where the guests left their sandals.
+
+[pause 4s]
+
+It was empty now. Haru swept it, and then she wiped it with a damp cloth, along the grain. The wood had been worn into shallow dips by all the feet, so that if you closed your eyes and ran your palm along it, it felt like a beach after the tide has gone out.
+
+[pause 5s]
+
+In the last corner, on a nail, hung a pair of straw sandals that belonged to nobody.
+
+[pause 4s]
+
+"I always meant to ask about those," said Haru.
+
+[pause 3s]
+
+"I'm sure you did," said Okiku.
+
+[pause 5s]
+
+They had been left by a runner. His name was Tasuke, and he carried letters.
+
+[pause 4s]
+
+In those days, if you were in Kyoto and you wanted to say something to a person in Edo, there were three hundred miles of road between you. It went over mountains, and across wide rivers, and for a long way beside the sea. There were fifty-three post towns along it. And your letter went the whole distance on foot, on the shoulder of one man, and then the next man, and then the next.
+
+[pause 6s]
+
+Tasuke ran only the first piece. He'd take the box from the office here, and run with it to the lake, and give it to somebody else. Then he turned around and brought another box home.
+
+[pause 5s]
+
+He came into the tea house at all hours, with mud to his knees. And he had a gift. He could fall asleep in the middle of a word.
+
+[pause 4s]
+
+Okiku had seen it many times. He would sit down on the step to untie his sandals, and he'd say, "Good evening, Okiku, you wouldn't believe the road tonight, there was a cart at the bottom of the hill with its wheel..." And that would be all. She never did find out about the wheel.
+
+[pause 6s]
+
+"Once I asked him how he did it," said Okiku. "I was a poor sleeper then. I used to lie there and add things up. And I said, Tasuke, you've got letters in that box from great lords. There might be a war in it. There might be a wedding. How do you put it down and go to sleep?"
+
+[pause 5s]
+
+"What did he say?"
+
+[pause 3s]
+
+"He said, I only carry it as far as the lake."
+
+[pause 7s]
+
+Haru stopped wiping.
+
+[pause 3s]
+
+"He said that when he was young, he used to worry about the whole road. He'd stand in Kyoto and worry about rivers that he was never going to see. And then an old runner told him, your piece is nine miles. Run your nine miles and hand it over. There's a man at the lake, and he has had his supper, and he's waiting for you."
+
+[pause 7s]
+
+The rain was steady now, and very even. It had the sound of someone who also had a long way to go, and wasn't worried about it.
+
+[pause 5s]
+
+"And at the end of each day," said Okiku, "that's all it is, really. You've come as far as the lake. Somebody else has the box."
+
+[pause 6s]
+
+She looked back over her shoulder at the little table.
+
+[pause 4s]
+
+"It isn't his, though. I never saw him finish a cup in his life. He was always asleep by the second mouthful."
+
+[pause 5s]
+
+Haru straightened the sandals on their nail. They hung there with their toes together, not going anywhere.
+
+[pause 4s]
+
+And that was another thing done.
+
+[pause 8s]
+
+
+### Part 6 — The man who came for the rain
+
+Then they did the tables.
+
+[pause 3s]
+
+There were only six, and each one had to be wiped, and the cushions shaken and stacked. They worked their way down the room, away from the door, with the lamp moving along behind them. As each table was finished, the dark came up quietly and sat down at it.
+
+[pause 5s]
+
+The last was the one beside the window. The cup was there, steaming, so they wiped around it.
+
+[pause 4s]
+
+Haru slid the shutter back a little way, to see how the weather was getting on.
+
+[pause 4s]
+
+The stream was running higher than usual. All over the water, the drops were landing, and each one made its ring, and each ring opened until it met another one, and then neither of them was there. Across the way, someone had left a paper lantern burning beneath a roof. Its light lay on the stream in one long yellow ribbon, and the rain kept on stitching it.
+
+[pause 7s]
+
+"There was a gentleman," said Okiku slowly, "who only came when it rained."
+
+[pause 5s]
+
+He'd had gray hair, and good manners, and a plain gray robe. She never learned his name. On fine days you'd never see him. But whenever the sky went dark, and everybody else in the street was running for a doorway, he'd come strolling along beneath a big oiled paper umbrella, looking like a man on his way to a concert.
+
+[pause 6s]
+
+He always took this table. He would ask for the shutter to be opened, just so far. And he sat with his eyes closed and listened.
+
+[pause 5s]
+
+"To what?" said Haru.
+
+[pause 2s]
+
+"To that."
+
+[pause 9s]
+
+They both listened to it.
+
+[pause 7s]
+
+It took a while to hear it properly. At first there was only rain, one big soft noise. And then, after a time, there were several. There was the rain on the roof tiles, which was quick and light. There was the rain on the willow, which hardly made a sound until the leaf let go. There was the rain on the stream. And there was the gutter, with its own low voice, going on underneath all the rest.
+
+[pause 7s]
+
+"He told me once that people are always waiting for rain to stop," said Okiku. "He said they stand in the doorway and wait for it to be over, so that they can begin again. And he thought that was a pity. He said, it's falling now. This is what there is. You could wait for it to finish, or you could hear it."
+
+[pause 7s]
+
+The tea people have a saying about this. They say, one time, one meeting. You may sit in the same room with the same friends a hundred times. But it will never be this evening again, with this rain. So you may as well be here for it.
+
+[pause 6s]
+
+"It must be his cup," whispered Haru. "It's his table."
+
+[pause 5s]
+
+Okiku considered the matter. Then she began to smile.
+
+[pause 4s]
+
+"No," she said. "He was very particular. He used to bring his own."
+
+[pause 6s]
+
+They left the shutter open, just so far. It seemed the polite thing to do.
+
+[pause 8s]
+
+
+### Part 7 — The potter
+
+After the tables came the shelf.
+
+[pause 4s]
+
+Haru ran her cloth along it, lifting the cups, one by one, and setting each of them down in its place. She had grown fond of them. They were all from the same hand, and they were all a little different, the way brothers are.
+
+[pause 5s]
+
+"Gohei made those," said Okiku. "He had his kiln up on the slope, below the big temple. He's been gone a long time now. He was the rudest man in Kyoto."
+
+[pause 5s]
+
+There were many potters on that slope. In the evenings the smoke from their kilns lay along the hillside like a second, lower row of clouds. And Gohei's was the smallest kiln of them all, because he quarreled with anyone who offered to help him build a larger one.
+
+[pause 5s]
+
+When Okiku was thirty-one, and about to open her doors for the very first time, she climbed up there and asked him for twelve cups.
+
+[pause 4s]
+
+He asked her what sort. She said, good ones. He said that he didn't make them good. He made them, and he put them in the fire, and then he went and sat outside.
+
+[pause 5s]
+
+"Sat outside?" said Haru.
+
+[pause 3s]
+
+"That's what I said. I said, don't you watch? And he told me that when he was young, he used to look in every hour. He'd worry at it. He'd push in more wood. And all his pots came out looking worried."
+
+[pause 6s]
+
+Haru laughed, and then covered her mouth, because it was late.
+
+[pause 4s]
+
+"He said there's a part that's yours, and there's a part that belongs to the fire. You do your part as well as you can. You shape it, and you smooth it, and you put it in. And then you shut the door, and you go and sit on the bench, and you look at the hill. Because the fire doesn't need any advice."
+
+[pause 7s]
+
+Okiku took down one of the cups, and turned it in her fingers. A thread of darker glaze had run down one side and stopped just before the foot, exactly where it wanted to. Nobody could have painted that. Nobody had tried.
+
+[pause 6s]
+
+"So he brought me my cups," she said, "on the morning that I opened. He had them wrapped up in straw. He put them out in a row, and I counted them. There were eleven good ones. And there was one that had leaned over in the kiln."
+
+[pause 5s]
+
+Haru turned around.
+
+[pause 3s]
+
+They both looked across the room, at the little table.
+
+[pause 4s]
+
+Now that you knew, you could see it. The cup by the window had a lean to it. It was tilted ever so slightly to one side, like someone listening.
+
+[pause 6s]
+
+"I told him I'd take it anyway, and pay the same," said Okiku. "He was quite offended. He said that one wasn't for sale. He pushed it across to me, and he said... now, what did he say?"
+
+[pause 5s]
+
+She stood very still, with the cloth in her hand.
+
+[pause 5s]
+
+"He said, that one's not for guests."
+
+[pause 7s]
+
+The gutter hummed to itself outside.
+
+[pause 4s]
+
+"Because it was crooked?" said Haru.
+
+[pause 3s]
+
+"That's what I supposed. I was a little hurt, I think. I put it up at the far end of the shelf." Okiku shook her head. "But that's odd. If it isn't for guests, then I've been setting it out all these years for somebody who isn't a guest."
+
+[pause 6s]
+
+"Who isn't a guest?" asked Haru.
+
+[pause 5s]
+
+And Okiku found that she didn't know.
+
+[pause 4s]
+
+But something had come into the room, as the girl's grandmother had promised. It hadn't sat down yet. It was still by the door, shaking the rain from its sleeves.
+
+[pause 8s]
+
+
+### Part 8 — The old tea seller
+
+"We'd better do the fire," said Okiku.
+
+[pause 4s]
+
+The stove was made of clay, and it had been burning since before dawn. Now it was mostly embers. She knelt in front of it with a little iron shovel, and began to draw the ash up over them, a bit at a time, the way you'd draw a blanket over somebody's shoulders.
+
+[pause 5s]
+
+You didn't put a fire out, in those days. You covered it. It slept all night beneath the ash, and in the morning you uncovered it, and blew on it, and it woke up.
+
+[pause 6s]
+
+On top of the stove was the kettle. It had been singing all day, and now it was down to a murmur. She lifted it to one side, and it sighed.
+
+[pause 5s]
+
+"Do you know who loved a kettle?" said Okiku. "The old tea seller."
+
+[pause 5s]
+
+He was a real person, this one. You can read about him in books. They called him Baisaō, and that is all it means, the old tea seller. He'd been a Zen priest for most of his life, a long way off, in the south. And when he was about sixty, he left his temple, and came to Kyoto, and began to sell tea by the side of the road.
+
+[pause 6s]
+
+People didn't know what to make of it. A priest was supposed to live on what he was given. But he put his stove and his kettle into two baskets, and he hung them on a pole, and he went wherever it was pleasant to sit. In the spring, that was beneath the cherry trees. In the autumn he would be up among the maples. And he'd make a fire, and wait for somebody to be thirsty.
+
+[pause 6s]
+
+He had a bamboo tube for the money, and there was a notice on it. It said that the price of the tea was whatever you cared to give, from a hundred pieces of gold down to half a penny. It said that you could also have it for nothing. And it said he was sorry, but he really couldn't let it go for any less than that.
+
+[pause 8s]
+
+Haru thought about this. You could see her trying to do the sum.
+
+[pause 5s]
+
+"How did he live?"
+
+[pause 3s]
+
+"Not very well," said Okiku. "But I never met anyone who was in less of a hurry. When he was eighty, his back got too bad to carry the baskets. So he thanked them, and he burned them. He'd had one of them for so many years that he wrote it a letter first."
+
+[pause 6s]
+
+"He wrote a letter to a basket?"
+
+[pause 3s]
+
+"A very nice one, I'm told."
+
+[pause 6s]
+
+She drew up a little more of the ash. The red light on the wall grew smaller, and softer.
+
+[pause 5s]
+
+"He came here," she said. "He was here on the very first night. I'd forgotten that. I had been open for one day, and I'd run about like a hen. I had burned my thumb. I'd given the comb seller somebody else's rice cake. And it was raining, just like this. I was about to take the curtain in, and there was an old man on the step, with two baskets, dripping."
+
+[pause 7s]
+
+"Did you give him tea?"
+
+[pause 3s]
+
+"He gave me some. He took one look at me, and he said, you sit down. And he got out his own kettle."
+
+[pause 6s]
+
+Okiku had stopped, with the shovel in the air.
+
+[pause 4s]
+
+"But I didn't sit," she said. "I remember now. I said, oh, I couldn't. I said I had the cups to do."
+
+[pause 7s]
+
+The last of the red went under the ash. The stove ticked as it cooled.
+
+[pause 5s]
+
+That was the fire, put to bed. And there was only a little left to do.
+
+[pause 8s]
+
+
+### Part 9 — The night watch
+
+From somewhere down the street, there came a sound.
+
+[pause 4s]
+
+Clack. Clack.
+
+[pause 5s]
+
+It was two blocks of hard wood, being struck together. And then a man's voice, long and low, calling through the rain. Take care with your fires. Take care with your fires.
+
+[pause 6s]
+
+Haru had been afraid of it when she first came to the city. On the farm, nobody walked around in the dark shouting. But now it was one of the sounds she liked best. It meant that the shutters were closed all along the street. It meant the wooden gate at the corner had been shut for the night, and the old man who minded it was sitting in his hut with a cat on his feet. It meant that someone was awake, so that you didn't have to be.
+
+[pause 7s]
+
+Clack. Clack.
+
+[pause 4s]
+
+It was closer now. They could see his lantern through the lattice, coming along beside the water, wrapped in a glowing ball of rain.
+
+[pause 5s]
+
+"Good evening, Okiku," said the voice.
+
+[pause 2s]
+
+"Good evening, Mister Watchman. Ours is covered."
+
+[pause 3s]
+
+"I never doubted it," said the voice.
+
+[pause 5s]
+
+And the lantern went by. It crossed the wall of the room, and crossed the shelf, and shone for an instant on all of the eleven cups. It touched the cup on the little table. Then it was in the street again, and then it was at the bridge.
+
+[pause 6s]
+
+Clack.
+
+[pause 3s]
+
+Clack.
+
+[pause 6s]
+
+They listened to it for as long as they could. It went up toward the hill, past the comb seller, who was asleep, and past the umbrella mender, who was having a very good week. It grew fainter at each corner. And there came a time when it might have been the wooden blocks, or it might have been only the water, dripping from the eaves.
+
+[pause 8s]
+
+"He's never had a cup of tea here," said Haru, "has he? He's always walking by."
+
+[pause 4s]
+
+"I leave him a flask at the gate on cold nights," said Okiku. "So it isn't that."
+
+[pause 5s]
+
+She yawned. It surprised her. She put the back of her hand to her mouth, and looked at it afterward, as if it had been someone else's yawn.
+
+[pause 5s]
+
+"Goodness," she said. "What time is it?"
+
+[pause 4s]
+
+But nobody in the house could have told her. It was late. It was raining. That was all the time there was.
+
+[pause 8s]
+
+
+### Part 10 — Go and drink tea
+
+"What did he talk about?" said Haru. "The old tea seller. When you wouldn't sit down."
+
+[pause 4s]
+
+They were on the edge of the raised floor now, side by side, folding the drying cloths. It's a good job for the end of a day. Your hands know how it goes.
+
+[pause 5s]
+
+"He told me a story," said Okiku. "He said it was a very old one, from China. I'll see if I can find all of it."
+
+[pause 6s]
+
+There was once a great teacher, named Jōshū. He was extremely old. Some people say that he lived to be a hundred and twenty.
+
+[pause 4s]
+
+One day, two monks came to see him, after a long journey. And Jōshū said to the first of them, "Have you been here before?"
+
+[pause 4s]
+
+"No," said the monk. "Never."
+
+[pause 3s]
+
+"Ah," said Jōshū. "Go and drink some tea."
+
+[pause 5s]
+
+Then he turned to the second monk. "And you? Have you been here before?"
+
+[pause 3s]
+
+"Yes, master," said the second monk. "I have."
+
+[pause 3s]
+
+"Ah," said Jōshū. "Go and drink some tea."
+
+[pause 6s]
+
+Now, the head monk of the temple was standing near by, and he had heard it all. He was a busy man. He looked after the rice, and the roof, and the accounts, and he liked things to make sense.
+
+[pause 4s]
+
+"Master," he said, "I don't follow. To the one who had never been here, you said, go and drink some tea. And to the one who had, you said, go and drink some tea. Why is that?"
+
+[pause 5s]
+
+And Jōshū called out his name.
+
+[pause 4s]
+
+"Yes?" said the head monk.
+
+[pause 4s]
+
+"Go and drink some tea," said Jōshū.
+
+[pause 9s]
+
+Haru waited for the rest.
+
+[pause 4s]
+
+"That's the end," said Okiku.
+
+[pause 4s]
+
+"But what does it mean?"
+
+[pause 4s]
+
+"I asked him the very same thing. I had a tray in my hands. And he said that wise people have been arguing about it for nine hundred years, and he was sure they would get there. But if you wanted to know what he thought, he said, just look at who's in it."
+
+[pause 6s]
+
+Haru looked at who was in it. She counted them on her fingers, on top of the folded cloth.
+
+[pause 4s]
+
+"There's one who's new," she said. "He gets tea. And there's one who's been before, and he gets tea."
+
+[pause 4s]
+
+"Yes."
+
+[pause 3s]
+
+"And there's the one who runs the place."
+
+[pause 6s]
+
+Okiku didn't say anything.
+
+[pause 5s]
+
+"He's so busy, he's just standing there," said Haru. "He thinks it's all for the visitors. And the teacher has to call him by his name."
+
+[pause 9s]
+
+The rain had grown lighter. You could hear the spaces in it.
+
+[pause 7s]
+
+
+### Part 11 — The ring inside the cup
+
+Haru got up, and she went over to the little table. She picked up the cup in both hands. By now it was only just warm. She held it near the lamp.
+
+[pause 5s]
+
+"Come and see something," she said.
+
+[pause 4s]
+
+Okiku's knees said what they thought about it, but she came.
+
+[pause 4s]
+
+"All of the others are worn," said Haru. "Here, along the edge. I feel it when I dry them. There's a place where the glaze has gone soft, from everybody's mouth. Even the good ones have it. The good ones most of all."
+
+[pause 6s]
+
+She ran one fingertip around the rim of the leaning cup.
+
+[pause 4s]
+
+"This one's quite sharp. It's like new."
+
+[pause 5s]
+
+Then she tipped it toward the light, so that the tea slid over to one side. And all around the inside, just below the brim, there was a fine brown line. It was as thin as a hair. It went the whole way around, perfectly level, like the mark that a lake leaves on its stones.
+
+[pause 6s]
+
+"That's from standing," said Haru. "That's where the tea comes to, every night, when you fill it up. And it stays there till the morning."
+
+[pause 7s]
+
+Ten thousand evenings, thought Okiku. A little more than that.
+
+[pause 5s]
+
+"So nobody's forgotten," said Haru, very gently, for someone who asked so many questions. "I don't think there was ever anybody who came and then stopped coming. I think nobody's drunk from it yet."
+
+[pause 9s]
+
+And then it did come in. It came across the room, and it sat down next to her.
+
+[pause 7s]
+
+She remembered the old man at the door, on that first night. The rain had almost stopped. He had his pole on his shoulder, and his two baskets, and he was looking past her, at the shelf.
+
+[pause 5s]
+
+He said, "Whose is the crooked one?"
+
+[pause 4s]
+
+And she'd said, "The potter told me it's not for guests."
+
+[pause 4s]
+
+And the old tea seller had begun to laugh. He laughed so much that he had to put his baskets down again.
+
+[pause 5s]
+
+"Oh," he said. "Then I know exactly whose it is."
+
+[pause 5s]
+
+She had asked him to tell her. Naturally, she had. But he only shook his head, and wiped his eyes. "Pour it out for her every evening," he said, "when you've finished the others. She's very busy. But she will sit down sooner or later."
+
+[pause 9s]
+
+And she had promised. She'd thought it was some sort of a prayer. And she kept that promise so faithfully, for so long, and always with so much to do, that one year or another the reason had slipped out the back, and only the cup was left.
+
+[pause 9s]
+
+"Well," said Okiku.
+
+[pause 6s]
+
+She said it to the cup, and to the potter, who had been the rudest man in Kyoto, and to an old priest who once wrote a letter to a basket.
+
+[pause 6s]
+
+"Well, I never did."
+
+[pause 8s]
+
+
+### Part 12 — The seat by the window
+
+"Where do you drink yours?" asked Haru. "In the day, I mean."
+
+[pause 4s]
+
+"Standing up," said Okiku. "By the stove. Out of the ladle."
+
+[pause 6s]
+
+And Haru, who was only the girl, and had only been there since the spring, pointed at the cushion beside the window.
+
+[pause 4s]
+
+"You sit down," she said.
+
+[pause 8s]
+
+So Okiku sat.
+
+[pause 5s]
+
+It took a little while. There were the knees to arrange. She tucked her sleeves in, and then she didn't know what to do with her hands, because there was nothing in them.
+
+[pause 6s]
+
+Haru poured the cold tea onto the fern. She uncovered one small ember, just enough. She waited for the kettle, and she didn't hurry it. She made the tea weak, since it was so late, so that it was hardly more than hot water that had once been told about a leaf.
+
+[pause 6s]
+
+She filled the leaning cup, and she turned it, so that its good side faced the guest. Then she set it down, and she bowed, exactly as she had been taught.
+
+[pause 5s]
+
+"It's raining," she said. "Please, take your time."
+
+[pause 9s]
+
+Okiku put both of her hands around it, the way Jinbei used to. And she found out why he'd done it. The heat came through the clay, and into her palms, and it went looking for all the small places that ached.
+
+[pause 7s]
+
+She drank.
+
+[pause 6s]
+
+The edge was a little sharp. It would soften.
+
+[pause 6s]
+
+And then she looked up. And she saw something that she had never seen before in her life.
+
+[pause 5s]
+
+It was her own tea house.
+
+[pause 6s]
+
+She had crossed that room more times than there are stars. She knew it by its crumbs, and its cold corners, and the board that needed a nail. But she'd never sat in it. She had never known that from here, the lamp made a gold circle on the ceiling. She hadn't known that you could see the willow, and behind the willow, the bridge. Or that the stream talked the whole time, just under the window, in such a friendly way.
+
+[pause 8s]
+
+So this is what they came for, she thought.
+
+[pause 8s]
+
+All those years, she had been asking herself if it was good enough. She had only needed to come in and sit down.
+
+[pause 9s]
+
+She thought about the man at the lake, who'd had his supper, and was waiting. She thought of the fire, which didn't need any advice. She heard the rain on the tiles, and the rain on the leaves, and the low voice of the gutter underneath.
+
+[pause 7s]
+
+It was never going to be this evening again. And she was here for it.
+
+[pause 9s]
+
+"Is it all right?" said Haru.
+
+[pause 5s]
+
+But Okiku was looking at the yellow ribbon of light on the water. Her shoulders had come down. Her eyes were almost closed.
+
+[pause 6s]
+
+"The kettle," she said, after a long time, "is nearly ready."
+
+[pause 6s]
+
+And she was asleep.
+
+[pause 9s]
+
+Haru took the cup out of her hands, before it could tip. She fetched a quilt, and put it around her. And then she turned down the lamp, very low, and went up the stairs, stepping over the third one, which creaked.
+
+[pause 12s]
+
+
+### Part 13 — A cup for you
+
+And now the house is dark.
+
+[pause 7s]
+
+And you are here too, somewhere, on your own side of the rain.
+
+[pause 8s]
+
+I don't know what kind of a day you've had. Perhaps you carried four things in each hand. Perhaps you poured for everyone, and drank yours standing up.
+
+[pause 9s]
+
+There's a seat beside the window. It has been kept for you.
+
+[pause 9s]
+
+You don't have to do anything to deserve it. You could give a hundred pieces of gold, or half a penny. You can have it for nothing.
+
+[pause 10s]
+
+So sit down now, inside yourself.
+
+[pause 9s]
+
+Let your back be held by whatever is behind it.
+
+[pause 9s]
+
+Let your hands be empty. They can be warm, as if they'd just put down a cup.
+
+[pause 10s]
+
+Let the warmth go up into your arms, slowly.
+
+[pause 9s]
+
+And across your shoulders.
+
+[pause 9s]
+
+And down your back, all the way, like tea going down on a cold night.
+
+[pause 10s]
+
+Your legs have been on the road all day. They've come as far as the lake.
+
+[pause 9s]
+
+Somebody else has the box.
+
+[pause 11s]
+
+There may still be a thought or two, going about the room with a cloth. That's all right. They're only closing up.
+
+[pause 10s]
+
+Each one will finish, and put out its little lamp, and go upstairs.
+
+[pause 12s]
+
+You don't need to wait up for them.
+
+[pause 14s]
+
+
+### Part 14 — The house asleep
+
+The curtain is folded on its shelf.
+
+[pause 9s]
+
+The step is swept. The sandals are hanging on their nail, with their toes together.
+
+[pause 11s]
+
+Six tables are sitting in the dark, and nobody needs anything.
+
+[pause 11s]
+
+On the shelf are eleven cups. They are all clean. They are all empty.
+
+[pause 11s]
+
+Under the ash, the fire is asleep.
+
+[pause 12s]
+
+Far up the hill, so far that you may be imagining it, there are two blocks of wood.
+
+[pause 8s]
+
+Clack.
+
+[pause 7s]
+
+Clack.
+
+[pause 12s]
+
+Someone is awake, so you don't have to be.
+
+[pause 13s]
+
+The rain is on the tiles. It is on the willow. It is on the stream.
+
+[pause 11s]
+
+Each drop makes a ring. And the ring opens.
+
+[pause 9s]
+
+And opens.
+
+[pause 11s]
+
+And then there is only water.
+
+[pause 14s]
+
+The stream goes under the bridge, carrying its pale sand. It isn't in a hurry. It will be going by in the morning.
+
+[pause 13s]
+
+In the seat by the window, someone is breathing in.
+
+[pause 9s]
+
+And breathing out.
+
+[pause 13s]
+
+The curtain is folded.
+
+[pause 11s]
+
+The fire is covered.
+
+[pause 11s]
+
+The cup is empty.
+
+[pause 12s]
+
+The rain is falling.
+
+[pause 13s]
+
+There is nothing left to do.
+
+[pause 16s]
+
+Sleep now.
+
+[pause 20s]
+
+Good night.
