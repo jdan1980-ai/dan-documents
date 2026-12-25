@@ -96,6 +96,7 @@ If editing the script's title, scenes, or VO, **re-verify tags reflect the new t
 
 - **Never start an action the user has not approved now.** Ask first, then act. This applies above all to anything that spends credits or money (Musicful, vidIQ and other generation), publishes, or changes something.
 - An earlier remark or plan ("we will generate on the 25th") is **not** approval. A reminder or scheduled task may check and report, not spend: the user may want other themes or another channel.
+- **Music generation: test first.** Generate only 1-2 tracks (one Musicful request = 2 tracks), the user listens and checks the sound, and only if they like it, ask before making more in that style. Never spend the balance in one go or on a single sound.
 
 ## Long tasks on the user's computer (agreed 2026-12-24)
 
