@@ -1,19 +1,23 @@
 # Channel description (About), draft 2026-12-25
 
-Replaces the English text once the first sleep story is public (Mon 28 Dec 2026). The live text before this change is in `localization.md`, section "Channel description (About)".
+Replaces the English text once the first sleep story is public (Mon 28 Dec 2026). Based on the live text the user pasted on 2026-12-25.
 
 ```
 StillWave Zen: Japanese Zen music and Buddhist sleep stories 🌊
 
-Quiet Japanese music for sleep, meditation and focus, and a new sleep story every week.
+Quiet Japanese music for falling asleep, sitting in meditation, or getting real work done. And a new sleep story every week.
 
 THE MUSIC
-Most videos run for about two hours. You'll hear shakuhachi flute and koto, often with rain, wind or falling snow. Many of them follow a samurai through old Japan, sometimes with a fox or a bear for company. There are no vocals and no sudden noises.
+Many tracks grow out of one idea from Zen. Mushin (無心), the calm, empty mind. Wabi-sabi (侘寂), beauty in things that are imperfect. Others follow a samurai through old Japan. You'll hear shakuhachi flute, koto, rain and wind. The music has no vocals and no sudden noises.
 
 THE STORIES
-The playlist Zen & Buddhist Sleep Stories is for adults who can't switch off at night. One calm voice tells a slow story set in a temple or a tea house in old Japan. Each one lasts about an hour, and the picture goes dark after a few minutes.
+The playlist Zen & Buddhist Sleep Stories is for adults who can't switch off at night. One calm voice tells a slow story set in old Japan. Each lasts about an hour, and the picture goes dark after a few minutes.
 
-Put StillWave on to fall asleep or meditate, or keep it in the background while you study, read or write code.
+Put it on for:
+• deep sleep and restless nights
+• meditation, yoga and mindfulness
+• studying, coding and deep work
+• winding down after a long day
 
-Subscribe for new music and a new story every week. If there's something you'd like to hear, tell me in the comments.
+New music and a new story every week. Subscribe, and tell me in the comments what you'd like to hear next.
 ```
