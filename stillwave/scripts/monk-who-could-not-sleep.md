@@ -13,7 +13,7 @@
 - [x] **3. Часовое видео собрано:** `monk-who-could-not-sleep-1hour.mp4` (файл в чате, в репозитории его нет). Картинка видна 2,5 минуты, за минуту темнеет до 10% яркости, фонарь остаётся чуть ярче (около 30%).
 - [x] **4. Обложка готова** (файлы в чате): монах с фонарём и короткая надпись. Основная `thumb-zen-sleep-stories.jpg`, для теста обложек `thumb-zen-night-stories.jpg` и `thumb-japanese-zen-stories.jpg`. Надпись на обложке сделана по просьбе автора канала, у музыкальных видео обложки остаются без текста.
 - [ ] **5. Загрузить на YouTube** и скопировать из этого файла: [название](#7-title), [описание с главами](#8-description), [теги](#9-tags).
-- [ ] **6. Добавить видео в плейлист** «Zen Stories for Sleep» и закрепить [комментарий](#11-pinned-comment).
+- [ ] **6. Добавить видео в плейлист** «Zen & Buddhist Sleep Stories» и закрепить [комментарий](#11-pinned-comment).
 - [ ] **7. Через 48 часов, 7 и 28 дней** записать цифры в [таблицу](#post-publish-metrics).
 
 Не нужны для этого видео: музыка (раздел 3) и видеопетля (раздел 5). Полный текст истории в разделе 1, читать его не обязательно.
@@ -1105,22 +1105,22 @@ ffmpeg -loop 1 -framerate 24 -i temple.png -i voice.mp3 -f lavfi -i "color=black
 ## 7. Title
 
 ```
-The Monk Who Could Not Sleep | 1 Hour Zen Sleep Story for Letting Go
+The Monk Who Could Not Sleep | 1 Hour Buddhist Sleep Story for Adults
 ```
 
 **A/B:**
 ```
-Put It Down: 1 Hour Zen Buddhist Sleep Story for a Busy Mind
+The Monk Who Could Not Sleep | 1 Hour Zen Sleep Story for Adults
 ```
 
-> vidIQ, 2026-12-23: "zen sleep stories" ≈ 29k searches/month, competition 27; "zen stories for sleep" ≈ 19k, competition 37; "buddhist stories for sleep" ≈ 13k, competition 25.
+> vidIQ estimates, 2026-12-25 (searches/month, competition out of 100): "stories for adults sleep" ≈ 165k, 40; "night sleep story" ≈ 91k, 34; "buddhist sleep stories" ≈ 31k, 30; "zen sleep stories" ≈ 25k, 30; "buddhist stories for sleep" ≈ 13k, 25; "zen night stories" < 750. Cover carries "Zen Sleep Stories", title carries "Buddhist Sleep Story for Adults", so the pair covers both.
 
 ## 8. Description
 
 ```
-A one-hour zen sleep story for the nights when your head won't switch off.
+A Buddhist sleep story for adults, one hour long, for the nights when your head won't switch off.
 
-Ren is a young monk who hasn't slept in nineteen nights. His old teacher hands him a lantern and sends him out to walk around the temple and see what still needs doing before morning. He also mentions that there's another watchman out there. If you meet him, give him my regards.
+Ren is a young Zen monk who hasn't slept in nineteen nights. His old teacher hands him a lantern and sends him out to walk around the temple and see what still needs doing before morning. He also mentions that there's another watchman out there. If you meet him, give him my regards.
 
 So Ren goes looking. In the kitchen he finds rice soaking in the dark. Out in the garden, a cat has walked straight across the gravel he raked himself.
 
@@ -1150,7 +1150,7 @@ Ren and the temple are invented. What his teacher tells him at the end is not: h
 
 Goodnight.
 
-#zenstories #sleepstory #buddhistwisdom #lettinggo #stillwave
+#zenstories #sleepstory #buddhiststories #lettinggo #stillwave
 ```
 
 > Таймкоды сняты с готовой часовой озвучки и верны, если голос начинается с 00:00.
@@ -1159,13 +1159,13 @@ Goodnight.
 ## 9. Tags
 
 ```
-zen sleep story, zen sleep stories, 1 hour sleep story, zen stories for sleep, buddhist stories for sleep, buddhist teachings for sleep, sleep story, sleep stories for adults, bedtime story for adults, zen buddhism, japanese buddhism, buddhist wisdom, zen story, letting go, calm overthinking, fall asleep, deep sleep story, japanese zen, stillwave zen
+buddhist sleep stories, buddhist sleep story, zen sleep stories, zen sleep story, buddhist stories for sleep, zen stories for sleep, sleep story for adults, stories for adults sleep, night sleep story, bedtime story for adults, old stories for sleep, 1 hour sleep story, japanese zen stories, buddhist monk story, buddhist teachings for sleep, zen buddhism, japanese buddhism, letting go, fall asleep, stillwave zen
 ```
 
 ## 10. Hashtags
 
 ```
-#zenstories #sleepstory #buddhistwisdom #lettinggo #stillwave
+#zenstories #sleepstory #buddhiststories #lettinggo #stillwave
 ```
 
 ## 11. Pinned comment
