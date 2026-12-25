@@ -1,6 +1,6 @@
 # The Monk Who Could Not Sleep — Zen Story for Sleep #1
 
-**Status:** 📝 1-hour script ready · 🎙️ 1-hour voice ready · image ready · 1-hour video ready · thumbnail, upload: not started · no music in this video
+**Status:** 📝 1-hour script ready · 🎙️ 1-hour voice ready · image ready · 1-hour video ready · thumbnail ready · upload: not started · no music in this video
 **Series:** Zen Stories for Sleep (test of 4) · **Length:** 60 min 10 s (finished voice track, pauses included)
 **Clean text for the voice generator:** `monk-who-could-not-sleep-voice.txt`
 
@@ -11,7 +11,7 @@
 - [ ] **1. Послушать озвучку.** Если фрагмент звучит плохо, записать время и прислать Claude.
 - [x] **2. Сделать картинку 16:9** в NanoBanana: промпт в [разделе 4](#4-nanobanana-169-одна-картинка-для-видео-и-обложки).
 - [x] **3. Часовое видео собрано:** `monk-who-could-not-sleep-1hour.mp4` (файл в чате, в репозитории его нет). Картинка видна 2,5 минуты, за минуту темнеет до 10% яркости, фонарь остаётся чуть ярче (около 30%).
-- [ ] **4. Обложка:** та же картинка, но светлее, без текста.
+- [x] **4. Обложка готова:** `monk-thumbnail.jpg` (файл в чате, сделана из той же картинки, без текста).
 - [ ] **5. Загрузить на YouTube** и скопировать из этого файла: [название](#7-title), [описание с главами](#8-description), [теги](#9-tags).
 - [ ] **6. Добавить видео в плейлист** «Zen Stories for Sleep» и закрепить [комментарий](#11-pinned-comment).
 - [ ] **7. Через 48 часов, 7 и 28 дней** записать цифры в [таблицу](#post-publish-metrics).
@@ -1117,17 +1117,18 @@ Put It Down: 1 Hour Zen Buddhist Sleep Story for a Busy Mind
 
 ## 8. Description
 
+**С просьбой о «Хайпе»** (если канал в Партнёрской программе):
 ```
-A young monk has not slept for nineteen nights. His old teacher hands him a lantern and a strange job: walk through the temple, and find out what still needs doing before morning. Somewhere, he says, there is another watchman. If you meet him, give him my regards.
+A one-hour zen sleep story for the nights when your head won't switch off.
 
-This is a slow, one-hour Zen sleep story from the mountains of old Japan, told in a calm voice, with no music. It is an original tale, woven with ideas from Japanese Buddhism: mujō (impermanence), Dōgen's moon in the water, and hōgejaku, "put it down".
+Ren is a young monk, and he hasn't slept in nineteen nights. His old teacher doesn't tell him to relax. He hands him a lantern and sends him off to walk around the temple and see what still needs doing before morning. Oh, and there's another watchman out there somewhere. If you meet him, say hello.
 
-There is nothing to learn and nothing to remember. The last part grows slower and quieter, so you can drift off whenever you like.
+So Ren goes looking. There's rice soaking in the dark kitchen, a cat asleep on the gravel somebody raked so carefully, a bell that takes a very long time to go quiet. Nobody is in a hurry. There's no music, and after about three minutes the picture goes almost dark, so you can leave it on beside the bed.
 
-For nights when:
-• your mind keeps watch over tomorrow
-• you are replaying the day
-• you want a quiet zen story for sleep instead of a screen
+You don't have to make it to the end. The last ten minutes are barely a story anyway, just a voice getting slower.
+
+If you'd like more of these
+This is the first story on a channel that has only had music until now, and I'd like to know if I should keep going. If it helped, leave a like or subscribe. There's also a Hype button under the video. It's free, it only works for the first week, and it helps small channels like this one get seen. And if you fell asleep halfway, come back tomorrow and tell me where. That's the best review I could get.
 
 Chapters
 00:00 Welcome
@@ -1145,9 +1146,45 @@ Chapters
 49:24 Off duty
 53:27 The night goes on without you
 
-放下 — put it down.
+Ren and his temple are made up. The ideas he bumps into are real ones from Japanese Buddhism: mujō (nothing stays), Dōgen's moon in the water, and hōgejaku, 放下着, which just means "put it down".
 
-▶ Subscribe for more Zen sleep stories.
+Goodnight.
+
+#zenstories #sleepstory #buddhistwisdom #lettinggo #stillwave
+```
+
+**Без «Хайпа»** (если канал не в Партнёрской программе, кнопки под видео не будет):
+```
+A one-hour zen sleep story for the nights when your head won't switch off.
+
+Ren is a young monk, and he hasn't slept in nineteen nights. His old teacher doesn't tell him to relax. He hands him a lantern and sends him off to walk around the temple and see what still needs doing before morning. Oh, and there's another watchman out there somewhere. If you meet him, say hello.
+
+So Ren goes looking. There's rice soaking in the dark kitchen, a cat asleep on the gravel somebody raked so carefully, a bell that takes a very long time to go quiet. Nobody is in a hurry. There's no music, and after about three minutes the picture goes almost dark, so you can leave it on beside the bed.
+
+You don't have to make it to the end. The last ten minutes are barely a story anyway, just a voice getting slower.
+
+If you'd like more of these
+This is the first story on a channel that has only had music until now, and I'd like to know if I should keep going. If it helped, leave a like or subscribe. And if you fell asleep halfway, come back tomorrow and tell me where. That's the best review I could get.
+
+Chapters
+00:00 Welcome
+01:26 The nineteenth night
+04:38 The strange job
+08:30 The kitchen
+12:28 The long hall
+16:26 The half-finished line
+21:42 The garden
+26:07 The pond
+30:56 The bathhouse
+35:08 The bell
+39:16 The gate
+45:15 The report
+49:24 Off duty
+53:27 The night goes on without you
+
+Ren and his temple are made up. The ideas he bumps into are real ones from Japanese Buddhism: mujō (nothing stays), Dōgen's moon in the water, and hōgejaku, 放下着, which just means "put it down".
+
+Goodnight.
 
 #zenstories #sleepstory #buddhistwisdom #lettinggo #stillwave
 ```
@@ -1168,8 +1205,18 @@ zen sleep story, zen sleep stories, 1 hour sleep story, zen stories for sleep, b
 
 ## 11. Pinned comment
 
+**С «Хайпом»:**
 ```
-🏮 What are you putting down tonight? One word is enough. (And if you fell asleep before the gate, tell us tomorrow which room you got to.) New Zen sleep stories are on the way, subscribe if you'd like to hear the next one.
+So, how far did you get? The kitchen, the pond? I'm curious if anybody stayed awake long enough to find the other watchman. If you did, don't say who it was.
+
+I'm planning one of these a week. If you want the next one, a tap on Hype under the video helps a lot this first week. It's free.
+```
+
+**Без «Хайпа»:**
+```
+So, how far did you get? The kitchen, the pond? I'm curious if anybody stayed awake long enough to find the other watchman. If you did, don't say who it was.
+
+I'm planning one of these a week. If you want the next one, subscribe and it'll find you.
 ```
 
 ## Post-publish metrics
