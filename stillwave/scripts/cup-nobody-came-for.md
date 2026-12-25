@@ -1130,10 +1130,96 @@ Good night.
 ## 2. Sound
 
 - Voice: George (`JBFqnCBsd6RMkjVDRZzb`), speed 85%, 80% from Part 13. Pauses scaled by 1.02.
-- Rain: the user's own recording (`Rain_Sound.wav`, 57 s stereo, Logic Pro export dated 2015-02-10; the user says they have used it in their own tracks many times). Built into an hour from random 18–34 s slices with 4 s crossfades, very quiet. The vidIQ library sounds are not used.
+- Rain: the user's own recording (`Rain_Sound.wav`, 57 s stereo, Logic Pro export dated 2015-02-10; the user says they have used it in their own tracks many times). Built into an hour from random 18–34 s slices with 4 s crossfades, high frequencies softened (version 2, chosen by the user), very quiet. The vidIQ library sounds are not used.
 
 ## 3. NanoBanana 16:9 (одна картинка для видео и обложки)
 
 ```
 Photorealistic cinematic night photograph, 16:9, 4K. Interior of a small old wooden tea house in Kyoto, 18th century, during quiet rain. A low wooden table beside an open sliding shutter. On the table stands one single handmade ceramic tea cup, brownish gray, slightly leaning to one side, with thin steam rising from it. An empty dark blue cushion beside the table. Through the window: a narrow stream, a hanging willow branch, soft rain, and one paper lantern across the water casting a long warm yellow reflection. A small oil lamp gives low amber light inside. The room is mostly in deep shadow, dark walnut and charcoal tones, calm and still. The cup and window sit in the right half of the frame, the left half is dark, empty wall in shadow. Eye-level camera, shallow depth of field, natural film look. No people, no text, no letters, no logos, no watermark.
 ```
+
+## 4. Видео (собирает Claude)
+
+Неподвижная картинка 2,5 минуты, минута плавного затемнения, дальше почти чёрный экран. 1080p, 24 fps. Без видеопетли.
+
+## 5. Title
+
+```
+The Cup Nobody Came For | Rainy Night Buddhist Sleep Story for Adults
+```
+
+**A/B:**
+```
+The Cup Nobody Came For | 1 Hour Zen Sleep Story with Rain
+```
+
+## 6. Description
+
+```
+A Buddhist sleep story for adults with quiet rain in the background, set in a Kyoto tea house in the 1760s.
+
+Every night, after the last guest has gone, Okiku pours one extra cup of tea and leaves it by the window. She has done it for thirty years and can't remember who it's for. Then the new girl asks.
+
+They close up the tea house together and go through everyone who used to sit there. One was a dyer whose hands were blue to the wrist. Another only ever came when it rained, and he brought his own cup.
+
+It lasts an hour, with one voice and soft rain. There's no music. After about three minutes the picture goes almost dark, so you can leave it on beside the bed. The mystery is solved by minute 46. From about 52 minutes on there's hardly any story left, only the house going to sleep.
+
+A new story comes out every week in the playlist Zen & Buddhist Sleep Stories, and the music on the channel carries on as usual. Subscribe if you want the next one.
+
+If you liked it, press the Hype button under the video. It's free and only works for the first seven days. And if you fell asleep before the end, tell me which guest you got to.
+
+Chapters
+00:00 Welcome
+01:26 The house by the stream
+04:00 One cup too many
+07:34 The curtain
+11:46 The sandals
+16:46 The man who came for the rain
+21:42 The potter
+26:59 The old tea seller
+32:30 The night watch
+36:22 Go and drink tea
+41:07 A closer look at the cup
+46:09 The seat by the window
+51:45 A cup for you
+55:21 The house asleep
+
+Okiku and her guests are invented. The old tea seller is real: Baisaō (1675–1763) was a Zen priest who left his temple and sold tea around Kyoto. The story he tells about Jōshū is an old Zen koan, "Go and drink tea".
+
+Goodnight.
+
+#zenstories #sleepstory #buddhiststories #rainsounds #stillwave
+```
+
+## 7. Tags
+
+```
+buddhist sleep stories, buddhist sleep story, zen sleep stories, zen sleep story, sleep story with rain, sleep story rain, sleep story for adults, stories for adults sleep, night sleep story, bedtime story for adults, buddhist stories for sleep, 1 hour sleep story, japanese zen stories, japanese sleep story, kyoto tea house, zen koan, baisao, rain for sleep, fall asleep, stillwave zen
+```
+
+## 8. Hashtags
+
+```
+#zenstories #sleepstory #buddhiststories #rainsounds #stillwave
+```
+
+## 9. Pinned comment
+
+```
+Which guest did you fall asleep to? If you made it to the end, please don't say whose cup it was.
+
+There's a new story every week in the Zen & Buddhist Sleep Stories playlist. If you liked this one, press Hype under the video. It's free, but it only works for the first seven days.
+```
+
+## 10. Community post
+
+```
+This week's sleep story takes place in a small tea house in old Kyoto, on a rainy night.
+
+The owner has poured one extra cup of tea every evening for thirty years, and she's forgotten who it's for. I put some quiet rain under the voice this time. Tell me if it helps you sleep or if you'd rather have only the voice.
+
+If you like it, press Hype under the video. It's free, but it only works for the first seven days.
+```
+
+> Запланировать на понедельник 4 января 2027, 03:30 по Израилю. В конец добавить ссылку на видео.
+> Тексты для зрителей написаны по skill `natural-human-writing`. Таймкоды сняты с готовой озвучки.
