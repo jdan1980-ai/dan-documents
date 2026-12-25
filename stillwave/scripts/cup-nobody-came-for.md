@@ -1,6 +1,6 @@
 # The Cup Nobody Came For — Zen Sleep Story #2
 
-**Status:** 🎞️ Video, cover, subtitles and texts ready 2026-12-25. Next: upload, schedule for Mon 4 Jan 2027 03:00 Israel.
+**Status:** ✅ Uploaded 2026-12-25, scheduled for Mon 4 Jan 2027 03:00 Israel: https://youtu.be/p7bLRxMcOW4
 **Length:** 60 min 50 s (finished track with rain) · 5625 words · 28383 characters
 **Sound:** quiet rain under the voice (the user's own recording), no music
 **Title:** The Cup Nobody Came For | Rainy Night Buddhist Sleep Story for Adults
@@ -1221,7 +1221,9 @@ This week's sleep story takes place in a small tea house in old Kyoto, on a rain
 The owner has poured one extra cup of tea every evening for thirty years, and she's forgotten who it's for. I put some quiet rain under the voice this time. Tell me if it helps you sleep or if you'd rather have only the voice.
 
 If you like it, press Hype under the video. It's free, but it only works for the first seven days.
+
+https://youtu.be/p7bLRxMcOW4
 ```
 
-> Запланировать на понедельник 4 января 2027, 03:30 по Израилю. В конец добавить ссылку на видео.
+> Запланировать на понедельник 4 января 2027, 03:30 по Израилю.
 > Тексты для зрителей написаны по skill `natural-human-writing`. Таймкоды сняты с готовой озвучки.
