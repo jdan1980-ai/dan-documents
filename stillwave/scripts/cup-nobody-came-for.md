@@ -1,7 +1,7 @@
 # The Cup Nobody Came For — Zen Sleep Story #2
 
-**Status:** 📝 Script ready, waiting for the user's approval before voicing.
-**Length:** about 62 min (estimate at George's pace) · 5625 words · 28383 characters
+**Status:** 🎙️ Voiced 2026-12-25 (George, 406 vidIQ credits). Next: picture, video, texts.
+**Length:** 60 min 50 s (finished track with rain) · 5625 words · 28383 characters
 **Sound:** quiet garden rain under the voice (sample B, chosen by the user on 2026-12-25), no music
 **Title:** The Cup Nobody Came For | Rainy Night Buddhist Sleep Story for Adults
 **Target release:** Mon 4 Jan 2027, 03:00 Israel (Sunday 20:00 New York)
@@ -1126,3 +1126,14 @@ Sleep now.
 [pause 20s]
 
 Good night.
+
+## 2. Sound
+
+- Voice: George (`JBFqnCBsd6RMkjVDRZzb`), speed 85%, 80% from Part 13. Pauses scaled by 1.02.
+- Rain: vidIQ library sounds `nature-gentle-garden-drizzle-0708` + `nature-rain-in-trees-0704`, random overlapping slices, very quiet. **Usage rights not confirmed**: check vidIQ's terms or swap for rain from the YouTube Audio Library before publishing.
+
+## 3. NanoBanana 16:9 (одна картинка для видео и обложки)
+
+```
+Photorealistic cinematic night photograph, 16:9, 4K. Interior of a small old wooden tea house in Kyoto, 18th century, during quiet rain. A low wooden table beside an open sliding shutter. On the table stands one single handmade ceramic tea cup, brownish gray, slightly leaning to one side, with thin steam rising from it. An empty dark blue cushion beside the table. Through the window: a narrow stream, a hanging willow branch, soft rain, and one paper lantern across the water casting a long warm yellow reflection. A small oil lamp gives low amber light inside. The room is mostly in deep shadow, dark walnut and charcoal tones, calm and still. The cup and window sit in the right half of the frame, the left half is dark, empty wall in shadow. Eye-level camera, shallow depth of field, natural film look. No people, no text, no letters, no logos, no watermark.
+```
