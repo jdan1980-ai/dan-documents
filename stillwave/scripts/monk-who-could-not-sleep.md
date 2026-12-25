@@ -1127,9 +1127,9 @@ So Ren goes looking. In the kitchen he finds rice soaking in the dark. Out in th
 
 It lasts an hour and there's no music. After about three minutes the picture goes almost dark, so you can leave it on beside the bed. You don't have to reach the end. From 49 minutes on there's hardly any story left, only a voice getting slower.
 
-This channel has been all music until now, and I'd like to know whether to keep making these. A like or a comment tells me. So does the Hype button under the video, which is free and only works for the first seven days. If you fell asleep halfway, come back and tell me which room you got to.
+This is the first story in a new playlist, Zen & Buddhist Sleep Stories. I'm adding one every week, and the music on the channel carries on as usual. Subscribe if you want the next one.
 
-I'm planning one story a week, so subscribe if you want the next one.
+If you liked this one, press the Hype button under the video. It's free and only works for the first seven days. And if you fell asleep halfway, come back and tell me which room you got to.
 
 Chapters
 00:00 Welcome
@@ -1174,15 +1174,15 @@ buddhist sleep stories, buddhist sleep story, zen sleep stories, zen sleep story
 ```
 How far did you get? If you stayed awake long enough to find the other watchman, don't say who it was.
 
-I'm planning one of these a week. If you'd like that, press Hype under the video. It's free, but it only works for the first seven days.
+There's a new story every week in the Zen & Buddhist Sleep Stories playlist. If you liked this one, press Hype under the video. It's free, but it only works for the first seven days.
 ```
 
 ## 12. Community post (в день выхода)
 
 ```
-There's a story on the channel this week instead of music.
+I've started a new playlist on the channel, Zen & Buddhist Sleep Stories. A new story comes out every week, and the music carries on as usual.
 
-It's an hour long. A young monk can't sleep, so his teacher gives him a lantern and sends him to check on the temple. Put it on when you go to bed and tell me tomorrow how far you got.
+The first one is about a young monk who can't sleep. His teacher gives him a lantern and sends him to check on the temple. It's an hour long, so put it on when you go to bed and tell me tomorrow how far you got.
 
 If you like it, press Hype under the video. It's free, but it only works for the first seven days.
 ```
