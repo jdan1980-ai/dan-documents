@@ -33,7 +33,7 @@ Compare each story with the music videos at the same age (28 days) before decidi
 
 | # | Slug | Length | 📝 | 🎙️ voice | 🎵 | 🎨 | 🎬 | 🎞️ | 📤 |
 |---|------|--------|----|----|----|----|----|----|----|
-| 1 | `monk-who-could-not-sleep` | 60 min | ✅ | ✅ George | ⏳ | ⏳ | ⏳ | ⏳ | ⏳ |
+| 1 | `monk-who-could-not-sleep` | 60 min | ✅ | ✅ George | none | ✅ | still image | ✅ | scheduled 2026-12-28 01:00 UTC, [kWwNaeWtcyM](https://youtu.be/kWwNaeWtcyM) |
 
 ## Phase 1 batch — week of May 13–19
 

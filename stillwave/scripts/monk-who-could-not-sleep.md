@@ -1,6 +1,6 @@
 # The Monk Who Could Not Sleep — Zen Story for Sleep #1
 
-**Status:** 📝 1-hour script ready · 🎙️ 1-hour voice ready · image ready · 1-hour video ready · thumbnail ready · upload: not started · no music in this video
+**Status:** 📝 1-hour script ready · 🎙️ 1-hour voice ready · image ready · 1-hour video ready · thumbnail ready · uploaded, scheduled for 2026-12-28 03:00 Israel time: https://youtu.be/kWwNaeWtcyM · no music in this video
 **Series:** Zen Stories for Sleep (test of 4) · **Length:** 60 min 10 s (finished voice track, pauses included)
 **Clean text for the voice generator:** `monk-who-could-not-sleep-voice.txt`
 
@@ -12,7 +12,7 @@
 - [x] **2. Сделать картинку 16:9** в NanoBanana: промпт в [разделе 4](#4-nanobanana-169-одна-картинка-для-видео-и-обложки).
 - [x] **3. Часовое видео собрано:** `monk-who-could-not-sleep-1hour.mp4` (файл в чате, в репозитории его нет). Картинка видна 2,5 минуты, за минуту темнеет до 10% яркости, фонарь остаётся чуть ярче (около 30%).
 - [x] **4. Обложка готова** (файлы в чате): монах с фонарём и короткая надпись. Основная `thumb-zen-sleep-stories.jpg`, для теста обложек `thumb-zen-night-stories.jpg` и `thumb-japanese-zen-stories.jpg`. Надпись на обложке сделана по просьбе автора канала, у музыкальных видео обложки остаются без текста.
-- [ ] **5. Загрузить на YouTube** и скопировать из этого файла: [название](#7-title), [описание с главами](#8-description), [теги](#9-tags).
+- [x] **5. Загрузить на YouTube** и скопировать из этого файла: [название](#7-title), [описание с главами](#8-description), [теги](#9-tags).
 - [ ] **Субтитры:** загрузить `monk-who-could-not-sleep-en.srt` (YouTube Studio → Субтитры → английский → Загрузить файл → С временными метками). Поверх картинки не накладывать.
 - [ ] **6. Добавить видео в плейлист** «Zen & Buddhist Sleep Stories» и закрепить [комментарий](#11-pinned-comment).
 - [ ] **7. Через 48 часов, 7 и 28 дней** записать цифры в [таблицу](#post-publish-metrics).
