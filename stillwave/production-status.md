@@ -34,6 +34,7 @@ Compare each story with the music videos at the same age (28 days) before decidi
 | # | Slug | Length | 📝 | 🎙️ voice | 🎵 | 🎨 | 🎬 | 🎞️ | 📤 |
 |---|------|--------|----|----|----|----|----|----|----|
 | 1 | `monk-who-could-not-sleep` | 60 min | ✅ | ✅ George | none | ✅ | still image | ✅ | scheduled 2026-12-28 01:00 UTC, [kWwNaeWtcyM](https://youtu.be/kWwNaeWtcyM) |
+| 2 | `cup-nobody-came-for` | ~61 min | ✅ awaiting approval | ⏳ George | none, garden rain (sample B) | ⏳ | still image | ⏳ | target 2027-01-04 01:00 UTC |
 
 ## Phase 1 batch — week of May 13–19
 
