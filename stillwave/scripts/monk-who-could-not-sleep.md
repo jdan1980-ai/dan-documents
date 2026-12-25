@@ -1117,7 +1117,7 @@ Put It Down: 1 Hour Zen Buddhist Sleep Story for a Busy Mind
 
 ## 8. Description
 
-**С просьбой о «Хайпе»** (если канал в Партнёрской программе):
+**Основная, с просьбой о «Хайпе»** (кнопка у канала есть, работает только на длинных видео, не на Shorts):
 ```
 A one-hour zen sleep story for the nights when your head won't switch off.
 
@@ -1153,7 +1153,7 @@ Goodnight.
 #zenstories #sleepstory #buddhistwisdom #lettinggo #stillwave
 ```
 
-**Без «Хайпа»** (если канал не в Партнёрской программе, кнопки под видео не будет):
+**Запасная, без «Хайпа»:**
 ```
 A one-hour zen sleep story for the nights when your head won't switch off.
 
