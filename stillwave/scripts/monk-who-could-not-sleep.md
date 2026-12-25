@@ -11,7 +11,7 @@
 - [ ] **1. Послушать озвучку.** Если фрагмент звучит плохо, записать время и прислать Claude.
 - [x] **2. Сделать картинку 16:9** в NanoBanana: промпт в [разделе 4](#4-nanobanana-169-одна-картинка-для-видео-и-обложки).
 - [x] **3. Часовое видео собрано:** `monk-who-could-not-sleep-1hour.mp4` (файл в чате, в репозитории его нет). Картинка видна 2,5 минуты, за минуту темнеет до 10% яркости, фонарь остаётся чуть ярче (около 30%).
-- [x] **4. Обложка готова:** `monk-thumbnail.jpg` (файл в чате, сделана из той же картинки, без текста).
+- [x] **4. Обложка готова, три ночных варианта без текста** (файлы в чате): `thumb-B-monk-lantern.jpg` основная, `thumb-A-temple-gate.jpg` и `thumb-C-jizo-lantern.jpg` для теста обложек на YouTube.
 - [ ] **5. Загрузить на YouTube** и скопировать из этого файла: [название](#7-title), [описание с главами](#8-description), [теги](#9-tags).
 - [ ] **6. Добавить видео в плейлист** «Zen Stories for Sleep» и закрепить [комментарий](#11-pinned-comment).
 - [ ] **7. Через 48 часов, 7 и 28 дней** записать цифры в [таблицу](#post-publish-metrics).
@@ -1082,7 +1082,7 @@ Photorealistic cinematic 16:9, 4K. A small old Japanese Zen temple among tall ce
 
 **Обложка** (загрузить готовую картинку в NanoBanana и дать этот промпт):
 ```
-Edit this image into a YouTube thumbnail, 16:9. Keep the same temple, monk, lantern, Jizo statue, valley and full moon in the same places. Make the whole scene clearly brighter and more contrasted so it reads at a very small size: stronger warm glow from the lantern on the monk and the stone steps, brighter moonlit mist, clear silhouette of the monk. Keep it calm and photorealistic. No text, no logos, no watermarks.
+Edit this image into a YouTube thumbnail, 16:9, for a bedtime story. Keep it a dark, quiet night. Crop closer to the monk seen from behind and the paper lantern beside him. The lantern is the only bright thing in the picture, its warm light falls on the monk and the stone steps, and everything else stays deep in shadow. Photorealistic. No text, no logos, no watermarks.
 ```
 
 **9:16:** same prompt, replace the first words with `Photorealistic cinematic vertical 9:16, 4K` and `large calm negative space on the left` with `large calm night sky above`.
