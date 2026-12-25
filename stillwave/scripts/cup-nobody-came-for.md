@@ -1,6 +1,6 @@
 # The Cup Nobody Came For — Zen Sleep Story #2
 
-**Status:** 🎙️ Voiced 2026-12-25 (George, 406 vidIQ credits). Next: picture, video, texts.
+**Status:** 🎞️ Video, cover, subtitles and texts ready 2026-12-25. Next: upload, schedule for Mon 4 Jan 2027 03:00 Israel.
 **Length:** 60 min 50 s (finished track with rain) · 5625 words · 28383 characters
 **Sound:** quiet rain under the voice (the user's own recording), no music
 **Title:** The Cup Nobody Came For | Rainy Night Buddhist Sleep Story for Adults
