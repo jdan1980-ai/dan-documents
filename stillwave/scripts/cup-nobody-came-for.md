@@ -2,7 +2,7 @@
 
 **Status:** 🎙️ Voiced 2026-12-25 (George, 406 vidIQ credits). Next: picture, video, texts.
 **Length:** 60 min 50 s (finished track with rain) · 5625 words · 28383 characters
-**Sound:** quiet garden rain under the voice (sample B, chosen by the user on 2026-12-25), no music
+**Sound:** quiet rain under the voice (the user's own recording), no music
 **Title:** The Cup Nobody Came For | Rainy Night Buddhist Sleep Story for Adults
 **Target release:** Mon 4 Jan 2027, 03:00 Israel (Sunday 20:00 New York)
 
@@ -1130,7 +1130,7 @@ Good night.
 ## 2. Sound
 
 - Voice: George (`JBFqnCBsd6RMkjVDRZzb`), speed 85%, 80% from Part 13. Pauses scaled by 1.02.
-- Rain: vidIQ library sounds `nature-gentle-garden-drizzle-0708` + `nature-rain-in-trees-0704`, random overlapping slices, very quiet. **Usage rights not confirmed**: check vidIQ's terms or swap for rain from the YouTube Audio Library before publishing.
+- Rain: the user's own recording (`Rain_Sound.wav`, 57 s stereo, Logic Pro export dated 2015-02-10; the user says they have used it in their own tracks many times). Built into an hour from random 18–34 s slices with 4 s crossfades, very quiet. The vidIQ library sounds are not used.
 
 ## 3. NanoBanana 16:9 (одна картинка для видео и обложки)
 
