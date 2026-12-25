@@ -1164,7 +1164,7 @@ Every night, after the last guest has gone, Okiku pours one extra cup of tea and
 
 They close up the tea house together and go through everyone who used to sit there. One was a dyer whose hands were blue to the wrist. Another only ever came when it rained, and he brought his own cup.
 
-It lasts an hour, with one voice and soft rain. There's no music. After about three minutes the picture goes almost dark, so you can leave it on beside the bed. The mystery is solved by minute 46. From about 52 minutes on there's hardly any story left, only the house going to sleep.
+It lasts an hour, with one voice and soft rain. There's no music. After about three minutes the picture goes almost dark, so you can leave it on beside the bed. You find out about the cup around minute 46, and after minute 52 not much happens. The house goes to sleep and so can you.
 
 A new story comes out every week in the playlist Zen & Buddhist Sleep Stories, and the music on the channel carries on as usual. Subscribe if you want the next one.
 
@@ -1208,7 +1208,7 @@ buddhist sleep stories, buddhist sleep story, zen sleep stories, zen sleep story
 ## 9. Pinned comment
 
 ```
-Which guest did you fall asleep to? If you made it to the end, please don't say whose cup it was.
+Who was Okiku talking about when you fell asleep? If you made it to the end, please don't say whose cup it was.
 
 There's a new story every week in the Zen & Buddhist Sleep Stories playlist. If you liked this one, press Hype under the video. It's free, but it only works for the first seven days.
 ```
