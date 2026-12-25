@@ -31,6 +31,8 @@ black screen sleep music,japanese sleep music,sleep music black screen,8 hours s
 ## Pinned comment
 ```
 眠 Good night. What time did you press play? 🌙
+
+🔥 If this music helps you rest, please Hype this video — it helps our small channel reach more people.
 ```
 ## Translations (title / description)
 

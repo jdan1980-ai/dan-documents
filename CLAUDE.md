@@ -92,6 +92,12 @@ If editing the script's title, scenes, or VO, **re-verify tags reflect the new t
 - Scientist/doctor/detective/etc. costume scenes — see `style-guide.md` §2 thematic costumes table. Wardrobe must keep collar + heart tag visible at the V-cut neckline.
 - **Visualize the VO literally — show, don't pose.** If the VO names a concrete thing or action, the visual must literally show it (Brain licking the hair, holographic mother+kitten, thought-bubble of clumsy kitten, etc.). Generic "Brain sits with X expression" wastes Veo 3 credits. See `style-guide.md` §5d for tools (holograms, thought-bubbles, off-frame humans, costumes).
 
+## Ask first (agreed 2026-12-25)
+
+- **Never start an action the user has not approved now.** Ask first, then act. This applies above all to anything that spends credits or money (Musicful, vidIQ and other generation), publishes, or changes something.
+- An earlier remark or plan ("we will generate on the 25th") is **not** approval. A reminder or scheduled task may check and report, not spend: the user may want other themes or another channel.
+- **Music generation: test first.** Generate only 1-2 tracks (one Musicful request = 2 tracks), the user listens and checks the sound, and only if they like it, ask before making more in that style. Never spend the balance in one go or on a single sound.
+
 ## Long tasks on the user's computer (agreed 2026-12-24)
 
 - **Before** giving a command or export to run on the user's computer, work out the **total** time for the full job (not just a short test) and say it first. Extrapolate from the test run.

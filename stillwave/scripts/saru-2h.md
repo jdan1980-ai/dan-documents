@@ -346,7 +346,7 @@ Description:
 ```
 Saru (猿), the monkey. Japanese macaques live farther north than any other monkey on Earth, and in the mountains of Nagano they warm themselves in hot springs all winter. A samurai on a long road stops to rest beside them: buji kore kinin, free of all doing, that is the noble one.
 
-Full 2-hour samurai meditation music on the channel: [SARU link]
+Full 2-hour samurai meditation music on the channel: https://youtu.be/-EX-dzFn9-c
 
 #shorts #snowmonkeys #onsen #samurai #samuraimusic #zenmusic
 ```
@@ -356,6 +356,6 @@ saru, snow monkeys, japanese macaque, snow monkey hot spring, jigokudani, onsen,
 ```
 Pinned:
 ```
-♨️ 無事是貴人 — free of all doing, that is the noble one. Full 2 hours of SARU here: [SARU link] 🌿
+♨️ 無事是貴人 — free of all doing, that is the noble one. Full 2 hours of SARU here: https://youtu.be/-EX-dzFn9-c 🌿
 ```
 **Upload settings:** Related video → SARU long-form · Playlist "StillWave Shorts" · Not for kids · publish the day after SARU.
