@@ -1117,18 +1117,18 @@ Put It Down: 1 Hour Zen Buddhist Sleep Story for a Busy Mind
 
 ## 8. Description
 
-**Основная, с просьбой о «Хайпе»** (кнопка у канала есть, работает только на длинных видео, не на Shorts):
 ```
 A one-hour zen sleep story for the nights when your head won't switch off.
 
-Ren is a young monk, and he hasn't slept in nineteen nights. His old teacher doesn't tell him to relax. He hands him a lantern and sends him off to walk around the temple and see what still needs doing before morning. Oh, and there's another watchman out there somewhere. If you meet him, say hello.
+Ren is a young monk who hasn't slept in nineteen nights. His old teacher hands him a lantern and sends him out to walk around the temple and see what still needs doing before morning. He also mentions that there's another watchman out there. If you meet him, give him my regards.
 
-So Ren goes looking. There's rice soaking in the dark kitchen, a cat asleep on the gravel somebody raked so carefully, a bell that takes a very long time to go quiet. Nobody is in a hurry. There's no music, and after about three minutes the picture goes almost dark, so you can leave it on beside the bed.
+So Ren goes looking. In the kitchen he finds rice soaking in the dark. Out in the garden, a cat has walked straight across the gravel he raked himself.
 
-You don't have to make it to the end. The last ten minutes are barely a story anyway, just a voice getting slower.
+It lasts an hour and there's no music. After about three minutes the picture goes almost dark, so you can leave it on beside the bed. You don't have to reach the end. From 49 minutes on there's hardly any story left, only a voice getting slower.
 
-If you'd like more of these
-This is the first story on a channel that has only had music until now, and I'd like to know if I should keep going. If it helped, leave a like or subscribe. There's also a Hype button under the video. It's free, it only works for the first week, and it helps small channels like this one get seen. And if you fell asleep halfway, come back tomorrow and tell me where. That's the best review I could get.
+This channel has been all music until now, and I'd like to know whether to keep making these. A like or a comment tells me. So does the Hype button under the video, which is free and only works for the first seven days. If you fell asleep halfway, come back and tell me which room you got to.
+
+I'm planning one story a week, so subscribe if you want the next one.
 
 Chapters
 00:00 Welcome
@@ -1146,43 +1146,7 @@ Chapters
 49:24 Off duty
 53:27 The night goes on without you
 
-Ren and his temple are made up. The ideas he bumps into are real ones from Japanese Buddhism: mujō (nothing stays), Dōgen's moon in the water, and hōgejaku, 放下着, which just means "put it down".
-
-Goodnight.
-
-#zenstories #sleepstory #buddhistwisdom #lettinggo #stillwave
-```
-
-**Запасная, без «Хайпа»:**
-```
-A one-hour zen sleep story for the nights when your head won't switch off.
-
-Ren is a young monk, and he hasn't slept in nineteen nights. His old teacher doesn't tell him to relax. He hands him a lantern and sends him off to walk around the temple and see what still needs doing before morning. Oh, and there's another watchman out there somewhere. If you meet him, say hello.
-
-So Ren goes looking. There's rice soaking in the dark kitchen, a cat asleep on the gravel somebody raked so carefully, a bell that takes a very long time to go quiet. Nobody is in a hurry. There's no music, and after about three minutes the picture goes almost dark, so you can leave it on beside the bed.
-
-You don't have to make it to the end. The last ten minutes are barely a story anyway, just a voice getting slower.
-
-If you'd like more of these
-This is the first story on a channel that has only had music until now, and I'd like to know if I should keep going. If it helped, leave a like or subscribe. And if you fell asleep halfway, come back tomorrow and tell me where. That's the best review I could get.
-
-Chapters
-00:00 Welcome
-01:26 The nineteenth night
-04:38 The strange job
-08:30 The kitchen
-12:28 The long hall
-16:26 The half-finished line
-21:42 The garden
-26:07 The pond
-30:56 The bathhouse
-35:08 The bell
-39:16 The gate
-45:15 The report
-49:24 Off duty
-53:27 The night goes on without you
-
-Ren and his temple are made up. The ideas he bumps into are real ones from Japanese Buddhism: mujō (nothing stays), Dōgen's moon in the water, and hōgejaku, 放下着, which just means "put it down".
+Ren and the temple are invented. What his teacher tells him at the end is not: hōgejaku (放下着), "put it down", is an old Zen Buddhist saying. The moon in the pond comes from Dōgen, who wrote about it in thirteenth-century Japan.
 
 Goodnight.
 
@@ -1190,6 +1154,7 @@ Goodnight.
 ```
 
 > Таймкоды сняты с готовой часовой озвучки и верны, если голос начинается с 00:00.
+> Тексты для зрителей в разделах 8, 11 и 12 написаны по skill `natural-human-writing`.
 
 ## 9. Tags
 
@@ -1205,18 +1170,20 @@ zen sleep story, zen sleep stories, 1 hour sleep story, zen stories for sleep, b
 
 ## 11. Pinned comment
 
-**С «Хайпом»:**
 ```
-So, how far did you get? The kitchen, the pond? I'm curious if anybody stayed awake long enough to find the other watchman. If you did, don't say who it was.
+How far did you get? If you stayed awake long enough to find the other watchman, don't say who it was.
 
-I'm planning one of these a week. If you want the next one, a tap on Hype under the video helps a lot this first week. It's free.
+I'm planning one of these a week. If you'd like that, press Hype under the video. It's free, but it only works for the first seven days.
 ```
 
-**Без «Хайпа»:**
-```
-So, how far did you get? The kitchen, the pond? I'm curious if anybody stayed awake long enough to find the other watchman. If you did, don't say who it was.
+## 12. Community post (в день выхода)
 
-I'm planning one of these a week. If you want the next one, subscribe and it'll find you.
+```
+There's a story on the channel this week instead of music.
+
+It's an hour long. A young monk can't sleep, so his teacher gives him a lantern and sends him to check on the temple. Put it on when you go to bed and tell me tomorrow how far you got.
+
+If you like it, press Hype under the video. It's free, but it only works for the first seven days.
 ```
 
 ## Post-publish metrics
