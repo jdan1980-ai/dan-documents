@@ -29,12 +29,6 @@ for ex, ey in []:
     for s, w in [(4, 1.0), (10, 0.5), (24, 0.2)]:
         glow += w * np.exp(-((xx - ex) ** 2 + (yy - ey) ** 2) / (2 * s * s))
 a += glow[..., None] * np.array([240, 150, 45], np.float32) * 0.7
-# the samurai's face is never shown: deepen the shadow of the hat brim over it (frame 14)
-if "shika-14" in SRC.name:
-    fm = Image.new("L", (W, H), 0)
-    ImageDraw.Draw(fm).polygon([(924, 186), (968, 180), (972, 212), (966, 248), (944, 252), (928, 228)], fill=240)
-    fm = np.asarray(fm.filter(ImageFilter.GaussianBlur(5))).astype(np.float32)[..., None] / 255
-    a = a * (1 - fm) + a * np.array([0.16, 0.17, 0.20], np.float32) * fm
 bg = Image.fromarray(np.clip(a, 0, 255).astype(np.uint8)).convert("RGBA")
 
 sh = Image.new("RGBA", (W, H), (0, 0, 0, 0))
