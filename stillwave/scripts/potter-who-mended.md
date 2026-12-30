@@ -1,6 +1,6 @@
 # The Potter Who Mended What Was Broken — Zen Sleep Story #3
 
-**Статус:** 📝 черновик текста на проверку у пользователя. Озвучка не начата, кредиты не потрачены.
+**Статус:** 📝 текст понравился пользователю, вычитан 2026-12-30. Озвучка не начата, кредиты не потрачены.
 **Длина:** 16 частей, около 5750 слов, по расчёту около 61 минуты
 **Звук:** только голос George, без музыки
 
@@ -17,7 +17,7 @@
 1. **Вступление.** Загадка про восьмой кусок. Слушатель устраивается.
 2. **Дом под печью.** Сигараки, деревня гончаров, зима. Кихэю 64 года, он больше не лепит, а чинит разбитое. Лопаточку он всегда кладёт на какой-то маленький изогнутый кусочек и давно его не замечает.
 3. **Семь кусков.** Мальчик Таро приносит через перевал бабушкину чашу. Он её уронил. Бабушка не рассердилась, а сказала: «О, хорошо. Наконец-то». На донышке Кихэй находит собственное клеймо.
-4. **Восьмой кусок.** Чаша складывается, но в краю дыра. Скол там гладкий, старый. Кихэй ничего не помнит.
+4. **Восьмой кусок.** Чаша складывается, но в краю дыра. Скол там гладкий, старый: кусок пропал задолго до Таро. «А я думал, у всех чаш так», — говорит мальчик.
 5. **Мука и дерево.** Он просит Таро спросить у бабушки, где восьмой кусок. Снег закрывает перевал до весны. Кихэй склеивает чашу лаком с пшеничной мукой.
 6. **Шкаф.** Лак твердеет только в тёплой влажной темноте. Дядя когда-то учил: «Ты клеишь. Потом закрываешь дверь. Чинится всё уже после».
 7. **Барсук.** Под полом живёт барсук-воришка. Кихэй вежливо спрашивает его о пропаже. Утром на крыльце лежит застёжка от кисета самого Кихэя.
@@ -38,8 +38,8 @@
 | Кинцуги: лак с мукой, влажный шкаф, красный лак, золотая пыльца | Да, подтверждено |
 | Сигараки, старая деревня гончаров с длинными печами на склонах | Да, подтверждено |
 | Чаша, скреплённая скобами, прозвана в честь саранчи | Чаша настоящая, хранится в Токийском национальном музее. Рассказ о полководце Асикаге Ёсимасе считается преданием, в тексте так и сказано: «Кихэй не знал, всё ли тут правда» |
-| Слова о разбитом зеркале и упавшем цветке | Насколько я знаю, старое дзенское изречение. Поиском источник подтвердить не удалось, проверить до озвучки |
-| Лак собирают по каплям, с дерева за лето выходит примерно чашка | Общеизвестно, отдельно не проверялось |
+| Слова о разбитом зеркале и упавшем цветке | Насколько я знаю, старое дзенское изречение. Двумя поисками источник подтвердить не удалось, поэтому в тексте сказано просто «старое изречение» |
+| Лак собирают по каплям, с дерева за лето выходит примерно чашка | Да, подтверждено: 180–200 граммов, [Nippon.com](https://www.nippon.com/en/articles/-/12489) |
 | Кихэй, Таро, Омицу, Эсин, барсук и сама чаша | Вымысел |
 
 Источники: [Кардиффский университет о кинцуги](https://blogs.cardiff.ac.uk/conservation/kintsugi-a-japanese-traditional-ceramic-conservation-skill), [GLTJP](https://www.gltjp.com/en/article/item/21063/), [Lakeside Pottery](https://lakesidepottery.com/Pages/Pottery-tips/traditional-kintsugi-urushi-techniques-materials.htm), [история чаши Бакохан](https://turuta.jp/ceramics-story/archives/20815), [Сигараки](https://artsandculture.google.com/story/fgUx6r1pabGzLQ) (прочитаны в поисковой выдаче).
@@ -78,7 +78,7 @@ And let it go, all the way to the end.
 
 [pause 6s]
 
-Good. It's a cold night, where we're going. But there's a fire in.
+Good. It's a cold night, where we're going. But somebody has lit a fire.
 
 [pause 5s]
 
@@ -88,7 +88,7 @@ This was about two hundred years ago, in a village called Shigaraki, where the h
 
 [pause 4s]
 
-People had been digging it up and baking it for longer than anyone could remember. There were kilns all over the hillsides, long ones that climbed the slope like sleeping dragons, with one room behind another. When they were lit, you could see them glowing from the next valley.
+People had been digging it up and firing it for longer than anyone could remember. There were kilns all over the hillsides, long ones that climbed the slope like sleeping dragons, with one room behind another. When they were lit, you could see them glowing from the next valley.
 
 [pause 4s]
 
@@ -154,7 +154,7 @@ The boy considered this carefully. "No," he said. "Only cold."
 
 [pause 5s]
 
-His name was Taro. He had walked over the pass from the next valley, with a charcoal seller who was sleeping that night in the village. He sat down by the fire, and he was given soup, and he drank it without once letting go of the box.
+His name was Taro. He had walked over the pass from the next valley, with a charcoal seller who was staying the night in the village. He sat down by the fire, and he was given soup, and he drank it without once letting go of the box.
 
 [pause 4s]
 
@@ -186,7 +186,7 @@ He took the pieces out, one at a time, and set them on the cloth in the fireligh
 
 [pause 4s]
 
-It wasn't a grand bowl. It was the kind that you'd want on a cold morning. It was brown, like the crust of a loaf, and down one side, where the ash had flown about in the kiln and melted, there was a long run of green, like moss after rain.
+It wasn't a grand bowl. It was the kind that you'd want to hold on a cold morning. It was brown, like the crust of a loaf, and down one side, where the ash had flown about in the kiln and melted, there was a long run of green, like moss after rain.
 
 [pause 5s]
 
@@ -268,7 +268,7 @@ Two came together, and made a side.
 
 [pause 3s]
 
-Then came the piece with the green on it, and then the one beneath that.
+Then came the piece with the green on it.
 
 [pause 3s]
 
@@ -304,15 +304,23 @@ Kihei ran his thumb along the edge of the gap. And then he did it again, more sl
 
 [pause 4s]
 
-"How strange," he said.
+"This part's old," he said. "It was gone long before you dropped it."
 
 [pause 4s]
 
-But it was late, and the boy's eyes were closing. He had gone to sleep, in fact, sitting straight up, the way that children can. Kihei laid him down beside the fire, and put a quilt on him.
+"Oh, that," said Taro, and the color came back into his face. "That's always been there. I thought all bowls had one."
 
 [pause 4s]
 
-Then he sat for a time, looking at the bowl with the bite out of it. And the bowl sat there and kept its mouth open, as though it had been just about to tell him.
+"So where did the eighth piece go?" said Kihei.
+
+[pause 5s]
+
+But there was no answer. The boy had fallen asleep, sitting straight up, the way that children can. Kihei laid him down beside the fire, and put a quilt on him.
+
+[pause 4s]
+
+Then he sat for a time, looking at the bowl with the bite out of it. And the bowl sat there and kept its mouth open, as though it had been about to tell him.
 
 [pause 7s]
 
@@ -370,7 +378,7 @@ It comes from a tree. In the summer, men go out and make small cuts in the bark,
 
 [pause 5s]
 
-He folded the lacquer into the flour, over and over, until it was brown and stretched like honey. And that was the glue. It's only noodles and a tree. It'll hold a bowl together for three hundred years.
+He folded the lacquer into the flour, over and over, until it was brown and stretched like honey. And that was the glue. It's only noodles and a tree. And it'll hold a bowl together for hundreds of years.
 
 [pause 4s]
 
@@ -390,7 +398,7 @@ Then the next.
 
 [pause 4s]
 
-When all the edges were done, he put the pieces to each other and pressed. He didn't press hard. You only have to press until they agree.
+When all the edges were done, he put the pieces together and pressed. He didn't press hard. You only have to press until they agree.
 
 [pause 4s]
 
@@ -412,7 +420,7 @@ So Kihei had a cupboard.
 
 [pause 4s]
 
-It stood in the corner of the workroom. It was made of old cedar, and it was as tall as his chest. He had wetted the boards inside with a cloth, and he'd put a bowl of warm water on the floor of it, so that the air was soft.
+It stood in the corner of the workroom. It was made of old cedar, and it came up to his chest. He had wetted the boards inside with a cloth, and he'd put a bowl of warm water on the floor of it, so that the air was soft.
 
 [pause 4s]
 
@@ -486,7 +494,7 @@ He wasn't worried. He only turned it over now and then, as you might turn a pebb
 
 [pause 4s]
 
-It might be in the boy's house, behind the stove. It might be out on the pass, under the snow. It might have slipped into the sleeve of some coat, and be hanging on a peg.
+It might be in the boy's house, at the back of some high shelf. It might be at the bottom of a well. It might have slipped into the sleeve of a coat, and the coat might have been cut up for dusters years ago.
 
 [pause 5s]
 
@@ -502,7 +510,7 @@ Also, he was a thief. He took small things that shone. He had taken a hairpin, a
 
 [pause 5s]
 
-On the ninth evening, Kihei put a rice ball on the step, and sat down in the doorway with a blanket around him.
+On the ninth evening, Kihei put a rice ball on the step, and sat down in the doorway with a blanket around him. It wasn't very likely. But he had run out of other people to ask.
 
 [pause 4s]
 
@@ -518,7 +526,7 @@ The badger ate the rice ball. He ate it thoughtfully, looking off at the trees, 
 
 [pause 5s]
 
-Then he turned around, and went back beneath the floor. Kihei could hear him down there, moving things from one place to another place. There was a clink. There was a long pause. And there was a sigh, and the sound of a heavy animal lying down.
+Then he turned around, and went back beneath the floor. Kihei could hear him down there, moving things from one place to another. There was a clink. There was a long pause. And there was a sigh, and the sound of a heavy animal lying down.
 
 [pause 4s]
 
@@ -530,7 +538,7 @@ In the morning, on the step, there was a small brass toggle.
 
 [pause 4s]
 
-It wasn't the piece. But it was the one from his own tobacco pouch, and it had been missing since the autumn. He'd been looking for that too.
+It wasn't the piece of the bowl. It was the toggle from his own tobacco pouch, and it had been missing since the autumn. He'd been looking for that too.
 
 [pause 7s]
 
@@ -548,7 +556,7 @@ It was holding.
 
 [pause 6s]
 
-Now you could see where it had been broken. The lines ran up it and across, dark brown, a bit like rivers on a map. They met in the middle of one side, and went off again on their own business.
+Now you could see where it had been broken. The lines ran up it and across, thin and dark brown. They met in the middle of one side, and went off again on their own business.
 
 [pause 4s]
 
@@ -572,11 +580,11 @@ The general held it up. The staples had legs. They looked for all the world like
 
 [pause 4s]
 
-You'd suppose that he was disappointed. But the people who drank tea with him turned the bowl around, and they looked at it from every side. And they thought about how far it had been, and how much trouble someone had gone to. And they decided that they liked it better than before.
+You'd think that he'd be disappointed. But the people who drank tea with him turned the bowl around, and they looked at it from every side. And they thought about how far it had been, and how much trouble someone had gone to. And they decided that they liked it better than before.
 
 [pause 5s]
 
-They gave it a name. They named it after the locusts. And it's still here, that bowl. You can go and see it. The perfect ones that sat beside it on the shelf are gone, and no one remembers them.
+They gave it a name. They named it after the locusts. And it's still here, that bowl. You can go and see it. And nobody can tell you what became of the perfect ones that sat beside it on the shelf.
 
 [pause 6s]
 
@@ -610,7 +618,7 @@ She sat down by the fire, and the snow slid off her in one piece.
 
 [pause 5s]
 
-He gave her rice, with a pickled plum. She ate every grain. And then she poured a little hot water into her bowl, and turned it about, and drank that. And so the bowl was clean, and there was nothing left over to think about.
+He gave her rice, with a pickled plum. She ate every grain. And then she poured a little hot water into her bowl, and swirled it around, and drank that. And so the bowl was clean, and there was nothing left over to think about.
 
 [pause 4s]
 
@@ -626,7 +634,7 @@ Eshin put her face quite close to it.
 
 [pause 4s]
 
-"There's a saying," she told him. "The old teachers were fond of it. A broken mirror will not shine again. The fallen flower can't go back to the branch."
+"There's an old saying," she told him. "A broken mirror will not shine again. The fallen flower can't go back to the branch."
 
 [pause 4s]
 
@@ -704,7 +712,7 @@ And all that time, the gap stayed open.
 
 [pause 4s]
 
-He could have filled it. There are ways to do it. You can build up a new edge out of clay dust and lacquer, a thin layer each day, and when it's gold you'd never know. He'd done that for a hundred bowls.
+He could have filled it. There are ways to do it. You can build up a new edge out of clay dust and lacquer, a thin layer each day, and once the gold is on, you'd never know. He'd done that for a hundred bowls.
 
 [pause 4s]
 
@@ -712,11 +720,11 @@ He would think, I'll start on it tomorrow.
 
 [pause 4s]
 
-And tomorrow he'd take up his spatula, and look at the gap. And he would lay the spatula down on its rest.
+And the next day he'd take up his spatula, and look at the gap. And he would lay the spatula down on its rest.
 
 [pause 4s]
 
-There was no hurry. It didn't feel empty, that place. It felt like a chair that someone has only just got up from.
+There was no hurry. It didn't feel empty, that place. It felt like a chair that someone has just got up from.
 
 [pause 6s]
 
@@ -828,7 +836,7 @@ It was only a small piece. But he was young, and he took it hard. He put that bo
 
 [pause 4s]
 
-And there was a girl there. She had come over the pass with her father, who sold charcoal. She was sitting on a log, waiting for him, and swinging her feet. And she picked up the bowl.
+A girl was sitting there, on a log, swinging her feet. Her name was Omitsu. She had come over the pass with her father, who sold charcoal, and she was waiting for him. And she picked up the bowl.
 
 [pause 4s]
 
@@ -892,7 +900,7 @@ Kihei began to laugh. It was a quiet sort of laugh, and it went on for some time
 
 [pause 4s]
 
-All that winter, he'd been looking for it. He had wondered about stoves, and snowdrifts, and other people's sleeves. And every single evening, he'd put down his work, and rested it on the very thing.
+All that winter, he'd been looking for it. He had wondered about shelves, and wells, and other people's sleeves. And every single evening, he'd put down his spatula, and rested it on the very thing.
 
 [pause 5s]
 
@@ -914,7 +922,7 @@ And there was that very small sound, like a door closing in another house.
 
 [pause 6s]
 
-It didn't fit quite perfectly. The one had been rubbed by a wooden spatula for forty years, and the other by somebody's thumb. Between them there was a space about as wide as a grass stem. But that was all right. That's what the lacquer is for.
+It didn't fit quite perfectly. One edge had been rubbed by a wooden spatula for forty years, and the other by somebody's thumb. Between them there was a space about as wide as a grass stem. But that was all right. That's what the lacquer is for.
 
 [pause 4s]
 
@@ -992,7 +1000,7 @@ It was a mild gray day, with the plum trees out along the wall. She came down th
 
 [pause 6s]
 
-He had put the bowl on the bench, underneath the window. The sun was on it.
+He had put the bowl on the bench, underneath the window. The light was on it.
 
 [pause 4s]
 
@@ -1046,7 +1054,7 @@ You've been out in the bright air all day. You've been picked up, and put down, 
 
 [pause 6s]
 
-You don't have to look for the pieces. They're all here. Even the ones that you can't think where you put.
+You don't have to look for the pieces. They're all here. Even the ones that you can't remember putting down.
 
 [pause 7s]
 
