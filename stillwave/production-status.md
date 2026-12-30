@@ -35,7 +35,7 @@ Compare each story with the music videos at the same age (28 days) before decidi
 |---|------|--------|----|----|----|----|----|----|----|
 | 1 | `monk-who-could-not-sleep` | 60 min | ✅ | ✅ George | none | ✅ | still image | ✅ | scheduled 2026-12-28 01:00 UTC, [kWwNaeWtcyM](https://youtu.be/kWwNaeWtcyM) |
 | 2 | `cup-nobody-came-for` | 61 min | ✅ | ✅ George | none, own rain recording | ✅ | still image | ✅ | scheduled 2027-01-04 01:00 UTC, [p7bLRxMcOW4](https://youtu.be/p7bLRxMcOW4) |
-| 3 | `potter-who-mended` | 62 min | ✅ | ✅ George | none | ✅ | three stills | ✅ | video and Short ready to upload; target 2027-01-11 01:00 UTC |
+| 3 | `potter-who-mended` | 62 min | ✅ | ✅ George | none | ✅ | three stills | ✅ | uploaded [EaksBBVTEQU](https://youtu.be/EaksBBVTEQU), target 2027-01-11 01:00 UTC; Short ready |
 
 ## Phase 1 batch — week of May 13–19
 
