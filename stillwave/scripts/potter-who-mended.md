@@ -1,6 +1,6 @@
 # The Potter Who Mended What Was Broken — Zen Sleep Story #3
 
-**Статус:** 📝 текст понравился пользователю, вычитан 2026-12-30. 🎙️ Озвучен голосом George 2026-12-30 (406 кредитов и 14 за пробу). Видео, обложка, субтитры и тексты готовы. Дальше: загрузка и шортс.
+**Статус:** 📝 текст понравился пользователю, вычитан 2026-12-30. 🎙️ Озвучен голосом George 2026-12-30 (406 кредитов и 14 за пробу). Видео, обложка, субтитры, тексты и шортс готовы. Дальше: загрузка.
 **Длина:** 16 частей, около 5800 слов, готовая озвучка 61 мин 51 с
 **Звук:** только голос George, без музыки
 
@@ -1537,3 +1537,36 @@ Nowa opowieść pojawia się co tydzień. Zasubskrybuj, jeśli chcesz usłyszeć
 
 > Выход: понедельник 11 января 2027, 03:00 по Израилю (воскресенье 20:00, Нью-Йорк). Пост 03:30, викторина во вторник. Категория: «Развлечения».
 > Тексты для зрителей написаны по skill `natural-human-writing`.
+
+## 11. Shorts (9:16, 41 с)
+
+Кадры: семь кусков, мальчик у двери, барсук, золотая пыльца. Голос George взят из готовой озвучки. Выход: вторник 12 января 2027, 16:00 по Израилю. Related video: длинная история.
+
+**Title:**
+```
+He Asked a Badger About the Missing Piece
+```
+
+**A/B:**
+```
+Seven Pieces. There Should Be Eight.
+```
+
+**Description:**
+```
+A bowl arrives in seven pieces and there should be eight. The old potter has a whole winter to find the last one, so he asks the badger under his floor.
+
+The full story is an hour long, for falling asleep: ССЫЛКА_НА_ВИДЕО
+
+#kintsugi #zenstories #sleepstory #badger #shorts
+```
+
+**Tags:**
+```
+kintsugi, kintsugi story, zen stories, zen sleep stories, japanese story, badger, japanese badger, sleep story, bedtime story for adults, broken bowl, gold repair, stillwave zen
+```
+
+**Pinned comment:**
+```
+So where was it? The answer is about 39 minutes into the full story, if you can stay awake that long: ССЫЛКА_НА_ВИДЕО
+```
