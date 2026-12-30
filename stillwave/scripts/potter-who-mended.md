@@ -1,6 +1,6 @@
 # The Potter Who Mended What Was Broken — Zen Sleep Story #3
 
-**Статус:** 📝 текст понравился пользователю, вычитан 2026-12-30. 🎙️ Озвучен голосом George 2026-12-30 (406 кредитов и 14 за пробу). Дальше: картинка.
+**Статус:** 📝 текст понравился пользователю, вычитан 2026-12-30. 🎙️ Озвучен голосом George 2026-12-30 (406 кредитов и 14 за пробу). Видео собрано, субтитры и тексты готовы. Дальше: картинки для обложки и шортса.
 **Длина:** 16 частей, около 5800 слов, готовая озвучка 61 мин 51 с
 **Звук:** только голос George, без музыки
 
@@ -1237,7 +1237,7 @@ Photorealistic cinematic wide shot, 16:9, 4K. Old Japan around 1800, a mountain 
 ### 3b. Обложка, 16:9 (чаша крупно)
 
 ```
-Photorealistic cinematic close-up, 16:9, 4K. Night in an old wooden pottery workshop in Japan around 1800. In the right half of the frame, the weathered hands of an elderly potter hold a brown handmade ceramic bowl, tilted slightly toward us, large and sharp. The bowl was broken and has been mended with gold: five or six bright golden seams of uneven width run across its brown side and meet each other like rivers. A soft run of moss green glaze goes down one side of the bowl. The gold catches the warm firelight and is the brightest thing in the picture. Behind the hands, softly out of focus, the dark blue sleeves of his padded cotton jacket and the lower part of his gray-bearded chin, no eyes visible. Far behind him, a small dark window with falling snow outside. The whole left half of the frame is almost black, empty and smooth. Deep shadows, warm amber light from one low fire below the frame, natural skin, real clay texture, shallow depth of field. Five fingers on each hand. No other people, no modern objects, no text, no letters, no logos, no watermark.
+Photorealistic cinematic close-up, 16:9, 4K. Night in an old wooden pottery workshop in Japan around 1800. In the right half of the frame, the weathered hands of an elderly potter hold a brown handmade ceramic bowl, tilted slightly toward us, large and sharp. The bowl was broken and has been mended with gold: five or six bright golden seams of uneven width run across its brown side and meet each other like rivers. A soft run of moss green glaze goes down one side of the bowl. The gold catches the warm firelight and is the brightest thing in the picture. Behind the hands, softly out of focus, the dark blue sleeves of his padded cotton jacket. Far behind him, a small dark window with falling snow outside. The whole left half of the frame is almost black, empty and smooth. Deep shadows, warm amber light from one low fire below the frame, natural skin, real clay texture, shallow depth of field. Five fingers on each hand. No face, no other people, no modern objects, no text, no letters, no logos, no watermark.
 ```
 
 ### 3c. Шортс, 9:16 (золотая пыльца)
@@ -1245,3 +1245,283 @@ Photorealistic cinematic close-up, 16:9, 4K. Night in an old wooden pottery work
 ```
 Photorealistic cinematic vertical shot, 9:16, 4K. Night in an old wooden pottery workshop in Japan around 1800. In the middle of the frame, a brown handmade ceramic bowl with a soft run of moss green glaze stands on a dark wooden workbench. The bowl was broken and is being mended: thin seams of wet red lacquer run across it, and half of them are already covered with bright gold. From above, the weathered hand of an elderly potter in a dark blue sleeve holds a small wisp of silk, and fine gold dust is falling from it onto the bowl like the first snow, each speck glowing in the light. Behind, out of focus, a dark window with snow falling outside. The top quarter of the frame is dark and empty. The bottom fifth of the frame is only the dark wood of the bench. One warm oil lamp on the left, deep shadows, real clay texture, shallow depth of field. Five fingers. No face, no other people, no modern objects, no text, no letters, no logos, no watermark.
 ```
+
+## 4. Title
+
+```
+You Don't Have to Be Whole Tonight | Kintsugi Zen Sleep Story for Adults
+```
+
+**A/B:**
+```
+The Potter Who Mended What Was Broken | 1 Hour Zen Sleep Story for Adults
+```
+
+## 5. Description
+
+```
+A Zen sleep story for adults about kintsugi, the Japanese craft of mending broken pottery with lacquer and gold. It runs for an hour.
+
+One winter, a boy walks over a snowy mountain pass with a broken bowl in a box. Old Kihei, who mends things, puts it together and counts seven pieces. There should be eight. And when the boy's grandmother saw the bowl in bits on the floor, she laughed and said, "Oh, good. At last."
+
+Kihei has the whole winter to work out why. He asks a badger. He asks a nun. Mostly he glues what he can, puts the bowl away in a dark cupboard and goes to bed.
+
+There's one voice and no music. After about three minutes the picture goes almost dark, so you can leave it on beside the bed. You find out where the eighth piece was around minute 39. After minute 53 there's not much story left, and you can stop listening.
+
+A new story comes out every week in the playlist Zen & Buddhist Sleep Stories, and the music on the channel carries on as usual. Subscribe if you want the next one.
+
+If you liked it, press the Hype button under the video. It's free and only works for the first seven days. And tell me where you thought the eighth piece was.
+
+Chapters
+00:00 Welcome
+01:33 The house below the kiln
+04:52 Seven pieces
+09:43 The eighth piece
+14:12 Flour and tree
+18:21 The cupboard
+21:59 The badger
+25:48 The general's bowl
+29:35 The nun
+34:21 The gap
+37:31 What she said
+40:52 A girl on a log
+45:27 The gold
+49:20 Over the pass
+53:00 The cupboard for you
+57:14 The house asleep
+
+Kihei, the boy and the badger are invented. Shigaraki is a real pottery village, and kintsugi really is done with flour, lacquer and gold, and a cupboard to dry in. The bowl with the iron staples is real too. It's in the Tokyo National Museum, though the tale of how it got them is a legend.
+
+Goodnight.
+
+#zenstories #sleepstory #kintsugi #buddhiststories #stillwavezen
+```
+
+## 6. Tags
+
+```
+zen sleep stories, zen sleep story, kintsugi, kintsugi story, buddhist sleep stories, buddhist sleep story, sleep story for adults, stories for adults sleep, night sleep story, bedtime story for adults, buddhist stories for sleep, japanese zen stories, japanese sleep story, 1 hour sleep story, old stories for sleep, winter sleep story, kintsugi art, zen stories, sleep story no music, fall asleep, stillwave zen
+```
+
+## 7. Pinned comment
+
+```
+Where did you think the eighth piece was? Please put SPOILER first if you stayed awake long enough to find out.
+
+There's a new story every week in the Zen & Buddhist Sleep Stories playlist. If you liked this one, press Hype under the video. It's free, but it only works for the first seven days.
+```
+
+## 8. Community post
+
+```
+New sleep story tonight. A bowl arrives in seven pieces, there should be eight, and an old potter spends a whole winter wondering where the last one went. He suspects a badger.
+
+It's an hour long, with one voice and no music. If you like it, press Hype under the video. It's free, but it only works for the first seven days.
+```
+
+## 9. Quiz (Сообщество → Викторина, на следующий день)
+
+Вопрос:
+```
+In kintsugi, broken pottery is glued with lacquer. Where does the lacquer harden best?
+```
+
+Ответы (правильный второй):
+```
+In the sun
+```
+```
+In a warm, damp cupboard
+```
+```
+Beside a fire
+```
+```
+Under water
+```
+
+Пояснение к правильному ответу:
+```
+Lacquer from the urushi tree needs moist air to harden, so menders keep the bowl in a closed, damp cupboard for days or weeks. The potter in this week's sleep story has one. He says you do the gluing, then you shut the door, and the mending happens after that.
+```
+
+## 10. Translations (11 языков: название + короткое описание)
+
+### 🇯🇵 Japanese (ja)
+
+```
+眠れる禅の物語 金継ぎ職人と八つ目のかけら|大人のための睡眠朗読(英語)1時間
+```
+
+```
+冬の信楽。年老いた陶工のもとに、七つに割れた茶色の鉢が届きます。かけらは八つあるはずでした。最後のひとつは、どこへ行ったのでしょう。
+
+静かな声だけで語る、約1時間の大人のための眠りの物語です。音楽はありません。3分ほどで画面はほとんど暗くなるので、枕元に置いたままでも大丈夫です。朗読は英語、英語字幕付きです。
+
+毎週新しい物語を公開しています。チャンネル登録をお願いします。
+
+#睡眠用 #金継ぎ #sleepstory #zenstories
+```
+
+### 🇪🇸 Spanish (es)
+
+```
+Cuento Zen para Dormir | El Alfarero y el Kintsugi (1 Hora, en Inglés)
+```
+
+```
+Una noche de invierno, a un viejo alfarero japonés le traen un cuenco roto en siete pedazos. Deberían ser ocho. ¿Dónde está el que falta?
+
+Es un cuento para adultos de una hora, con una sola voz tranquila y sin música. A los tres minutos la pantalla se queda casi a oscuras, así que puedes dejarlo puesto junto a la cama. La narración está en inglés, con subtítulos en inglés.
+
+Hay un cuento nuevo cada semana. Suscríbete si quieres escuchar el siguiente.
+
+#cuentosparadormir #kintsugi #sleepstory #zenstories
+```
+
+### 🇧🇷 Portuguese (pt-BR)
+
+```
+História Zen para Dormir | O Ceramista e o Kintsugi (1 Hora, em Inglês)
+```
+
+```
+Numa noite de inverno, um velho ceramista japonês recebe uma tigela quebrada em sete pedaços. Deveriam ser oito. Onde foi parar o último?
+
+É uma história para adultos, com uma hora de duração, uma única voz calma e nenhuma música. Depois de uns três minutos a tela fica quase escura, então dá para deixar ao lado da cama. A narração é em inglês, com legendas em inglês.
+
+Tem história nova toda semana. Se inscreva para ouvir a próxima.
+
+#historiasparadormir #kintsugi #sleepstory #zenstories
+```
+
+### 🇰🇷 Korean (ko)
+
+```
+잠들기 전 듣는 젠 이야기 | 킨츠기 도공과 여덟 번째 조각 (영어 낭독, 1시간)
+```
+
+```
+어느 겨울밤, 일본의 늙은 도공에게 일곱 조각으로 깨진 그릇이 찾아옵니다. 원래는 여덟 조각이어야 했습니다. 마지막 조각은 어디로 갔을까요?
+
+차분한 목소리 하나로 들려주는 한 시간짜리 어른들을 위한 수면 동화입니다. 음악은 없습니다. 3분쯤 지나면 화면이 거의 어두워지니 머리맡에 켜 두셔도 됩니다. 낭독은 영어이고 영어 자막이 있습니다.
+
+매주 새 이야기를 올립니다. 다음 이야기도 듣고 싶다면 구독해 주세요.
+
+#수면동화 #킨츠기 #sleepstory #zenstories
+```
+
+### 🇩🇪 German (de)
+
+```
+Zen Geschichte zum Einschlafen | Der Töpfer und das Kintsugi (1 Std., Englisch)
+```
+
+```
+In einer Winternacht bekommt ein alter japanischer Töpfer eine Schale gebracht, die in sieben Stücke zerbrochen ist. Es müssten acht sein. Wo ist das letzte geblieben?
+
+Eine Einschlafgeschichte für Erwachsene, eine Stunde lang, mit einer ruhigen Stimme und ohne Musik. Nach etwa drei Minuten wird das Bild fast dunkel, du kannst sie also neben dem Bett laufen lassen. Erzählt wird auf Englisch, mit englischen Untertiteln.
+
+Jede Woche kommt eine neue Geschichte. Abonniere den Kanal, wenn du die nächste hören möchtest.
+
+#einschlafgeschichten #kintsugi #sleepstory #zenstories
+```
+
+### 🇫🇷 French (fr)
+
+```
+Histoire Zen pour Dormir | Le Potier et le Kintsugi (1 Heure, en Anglais)
+```
+
+```
+Un soir d'hiver, on apporte à un vieux potier japonais un bol cassé en sept morceaux. Il devrait y en avoir huit. Où est passé le dernier ?
+
+C'est une histoire pour adultes d'une heure, avec une seule voix calme et sans musique. Au bout de trois minutes environ, l'écran devient presque noir : vous pouvez la laisser tourner près du lit. La narration est en anglais, avec des sous-titres anglais.
+
+Il y a une nouvelle histoire chaque semaine. Abonnez-vous pour écouter la prochaine.
+
+#histoirepourdormir #kintsugi #sleepstory #zenstories
+```
+
+### 🇷🇺 Russian (ru)
+
+```
+Дзен-история для сна | Гончар, который чинил разбитое (1 час, на английском)
+```
+
+```
+Зимним вечером старому японскому гончару приносят чашу, разбитую на семь кусков. Должно быть восемь. Куда делся последний?
+
+Это история на ночь для взрослых, она идёт час. Один спокойный голос, без музыки. Минуты через три экран почти гаснет, так что видео можно оставить включённым у кровати. Рассказ на английском, есть английские субтитры.
+
+Новая история выходит каждую неделю. Подпишитесь, если хотите услышать следующую.
+
+#историидлясна #кинцуги #sleepstory #zenstories
+```
+
+### 🇮🇩 Indonesian (id)
+
+```
+Cerita Zen Pengantar Tidur | Pembuat Tembikar dan Kintsugi (1 Jam, Bahasa Inggris)
+```
+
+```
+Pada suatu malam musim dingin, seorang pembuat tembikar tua di Jepang menerima mangkuk yang pecah menjadi tujuh keping. Seharusnya ada delapan. Ke mana keping yang terakhir?
+
+Ini cerita pengantar tidur untuk orang dewasa, satu jam, dengan satu suara yang tenang dan tanpa musik. Setelah sekitar tiga menit layar menjadi hampir gelap, jadi bisa dibiarkan menyala di samping tempat tidur. Narasinya berbahasa Inggris, dengan subtitle bahasa Inggris.
+
+Ada cerita baru setiap minggu. Subscribe kalau ingin mendengar yang berikutnya.
+
+#ceritapengantartidur #kintsugi #sleepstory #zenstories
+```
+
+### 🇮🇱 Hebrew (he)
+
+```
+סיפור זן לשינה | הקדר שתיקן את השבור (שעה, באנגלית)
+```
+
+```
+בערב חורף אחד מביאים לקדר יפני זקן קערה שנשברה לשבעה חלקים. היו צריכים להיות שמונה. לאן נעלם החלק האחרון?
+
+זה סיפור לפני השינה למבוגרים, באורך שעה, עם קול אחד רגוע ובלי מוזיקה. אחרי בערך שלוש דקות המסך כמעט נחשך, אז אפשר להשאיר אותו דולק ליד המיטה. הקריינות באנגלית, עם כתוביות באנגלית.
+
+סיפור חדש עולה בכל שבוע. הירשמו לערוץ אם תרצו לשמוע את הבא.
+
+#סיפוריםלשינה #קינצוגי #sleepstory #zenstories
+```
+
+### 🇵🇱 Polish (pl)
+
+```
+Opowieść Zen na Dobranoc | Garncarz i Kintsugi (1 Godzina, po Angielsku)
+```
+
+```
+Pewnego zimowego wieczoru stary japoński garncarz dostaje miskę rozbitą na siedem kawałków. Powinno ich być osiem. Gdzie się podział ostatni?
+
+To opowieść na dobranoc dla dorosłych. Trwa godzinę, jest w niej jeden spokojny głos i nie ma muzyki. Po około trzech minutach ekran robi się prawie ciemny, więc możesz zostawić ją włączoną przy łóżku. Narracja jest po angielsku, z angielskimi napisami.
+
+Nowa opowieść pojawia się co tydzień. Zasubskrybuj, jeśli chcesz usłyszeć następną.
+
+#bajkinadobranoc #kintsugi #sleepstory #zenstories
+```
+
+### 🇺🇦 Ukrainian (uk)
+
+```
+Дзен-історія для сну | Гончар, який лагодив розбите (1 година, англійською)
+```
+
+```
+Зимового вечора старому японському гончареві приносять чашу, розбиту на сім шматків. Має бути вісім. Куди подівся останній?
+
+Це історія на ніч для дорослих, вона триває годину. Один спокійний голос, без музики. Хвилини за три екран майже гасне, тож відео можна залишити ввімкненим біля ліжка. Розповідь англійською, є англійські субтитри.
+
+Нова історія виходить щотижня. Підпишіться, якщо хочете почути наступну.
+
+#історіїдлясну #кінцугі #sleepstory #zenstories
+```
+
+> Выход: понедельник 11 января 2027, 03:00 по Израилю (воскресенье 20:00, Нью-Йорк). Пост 03:30, викторина во вторник. Категория: «Развлечения».
+> Тексты для зрителей написаны по skill `natural-human-writing`.
