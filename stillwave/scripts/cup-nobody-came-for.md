@@ -1261,3 +1261,28 @@ zen stories, zen sleep stories, sleep story, sleep story with rain, bedtime stor
 Who do you think the cup was for? The answer is around minute 46 of the full story, if you're still awake: https://youtu.be/p7bLRxMcOW4
 ```
 
+## 12. Quiz (Сообщество → Викторина, вторник 5 января, 18:00)
+
+Вопрос:
+```
+In the 1700s, an old Zen priest sold tea around Kyoto. What did his sign say about the price?
+```
+
+Ответы (правильный второй):
+```
+Ten coins a cup, no credit
+```
+```
+Pay what you like, or nothing at all
+```
+```
+Free, but only for monks
+```
+```
+One poem for every cup
+```
+
+Пояснение к правильному ответу:
+```
+Known as Baisaō, "the old tea seller", he left his temple and sold tea around Kyoto. His sign said, more or less: any price from a hundred gold pieces down to half a coin. Drink for free if you like. I'm only sorry I can't let you have it for less. He turns up in this week's sleep story.
+```
