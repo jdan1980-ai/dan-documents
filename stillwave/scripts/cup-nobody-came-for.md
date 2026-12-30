@@ -1231,3 +1231,33 @@ https://youtu.be/p7bLRxMcOW4
 ## 11. Shorts, 9:16 (выход вторник 5 января 2027, 16:00 по Израилю)
 
 Голос George из готовой озвучки. Кадры: 1) Окику наливает чай для пустого места («Every evening… she could no longer remember who it was for»); 2) чашка и папоротник («It's a very healthy fern»); 3) синие руки красильщика («They were blue to the wrist, summer and winter»); 4) господин с зонтом («who only came when it rained»); 5) одна чашка у окна, вопрос зрителю. Промпты отправлены пользователю в чат 2026-12-30, референс места: `tea.jpg` (общий план чайного дома).
+
+**Title:**
+```
+She Pours It Every Night. Nobody Ever Comes.
+```
+
+**A/B:**
+```
+Thirty Years of Tea for Someone She Forgot
+```
+
+**Description:**
+```
+Okiku keeps a tea house in old Kyoto. Every night she pours one extra cup, and she can't remember who it's for. It could be the dyer with blue hands. It could be the gentleman who only came when it rained.
+
+The full story is an hour long, with quiet rain, for falling asleep: https://youtu.be/p7bLRxMcOW4
+
+#zenstories #sleepstory #kyoto #japan #shorts
+```
+
+**Tags:**
+```
+zen stories, zen sleep stories, sleep story, sleep story with rain, bedtime story for adults, japanese story, kyoto tea house, japanese tea, rain sounds, old japan, buddhist stories, stillwave zen
+```
+
+**Pinned comment:**
+```
+Who do you think the cup was for? The answer is around minute 46 of the full story, if you're still awake: https://youtu.be/p7bLRxMcOW4
+```
+
