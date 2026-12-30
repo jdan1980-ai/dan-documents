@@ -1,7 +1,7 @@
 # The Potter Who Mended What Was Broken — Zen Sleep Story #3
 
-**Статус:** 📝 текст понравился пользователю, вычитан 2026-12-30. Озвучка не начата, кредиты не потрачены.
-**Длина:** 16 частей, около 5750 слов, по расчёту около 61 минуты
+**Статус:** 📝 текст понравился пользователю, вычитан 2026-12-30. 🎙️ Озвучен голосом George 2026-12-30 (406 кредитов и 14 за пробу). Дальше: картинка.
+**Длина:** 16 частей, около 5800 слов, готовая озвучка 61 мин 51 с
 **Звук:** только голос George, без музыки
 
 ## Коротко
@@ -1221,3 +1221,13 @@ Sleep now.
 [pause 11s]
 
 Good night.
+
+## 2. Главы (сняты с готовой озвучки)
+
+00:00 · 01:33 · 04:52 · 09:43 · 14:12 · 18:21 · 21:59 · 25:48 · 29:35 · 34:21 · 37:31 · 40:52 · 45:27 · 49:20 · 53:00 · 57:14 (названия частей выше; для зрителей назвать без разгадки)
+
+## 3. NanoBanana, 16:9
+
+```
+Photorealistic cinematic wide shot, 16:9, 4K. Old Japan around 1800, a mountain pottery village in deep winter, late at night, thick snow on everything. A long old climbing kiln, built of clay and brick, rises up the dark hillside like a sleeping dragon, unlit and covered with snow. Below it, in the right half of the frame, stands one small old wooden workshop with a deep snow-covered thatched roof. It is the only place with a light on. Its wide front is open to the snow like a stage, so we look straight into the warm room: a long low wooden workbench, a jar of brushes, a few shelves with plain brown pottery bowls, a tall closed cedar cupboard in the corner, and a small fire burning in a sunken hearth. One elderly Japanese man of about sixty-five, with short gray hair, wearing a dark blue padded cotton work jacket, sits on the floor beside the bench, small in the frame, seen from the side. He holds a brown handmade bowl in both hands and looks at it quietly. The bowl has a few thin glowing gold lines running across it. Soft snow is falling. A narrow path leads to the door with one line of small footprints. Black pine trees and a mountain pass fade into the darkness behind. The warm amber light spills onto the blue snow in front of the house. The workshop is the only bright thing in the picture, the left half is dark. Still, tender, like a scene from an old tale. Deep blue-black night tones with one warm amber light. Room lit only by the fire and one small oil lamp. No other people, no animals, no modern objects, no electric light, no text, no letters, no logos, no watermark.
+```
