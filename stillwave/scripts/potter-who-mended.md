@@ -1246,6 +1246,18 @@ Photorealistic cinematic close-up, 16:9, 4K. Night in an old wooden pottery work
 Photorealistic cinematic vertical shot, 9:16, 4K. Night in an old wooden pottery workshop in Japan around 1800. In the middle of the frame, a brown handmade ceramic bowl with a soft run of moss green glaze stands on a dark wooden workbench. The bowl was broken and is being mended: thin seams of wet red lacquer run across it, and half of them are already covered with bright gold. From above, the weathered hand of an elderly potter in a dark blue sleeve holds a small wisp of silk, and fine gold dust is falling from it onto the bowl like the first snow, each speck glowing in the light. Behind, out of focus, a dark window with snow falling outside. The top quarter of the frame is dark and empty. The bottom fifth of the frame is only the dark wood of the bench. One warm oil lamp on the left, deep shadows, real clay texture, shallow depth of field. Five fingers. No face, no other people, no modern objects, no text, no letters, no logos, no watermark.
 ```
 
+### 3d. Видео, 0:00–1:33: семь кусков на тряпице (с нуля)
+
+```
+Photorealistic cinematic close shot from above at a slight angle, 16:9, 4K. Night in an old wooden house in Japan around 1800. On a wooden floor, close to a low fire, lies an old faded blue cotton cloth, spread open beside a small plain wooden box. On the cloth lie exactly seven large broken pieces of one brown handmade ceramic bowl, laid out separately with space between them, easy to count. The clay is brown like the crust of bread, and a run of moss green glaze goes across two of the pieces. The largest piece has the round foot of the bowl on it. The broken edges are pale and rough. Warm low firelight comes from the right, the left side and the corners fall into darkness. A few snowflakes are melting on the lid of the box. Quiet and a little mysterious. Deep shadows, real clay and cloth texture, shallow depth of field. No people, no hands, no gold, no modern objects, no text, no letters, no logos, no watermark.
+```
+
+### 3e. Видео, с 53:00: пустая мастерская (правка общего плана, исключение: кадр должен совпасть)
+
+```
+Use this exact image. Keep the same camera, framing, house, roof, kiln, trees, snow, shelves, pottery, workbench and every object in exactly the same place and at the same size. Change only this: the man is gone, the room is empty, and the floor, shelves and wall behind him are visible and complete. The flames in the hearth have burned down to a few dim red embers, with no open fire. The small oil lamp on the wall is still lit and is now the only real light in the room, a low, soft amber glow. On the workbench stands the brown handmade bowl, mended with a few thin gold seams that catch the lamplight. The night is darker, and the snow outside is deep blue. Quiet and peaceful, everyone has gone to bed. Photorealistic. No people, no new objects, no text, no letters, no logos, no watermark.
+```
+
 ## 4. Title
 
 ```
