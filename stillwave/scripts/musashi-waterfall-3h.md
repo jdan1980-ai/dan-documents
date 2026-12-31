@@ -64,3 +64,56 @@ back, left, side, outside, swords, wide: приняты, 2000 px. При сбо�
 - **Права на водопад:** название и длина (3:16) совпадают с записью «Niagara Falls below» на sounddino.com. По данным поиска, сайт разрешает коммерческое использование без указания автора и пишет, что Content ID нет. Саму страницу условий прочитать не удалось (сайт закрыт из этой среды). Пользователь происхождение не помнит, похожими файлами с того же сайта уже пользовался.
 - Пробы звука отправлены: 1 вода на 17 LU тише музыки, 2 на 11 LU. Ждём выбора.
 - **Вода:** выбран вариант 3, на 21 LU тише музыки. В записи есть выкрики людей (62–82 с, слабые следы на 96 и 185 с). Взяты только 6–60,5 с и 99,5–183,5 с, петля 126,5 с, `assets/musashi-water.py`. Проба 5 отправлена 31.12.2026.
+
+## Название
+```
+Miyamoto Musashi Meditation Music — 3H for Deep Focus & a Calm Mind
+```
+## Запасное название для A/B
+```
+Samurai Meditation Music — 3H With MUSASHI (武蔵) Behind the Waterfall | Focus & Sleep
+```
+## Описание
+```
+Miyamoto Musashi meditation music for deep focus, study and sleep: 3 hours of slow Japanese flute and koto, with a waterfall far in the background.
+
+New Japanese Zen music comes out here every week, along with a sleep story set in old Japan. Subscribe if you want the next one: https://www.youtube.com/@stillwavezen?sub_confirmation=1
+
+Listen next: TAKA, 2 hours of samurai music for deep focus: https://youtu.be/WxqidZzyv4M
+
+Musashi wrote that he fought more than sixty duels and never lost one. Near the end of his life he went to live in a cave called Reigandō, in the hills outside Kumamoto, and wrote The Book of Five Rings there. One of its five parts is about water. He wanted the mind to be like that: it takes the shape of whatever holds it, and it can be a single drop or a whole sea.
+
+In this video he has put both swords down. There is one candle, a sheet of paper and the sound of falling water.
+
+Good for:
+- deep work, study and reading
+- seated meditation and slow breathing
+- falling asleep, with the volume low
+
+0:00 Behind the Waterfall
+4:10 Two Swords at Rest
+7:50 One Candle
+12:10 The Road Behind Him
+15:59 Ink and Water
+19:34 Nothing Left to Prove
+23:18 The Last Page
+(the album repeats until 3:00:00)
+
+More from StillWave Zen:
+MUSHIN, Japanese Zen music for deep focus: https://youtu.be/CamT9sohYQM
+OKAMI, samurai music for night calm: https://youtu.be/ujYOkplvF-k
+
+The pictures were made with AI. The scene is imagined, the cave and the book are real.
+
+#miyamotomusashi #samuraimusic #meditationmusic #japanesezenmusic #deepfocus
+```
+## Теги
+```
+miyamoto musashi,musashi,samurai meditation music,samurai music,miyamoto musashi meditation,book of five rings,japanese zen music,zen music,deep focus music,focus music,study music,sleep music,meditation music,shakuhachi music,koto music,japanese flute music,japanese meditation music,waterfall sounds,samurai,calm music,relaxing music,stillwave zen
+```
+## Закреплённый комментарий
+```
+Musashi spent his last years in a cave, writing instead of fighting. What are you working on while this plays?
+
+There's new music here every week and a sleep story set in old Japan. If you liked this one, press Hype under the video. It's free, but it only works for the first seven days.
+```
