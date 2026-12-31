@@ -1,6 +1,6 @@
 # The Potter Who Mended What Was Broken — Zen Sleep Story #3
 
-**Статус:** 📝 текст понравился пользователю, вычитан 2026-12-30. 🎙️ Озвучен голосом George 2026-12-30 (406 кредитов и 14 за пробу). Загружено 2026-12-30, выход 11 января 2027, 03:00 по Израилю: https://youtu.be/EaksBBVTEQU. Шортс готов.
+**Статус:** 📝 текст понравился пользователю, вычитан 2026-12-30. 🎙️ Озвучен голосом George 2026-12-30 (406 кредитов и 14 за пробу). Загружено 2026-12-30, выход 11 января 2027, 03:00 по Израилю: https://youtu.be/0eoeOxXeTkQ. Шортс готов.
 **Длина:** 16 частей, около 5800 слов, готовая озвучка 61 мин 51 с
 **Звук:** только голос George, без музыки
 
@@ -1335,7 +1335,7 @@ New sleep story tonight. A bowl arrives in seven pieces, there should be eight, 
 
 It's an hour long, with one voice and no music. If you like it, press Hype under the video. It's free, but it only works for the first seven days.
 
-https://youtu.be/EaksBBVTEQU
+https://youtu.be/0eoeOxXeTkQ
 ```
 
 ## 9. Quiz (Сообщество → Викторина, на следующий день)
@@ -1563,7 +1563,7 @@ Seven Pieces. There Should Be Eight.
 ```
 A bowl arrives in seven pieces and there should be eight. The old potter has a whole winter to find the last one, so he asks the badger under his floor.
 
-The full story is an hour long, for falling asleep: https://youtu.be/EaksBBVTEQU
+The full story is an hour long, for falling asleep: https://youtu.be/0eoeOxXeTkQ
 
 #kintsugi #zenstories #sleepstory #badger #shorts
 ```
@@ -1575,5 +1575,5 @@ kintsugi, kintsugi story, zen stories, zen sleep stories, japanese story, badger
 
 **Pinned comment:**
 ```
-So where was it? The answer is about 39 minutes into the full story, if you can stay awake that long: https://youtu.be/EaksBBVTEQU
+So where was it? The answer is about 39 minutes into the full story, if you can stay awake that long: https://youtu.be/0eoeOxXeTkQ
 ```
