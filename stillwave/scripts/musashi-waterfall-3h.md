@@ -1,5 +1,7 @@
 # MUSASHI, пещера за водопадом (музыка, 3 часа)
 
+- **Загружено 31.12.2026:** https://youtu.be/s3Lx5k_mCGs, выход 9 января 19:00 (дата проверена).
+
 - **Выход:** суббота 9 января 2027, 19:00 по Израилю. Шортс 10 января, 16:00.
 - **Второе видео о Мусаси.** Первое: mJ3RMn3J4B8, 5 ноября 2026, 76 просмотров (маленькая фигура, главная на обложке луна). Старое не удалять.
 - **Название, черновик:** `Miyamoto Musashi Meditation Music — 3H for Deep Focus & a Calm Mind`
@@ -292,3 +294,29 @@ Co tydzień pojawia się tu nowa japońska muzyka zen. Zasubskrybuj, jeśli chce
 Кадры: мечи, лицо, со спины у водопада, кисть, вода с огоньком.
 - **Надпись на бумаге (31.12.2026), пользователю понравилась:** А `brush-mizu.jpg` (水) для шортса, Б `brush-kokoro-mizu.jpg` (心を水になす) для истории с George. Вписывать скриптом `assets/musashi-ink.py`, не генератором. В длинном видео лист чистый.
 - Шортс собран 31.12.2026, 32 с, 5 вертикальных кадров из `assets/musashi-short/`, отправлен на просмотр, ждёт одобрения. Обложку и тексты делать после «да».
+
+## Шортс: тексты (одобрен 31.12.2026)
+### Название шортса
+```
+He Won 60+ Duels. Then He Picked Up a Brush.
+```
+### Запасное название шортса
+```
+What the Undefeated Samurai Wrote About Water
+```
+### Описание шортса
+```
+By his own count, Miyamoto Musashi fought more than sixty duels and never lost. Near the end of his life he moved into a cave and wrote a book. One part of it is about water: 心を水になす, make your mind like water.
+
+3 hours of music for working, reading or falling asleep: https://youtu.be/s3Lx5k_mCGs
+
+#miyamotomusashi #samurai #bookoffiverings #zenmusic #shorts
+```
+### Теги шортса
+```
+miyamoto musashi, musashi, samurai, book of five rings, samurai philosophy, japanese philosophy, samurai music, samurai meditation music, japanese zen music, zen, waterfall, calm mind, stillwave zen
+```
+### Комментарий под шортсом
+```
+Swords or a brush: which one do you think was harder for him? The full 3 hours of music are here: https://youtu.be/s3Lx5k_mCGs
+```
