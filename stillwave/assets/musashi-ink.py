@@ -13,7 +13,8 @@ def put(im,g,quad):
     lum=im.mean(2);sheet=cv2.GaussianBlur(lum,(0,0),25)
     paper=np.clip((lum-95)/50,0,1)                                       # ink only on lit paper, never on hands or brush
     a=(m*paper)[...,None];return im*(1-a)+np.float32([26,24,24])*(.55+.45*(sheet/200))[...,None]*a
-A=put(im,glyph('水',520),[(742,462),(985,462),(975,672),(722,672)])
-B=put(im,glyph('心を水になす',300),[(838,447),(925,447),(915,868),(818,868)])
-cv2.imwrite('ink-A.png',np.clip(A,0,255));cv2.imwrite('ink-B.png',np.clip(B,0,255))
-cv2.imwrite('ink.png',np.hstack([cv2.resize(np.clip(x,0,255).astype(np.uint8)[380:940,430:1560],(960,476),interpolation=cv2.INTER_AREA) for x in(A,B)]))
+if __name__=="__main__":
+  A=put(im,glyph('水',520),[(742,462),(985,462),(975,672),(722,672)])
+  B=put(im,glyph('心を水になす',300),[(838,447),(925,447),(915,868),(818,868)])
+  cv2.imwrite('ink-A.png',np.clip(A,0,255));cv2.imwrite('ink-B.png',np.clip(B,0,255))
+  cv2.imwrite('ink.png',np.hstack([cv2.resize(np.clip(x,0,255).astype(np.uint8)[380:940,430:1560],(960,476),interpolation=cv2.INTER_AREA) for x in(A,B)]))
