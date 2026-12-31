@@ -118,5 +118,8 @@ Musashi spent his last years in a cave, writing instead of fighting. What are yo
 There's new music here every week and a sleep story set in old Japan. If you liked this one, press Hype under the video. It's free, but it only works for the first seven days.
 ```
 
-## Готовое видео (31.12.2026)
-`musashi-READY-3hours.mp4`, 3:00:00, 1080p 24 к/с, 450 МиБ, отправлено в чат. 8 кадров по 60 с, свеча мерцает, без наезда камеры: с наездом выходило 2,2 ГБ при лимите чата 500 МиБ. 7 треков KANE, круг 27:18. Скрипты `assets/musashi-cyc.py`, `musashi-aud.py`. Тексты: https://claude.ai/artifact/1aY2LH7YPRunKcePfPzfBw. Осталось: проверка прав после загрузки, шортс, переводы на 11 языков.
+## Сборка в CapCut (31.12.2026)
+Пользователь собирает сам: `1-musashi-video-28min.mp4` × 6, затем `2-musashi-konec-12min.mp4`, под ними `3-musashi-zvuk-3chasa.m4a` (3:00:00), оверлей `assets/musashi-kokoro-mizu-overlay.png` 0:03–0:14.
+Оверлей: 心を水になす, Kokoro o mizu ni nasu, make your mind like water. Свиток Воды, «Книга пяти колец».
+Видео 1080p, 8 кадров по 30 с, медленный наезд, свеча мерцает, начало одобрено. Лимит отправки файла в чат 400 МиБ. Скрипты `assets/musashi-cyc.py`, `musashi-aud.py`, `musashi-overlay.py`.
+Тексты: https://claude.ai/artifact/1aY2LH7YPRunKcePfPzfBw. Осталось: проверка прав после загрузки, переводы на 11 языков, шортс.
