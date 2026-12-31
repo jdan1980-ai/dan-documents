@@ -24,3 +24,5 @@ Listen next: GAMAN, 2 hours of music for long work: https://youtu.be/8t8QiNw4rEg
 `uninterrupted Zen ambience` в первой строке → `Zen ambience`
 
 До правки: 533 подписчика, MUSHIN 47 745 просмотров, 385 подписок за всё время. Замер 31 января.
+
+**Проверено 31.12.2026:** описание и оба комментария на канале новые. Второй комментарий теперь ведёт на историю про монаха (kWwNaeWtcyM).
