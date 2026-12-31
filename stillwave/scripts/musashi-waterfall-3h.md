@@ -83,6 +83,8 @@ Listen next: TAKA, 2 hours of samurai music for deep focus: https://youtu.be/Wxq
 
 Musashi wrote that he fought more than sixty duels and never lost one. Near the end of his life he went to live in a cave called Reigandō, in the hills outside Kumamoto, and wrote The Book of Five Rings there. One of its five parts is about water. He wanted the mind to be like that: it takes the shape of whatever holds it, and it can be a single drop or a whole sea.
 
+心を水になす (kokoro o mizu ni nasu): make your mind like water.
+
 In this video he has put both swords down. There is one candle, a sheet of paper and the sound of falling water.
 
 Good for:
@@ -123,3 +125,168 @@ There's new music here every week and a sleep story set in old Japan. If you lik
 Оверлей: 心を水になす, Kokoro o mizu ni nasu, make your mind like water. Свиток Воды, «Книга пяти колец».
 Видео 1080p, 8 кадров по 30 с, медленный наезд, свеча мерцает, начало одобрено. Лимит отправки файла в чат 400 МиБ. Скрипты `assets/musashi-cyc.py`, `musashi-aud.py`, `musashi-overlay.py`.
 Тексты: https://claude.ai/artifact/1aY2LH7YPRunKcePfPzfBw. Осталось: проверка прав после загрузки, переводы на 11 языков, шортс.
+
+## Переводы
+
+### Японский
+```
+集中できる音楽｜宮本武蔵の瞑想BGM（3時間）尺八・琴・滝の音｜作業用・勉強用・睡眠用
+```
+```
+宮本武蔵は晩年、熊本の霊巌洞にこもり「五輪書」を書きました。その水の巻にあるのが「心を水になす」という言葉です。
+
+尺八と琴のゆっくりした音楽に、遠くの滝の音を重ねた3時間。作業、勉強、瞑想、眠る前に。ボーカルはありません。
+
+毎週、新しい和の禅音楽を公開しています。よろしければチャンネル登録をお願いします。
+
+#作業用BGM #宮本武蔵 #zenmusic #samuraimusic
+```
+
+### Испанский
+```
+Música para concentrarse — Miyamoto Musashi tras la cascada | 3H para estudiar, meditar y dormir
+```
+```
+Al final de su vida, Miyamoto Musashi se fue a vivir a una cueva y allí escribió El libro de los cinco anillos. Pedía una mente como el agua.
+
+Tres horas de flauta shakuhachi y koto, muy lentas, con una cascada a lo lejos. Para trabajar, estudiar, meditar o dormir. Sin voces.
+
+Cada semana hay música zen japonesa nueva. Suscríbete si quieres escuchar la próxima.
+
+#musicaparaestudiar #musicazen #samuraimusic #zenmusic
+```
+
+### Португальский (Бразилия)
+```
+Música para concentração — Miyamoto Musashi atrás da cachoeira | 3H para estudar, meditar e dormir
+```
+```
+No fim da vida, Miyamoto Musashi foi morar numa caverna e escreveu ali O Livro dos Cinco Anéis. Ele queria uma mente como a água.
+
+Três horas de flauta shakuhachi e koto, bem lentas, com uma cachoeira ao longe. Para trabalhar, estudar, meditar ou dormir. Sem vocais.
+
+Toda semana tem música zen japonesa nova. Inscreva-se se quiser ouvir a próxima.
+
+#musicaparaestudar #musicazen #samuraimusic #zenmusic
+```
+
+### Корейский
+```
+집중 음악 — 폭포 뒤의 미야모토 무사시 | 3시간 공부, 명상, 수면
+```
+```
+미야모토 무사시는 말년에 동굴에 들어가 오륜서를 썼습니다. 그는 마음을 물처럼 만들라고 했습니다.
+
+느린 샤쿠하치와 고토 소리에 멀리서 들리는 폭포 소리를 더한 3시간입니다. 일할 때, 공부할 때, 명상할 때, 잠들기 전에 틀어 두세요. 보컬은 없습니다.
+
+매주 새로운 일본 선 음악이 올라옵니다. 다음 음악도 듣고 싶다면 구독해 주세요.
+
+#집중음악 #명상음악 #samuraimusic #zenmusic
+```
+
+### Немецкий
+```
+Konzentrationsmusik — Miyamoto Musashi hinter dem Wasserfall | 3 Std. zum Lernen & Einschlafen
+```
+```
+Am Ende seines Lebens zog Miyamoto Musashi in eine Höhle und schrieb dort Das Buch der fünf Ringe. Der Geist, meinte er, soll wie Wasser sein.
+
+Drei Stunden langsame Shakuhachi-Flöte und Koto, weit hinten ein Wasserfall. Zum Arbeiten, Lernen, Meditieren oder Einschlafen. Ohne Gesang.
+
+Jede Woche gibt es hier neue japanische Zen-Musik. Abonniere den Kanal, wenn du die nächste hören möchtest.
+
+#Konzentrationsmusik #Meditationsmusik #samuraimusic #zenmusic
+```
+
+### Французский
+```
+Musique de concentration — Miyamoto Musashi derrière la cascade | 3H pour étudier et dormir
+```
+```
+À la fin de sa vie, Miyamoto Musashi s'est installé dans une grotte et y a écrit Le Livre des cinq anneaux. Il voulait un esprit pareil à l'eau.
+
+Trois heures de flûte shakuhachi et de koto, très lentes, avec une cascade au loin. Pour travailler, étudier, méditer ou s'endormir. Sans voix.
+
+Il y a de la nouvelle musique zen japonaise chaque semaine. Abonnez-vous si vous voulez entendre la prochaine.
+
+#musiquedeconcentration #musiquezen #samuraimusic #zenmusic
+```
+
+### Русский
+```
+Музыка для концентрации — Миямото Мусаси за водопадом | 3 часа для работы, медитации и сна
+```
+```
+В конце жизни Миямото Мусаси поселился в пещере и написал там «Книгу пяти колец». Ум, считал он, должен быть как вода.
+
+Три часа медленной флейты сякухати и кото, а где-то вдалеке шумит водопад. Для работы, учёбы, медитации или сна. Без вокала.
+
+Каждую неделю здесь выходит новая японская дзен-музыка. Подпишитесь, если хотите услышать следующую.
+
+#музыкадляконцентрации #медитация #samuraimusic #zenmusic
+```
+
+### Индонезийский
+```
+Musik fokus — Miyamoto Musashi di balik air terjun | 3 Jam untuk belajar, meditasi & tidur
+```
+```
+Di akhir hidupnya, Miyamoto Musashi tinggal di sebuah gua dan menulis Kitab Lima Cincin di sana. Menurutnya, pikiran harus seperti air.
+
+Tiga jam seruling shakuhachi dan koto yang pelan, dengan suara air terjun di kejauhan. Untuk bekerja, belajar, meditasi, atau tidur. Tanpa vokal.
+
+Setiap minggu ada musik zen Jepang baru di sini. Subscribe kalau ingin mendengar yang berikutnya.
+
+#musikfokus #musikmeditasi #samuraimusic #zenmusic
+```
+
+### Польский
+```
+Muzyka do koncentracji — Miyamoto Musashi za wodospadem | 3 godz. do nauki, medytacji i snu
+```
+```
+Pod koniec życia Miyamoto Musashi zamieszkał w jaskini i napisał tam Księgę pięciu kręgów. Umysł, uważał, powinien być jak woda.
+
+Trzy godziny powolnego fletu shakuhachi i koto, a gdzieś daleko szumi wodospad. Do pracy, nauki, medytacji albo snu. Bez wokalu.
+
+Co tydzień pojawia się tu nowa japońska muzyka zen. Zasubskrybuj, jeśli chcesz usłyszeć następną.
+
+#muzykadonauki #muzykarelaksacyjna #samuraimusic #zenmusic
+```
+
+### Иврит
+```
+מוזיקה לריכוז — מיאמוטו מוסאשי מאחורי המפל | 3 שעות ללימודים, מדיטציה ושינה
+```
+```
+בסוף חייו עבר מיאמוטו מוסאשי לגור במערה, ושם כתב את ספר חמש הטבעות. המחשבה, כך האמין, צריכה להיות כמו מים.
+
+שלוש שעות של חליל שאקוהאצ'י וקוטו בקצב איטי, ומרחוק נשמע מפל. לעבודה, ללימודים, למדיטציה או לשינה. בלי שירה.
+
+בכל שבוע עולה כאן מוזיקת זן יפנית חדשה. הירשמו לערוץ אם תרצו לשמוע את הבאה.
+
+#מוזיקהלריכוז #מדיטציה #samuraimusic #zenmusic
+```
+
+### Украинский
+```
+Музика для концентрації — Міямото Мусасі за водоспадом | 3 години для роботи, медитації та сну
+```
+```
+Наприкінці життя Міямото Мусасі оселився в печері й написав там «Книгу п'яти кілець». Розум, вважав він, має бути як вода.
+
+Три години повільної флейти сякухаті й кото, а десь удалині шумить водоспад. Для роботи, навчання, медитації чи сну. Без вокалу.
+
+Щотижня тут виходить нова японська дзен-музика. Підпишіться, якщо хочете почути наступну.
+
+#музикадляконцентрації #медитація #samuraimusic #zenmusic
+```
+
+## Шортс, 10 января 16:00 (план, ждёт согласия)
+5 вертикальных кадров 9:16, музыка из альбома и вода, без голоса. Строки на экране:
+1. He fought more than sixty duels.
+2. He never lost one. (по его собственным словам)
+3. Then he put down his swords and moved into a cave.
+4. He picked up a brush. His advice was about water.
+5. 心を水になす / make your mind like water
+Кадры: мечи, лицо, со спины у водопада, кисть, вода с огоньком.
