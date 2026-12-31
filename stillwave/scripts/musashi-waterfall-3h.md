@@ -290,3 +290,4 @@ Co tydzień pojawia się tu nowa japońska muzyka zen. Zasubskrybuj, jeśli chce
 4. He picked up a brush. His advice was about water.
 5. 心を水になす / make your mind like water
 Кадры: мечи, лицо, со спины у водопада, кисть, вода с огоньком.
+- **Надпись на бумаге (31.12.2026), пользователю понравилась:** А `brush-mizu.jpg` (水) для шортса, Б `brush-kokoro-mizu.jpg` (心を水になす) для истории с George. Вписывать скриптом `assets/musashi-ink.py`, не генератором. В длинном видео лист чистый.
