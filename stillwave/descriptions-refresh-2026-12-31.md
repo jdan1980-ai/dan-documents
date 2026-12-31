@@ -109,9 +109,9 @@ This Japanese relaxing music session weaves shakuhachi, koto, and temple ambienc
 2:54:09 — What Was Hidden Becomes Plain
 2:57:52 — The Monk Turns Inward
 
-🎵 All music composed & produced by StillWave
+🎵 All music composed & produced by StillWave Zen
 
-#ZenMeditationMusic #Satori #JapaneseRelaxingMusic #DeepMeditationMusic #SpiritualAwakening #JapaneseAmbientMusic #Shakuhachi #KotoMusic #MindfulnessMusic #StillWave
+#ZenMeditationMusic #Satori #JapaneseRelaxingMusic #DeepMeditationMusic #SpiritualAwakening #JapaneseAmbientMusic #Shakuhachi #KotoMusic #MindfulnessMusic #StillWaveZen
 ```
 
 ## GAMAN (https://youtu.be/8t8QiNw4rEg)
@@ -172,9 +172,9 @@ Tracklist
 1:54:31 — After Everything, Still Here
 1:57:56 — The Stone Grows Warm
 
-🎵 All music composed & produced by StillWave
+🎵 All music composed & produced by StillWave Zen
 
-#JapaneseZenMusic #Gaman #StressReliefMusic #ShakuhachiMusic #FocusMusic #DeepWorkMusic #JapaneseAmbientMusic #MeditationMusic #SamuraiSpirit #StillWave
+#JapaneseZenMusic #Gaman #StressReliefMusic #ShakuhachiMusic #FocusMusic #DeepWorkMusic #JapaneseAmbientMusic #MeditationMusic #SamuraiSpirit #StillWaveZen
 ```
 
 ## KIRI (https://youtu.be/5DgN_T5TaLs)
@@ -200,10 +200,10 @@ Perfect for:
 ✦ Sleep & relaxation
 ✦ Yoga & breathing practice
 
-🎵 All music composed & produced by StillWave
+🎵 All music composed & produced by StillWave Zen
 💬 Where are you listening from? 🍃
 
-#JapaneseRelaxingMusic #BambooFluteMusic #ZenMeditation #StressReliefMusic #Shakuhachi #Kiri #JapaneseAmbientMusic #DeepFocusMusic #HealingMusic #StillWave
+#JapaneseRelaxingMusic #BambooFluteMusic #ZenMeditation #StressReliefMusic #Shakuhachi #Kiri #JapaneseAmbientMusic #DeepFocusMusic #HealingMusic #StillWaveZen
 ```
 
 ## NAGOMI (https://youtu.be/nnrqkIsmVjs)
@@ -267,10 +267,10 @@ This Japanese Zen music session weaves shakuhachi flute, soft koto, and ambient 
 🍵 Feel the ease. Let the world wait.
 🏠 Some places don't ask you to be anyone.
 
-🎵 All music composed & produced by StillWave
+🎵 All music composed & produced by StillWave Zen
 💬 Where are you listening from? Let us know in the comments
 
-#JapaneseRelaxingMusic #Nagomi #JapaneseZenMusic #CalmingMusic #ZenMeditationMusic #KotoMusic #Shakuhachi #InnerPeaceMusic #StressReliefMusic #StillWave
+#JapaneseRelaxingMusic #Nagomi #JapaneseZenMusic #CalmingMusic #ZenMeditationMusic #KotoMusic #Shakuhachi #InnerPeaceMusic #StressReliefMusic #StillWaveZen
 ```
 
 ## WABI-SABI (https://youtu.be/YE8jEtZMoxA)
@@ -328,7 +328,7 @@ Tracklist
 1:51:44 Whole Again, Differently
 1:57:10 The Shelf in Shadow
 
-🎵 All music composed & produced by StillWave
+🎵 All music composed & produced by StillWave Zen
 
-#WabiSabi #JapaneseRelaxingMusic #HealingMeditation #ZenMusic #LettingGoMusic #JapaneseAmbientMusic #KotoMusic #Shakuhachi #MindfulnessMusic #StillWave
+#WabiSabi #JapaneseRelaxingMusic #HealingMeditation #ZenMusic #LettingGoMusic #JapaneseAmbientMusic #KotoMusic #Shakuhachi #MindfulnessMusic #StillWaveZen
 ```
