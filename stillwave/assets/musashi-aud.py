@@ -11,10 +11,10 @@ X=[tr(x) for x in X];t=np.linspace(0,np.pi/2,n,dtype=np.float32)[:,None];c,q=np.
 cyc=[];st=[];pos=0
 for k,x in enumerate(X):                       # one closed cycle: every join, also last -> first, is a 3 s equal-power crossfade
     y=x[:-n].copy();prev=X[k-1][-n:];y[:n]=y[:n]*q+prev*c;st.append(pos/sr);cyc.append(y);pos+=len(y)
-C=np.concatenate(cyc);json.dump(dict(cycle=len(C)/sr,starts=st,ids=ids),open('tracks.json','w'));print('cycle',len(C)/sr,[round(a) for a in st])
+C=np.concatenate(cyc);json.dump(dict(cycle=len(C)/sr,starts=st,ids=ids),open('w/tracks.json','w'));print('cycle',len(C)/sr,[round(a) for a in st])
 L=rd('water-clean.wav');g=10**((-16-21-lu('water-clean.wav')[0])/20);L=L*g
 first=X[0][:n]*q                               # the very first entry has no previous track under it
-p=subprocess.Popen(f'ffmpeg -nostdin -v error -y -f f32le -ar {sr} -ac 2 -i - -af alimiter=limit=0.84:level=0 -c:a aac -b:a 192k v/audio.m4a'.split(),stdin=subprocess.PIPE)
+p=subprocess.Popen(f'ffmpeg -nostdin -v error -y -f f32le -ar {sr} -ac 2 -i - -af alimiter=limit=0.84:level=0 -c:a aac -b:a 160k w/audio.m4a'.split(),stdin=subprocess.PIPE)
 lead=6*sr;B=30*sr
 for a in range(0,TOT,B):
     i=np.arange(a,min(a+B,TOT));y=L[i%len(L)].copy();m=i>=lead;z=C[(i[m]-lead)%len(C)].copy()

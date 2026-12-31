@@ -117,3 +117,6 @@ Musashi spent his last years in a cave, writing instead of fighting. What are yo
 
 There's new music here every week and a sleep story set in old Japan. If you liked this one, press Hype under the video. It's free, but it only works for the first seven days.
 ```
+
+## Готовое видео (31.12.2026)
+`musashi-READY-3hours.mp4`, 3:00:00, 1080p 24 к/с, 450 МиБ, отправлено в чат. 8 кадров по 60 с, свеча мерцает, без наезда камеры: с наездом выходило 2,2 ГБ при лимите чата 500 МиБ. 7 треков KANE, круг 27:18. Скрипты `assets/musashi-cyc.py`, `musashi-aud.py`. Тексты: https://claude.ai/artifact/1aY2LH7YPRunKcePfPzfBw. Осталось: проверка прав после загрузки, шортс, переводы на 11 языков.
