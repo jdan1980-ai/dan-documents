@@ -55,3 +55,6 @@ Ultra-realistic cinematic close-up photograph, 16:9 horizontal, 4K. The hands of
 
 The paper is completely blank. Deep blacks, warm gold and cold silver blue, shallow depth of field, sharp focus on the brush tip, very still mood. Exactly two hands, one brush, no writing, no letters, no text, no watermark, no swords.
 ```
+
+## Кадры в `assets/musashi-frames/` (31.12.2026)
+back, left, side, outside, swords, wide: приняты, 2000 px. При сборке притемнить и охладить back, left, wide (дневной лес). `brush-left-hand.jpg`: Мусаси пишет левой рукой, нужен новый кадр с правой. Зеркалить нельзя: кимоно окажется запахнуто справа налево, так одевают умерших.
