@@ -22,6 +22,39 @@ function step1_check() {
   Logger.log('✅ Проверка закончена, ничего не менял.');
 }
 
+// Обходит все длинные видео канала и показывает, где нет переводов. Ничего не меняет
+function step0_all_videos() {
+  checkChannel_();
+  var list = 'UU' + CHANNEL.slice(2), token, ids = [], seen = {}, all = [], langs = Object.keys(NAMES);
+  do {
+    var r = YouTube.PlaylistItems.list('contentDetails', { playlistId: list, maxResults: 50, pageToken: token });
+    (r.items || []).forEach(function (x) {
+      var id = x.contentDetails.videoId;
+      if (!seen[id]) { seen[id] = 1; ids.push(id); }
+    });
+    token = r.nextPageToken;
+  } while (token);
+  for (var i = 0; i < ids.length; i += 50) {
+    var q = YouTube.Videos.list('snippet,localizations,contentDetails,statistics', { id: ids.slice(i, i + 50).join(','), maxResults: 50 });
+    (q.items || []).forEach(function (v) {
+      if (seconds_(v.contentDetails.duration) <= 240) return; // короткие пропускаем
+      var miss = langs.filter(function (l) { return !codes_(v.localizations || {}, l).length; });
+      all.push({ id: v.id, title: v.snippet.title, views: Number((v.statistics || {}).viewCount || 0), miss: miss });
+    });
+  }
+  all.sort(function (x, y) { return y.views - x.views; });
+  var bad = all.filter(function (x) { return x.miss.length; });
+  Logger.log('Длинных видео: ' + all.length + '. Все 11 языков есть у ' + (all.length - bad.length) + ', не хватает у ' + bad.length + '.');
+  bad.forEach(function (x) {
+    Logger.log(x.id + ' | ' + x.views + ' | нет: ' + (x.miss.length === 11 ? 'все' : x.miss.join(' ')) + ' | ' + x.title.slice(0, 60));
+  });
+  Logger.log('✅ Список закончен, ничего не менял.');
+}
+function seconds_(d) {
+  var m = /^P(?:(\d+)D)?T?(?:(\d+)H)?(?:(\d+)M)?(?:(\d+)S)?$/.exec(d || '') || [];
+  return (+m[1] || 0) * 86400 + (+m[2] || 0) * 3600 + (+m[3] || 0) * 60 + (+m[4] || 0);
+}
+
 // 2. Вставляют переводы
 function step2_tea_house() { putTranslations_('TEA_HOUSE'); }
 function step3_monk() { putTranslations_('MONK'); }
