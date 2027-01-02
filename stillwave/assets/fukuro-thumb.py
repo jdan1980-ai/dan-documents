@@ -18,13 +18,10 @@ def txt(d,s,f,cx,y,sp=0):
     return t
 L=Image.new('RGBA',c.size,(0,0,0,0));d=ImageDraw.Draw(L)
 cx=345
-f=ImageFont.truetype(W+'YujiBoku-Regular.ttf',400)
-for k,ch in enumerate('梟'):
-    b=d.textbbox((0,0),ch,font=f);d.text((cx-(b[0]+b[2])/2,110+k*270-b[1]),ch,font=f,fill='white')
-    print(ch,b)
-print('name w',txt(d,'FUKURO',ImageFont.truetype(serif,112),cx,606,14))
-d.line((cx-250,760,cx-24,760),fill='white',width=3);d.line((cx+24,760,cx+250,760),fill='white',width=3);d.ellipse((cx-8,752,cx+8,768),outline='white',width=3)
-print('sub w',txt(d,'SAMURAI MEDITATION MUSIC',ImageFont.truetype(serif,36),cx,790,3))
+# no kanji: the user asked to take it off (2 Jan 2027)
+print('name w',txt(d,'FUKURO',ImageFont.truetype(serif,124),cx,408,10))
+d.line((cx-255,580,cx-24,580),fill='white',width=3);d.line((cx+24,580,cx+255,580),fill='white',width=3);d.ellipse((cx-8,572,cx+8,588),outline='white',width=3)
+print('sub w',txt(d,'SAMURAI MEDITATION MUSIC',ImageFont.truetype(serif,35),cx,612,3))
 sh=Image.new('RGBA',c.size,(0,0,0,0));sh.paste((0,0,0,230),mask=L.split()[3]);sh=sh.filter(ImageFilter.GaussianBlur(12))
 c=c.convert('RGBA');c.alpha_composite(sh);c.alpha_composite(L);c=c.convert('RGB')
 c.save(W+'fukuro-thumb.jpg',quality=92)
