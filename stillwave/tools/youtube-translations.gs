@@ -1,10 +1,11 @@
 /**
  * StillWave Zen: вставка переводов названия и описания.
- * Добавляет только те языки, которых у видео ещё нет.
- * Английское название, описание и теги остаются прежними.
+ * Ставит наши тексты на 11 языков. Машинные переводы на этих языках заменяет нашими.
+ * Остальные языки, английское название, описание и теги остаются прежними.
  */
 var CHANNEL = 'UC188FjOT6tivjPOPfZ69s7Q';
-var SAME = { pt: ['pt', 'pt-BR'], he: ['he', 'iw'], id: ['id', 'in'] };
+var SAME = { he: ['he', 'iw'], id: ['id', 'in'] };
+var PUT = { pt: 'pt-BR' };
 var NAMES = { ja: 'японский', es: 'испанский', pt: 'португальский', ko: 'корейский', de: 'немецкий',
   fr: 'французский', ru: 'русский', id: 'индонезийский', pl: 'польский', he: 'иврит', uk: 'украинский' };
 
@@ -12,23 +13,26 @@ var NAMES = { ja: 'японский', es: 'испанский', pt: 'порту�
 function step1_check() {
   checkChannel_();
   for (var key in VIDEOS) {
-    var v = getVideo_(VIDEOS[key].id), miss = missing_(v, VIDEOS[key].texts);
+    var v = getVideo_(VIDEOS[key].id), p = plan_(v, VIDEOS[key].texts);
     Logger.log('🎬 ' + v.snippet.title);
-    Logger.log('   Уже стоят (коды): ' + (Object.keys(v.localizations || {}).join(', ') || 'ничего'));
-    Logger.log(miss.length ? '   Не хватает: ' + miss.map(name_).join(', ') : '   Все 11 языков уже стоят');
+    Logger.log('   Наши тексты стоят: ' + (11 - p.add.length - p.swap.length) + ' из 11');
+    if (p.add.length) Logger.log('   Нужно добавить: ' + p.add.map(name_).join(', '));
+    if (p.swap.length) Logger.log('   Стоит другой текст, заменю: ' + p.swap.map(name_).join(', '));
   }
   Logger.log('✅ Проверка закончена, ничего не менял.');
 }
 
-// 2. Вставляет переводы
-function step2_musashi() { addTranslations_('MUSASHI'); }
-function step3_potter() { addTranslations_('POTTER'); }
+// 2. Вставляют переводы
+function step2_tea_house() { putTranslations_('TEA_HOUSE'); }
+function step3_monk() { putTranslations_('MONK'); }
+function step4_potter() { putTranslations_('POTTER'); }
+function step5_musashi() { putTranslations_('MUSASHI'); }
 
-function addTranslations_(key) {
+function putTranslations_(key) {
   checkChannel_();
-  var texts = VIDEOS[key].texts, v = getVideo_(VIDEOS[key].id), miss = missing_(v, texts);
+  var texts = VIDEOS[key].texts, v = getVideo_(VIDEOS[key].id), p = plan_(v, texts), todo = p.add.concat(p.swap);
   Logger.log('🎬 ' + v.snippet.title);
-  if (!miss.length) { Logger.log('✅ Все 11 языков уже стоят, менять нечего.'); return; }
+  if (!todo.length) { Logger.log('✅ Наши тексты уже стоят на всех 11 языках, менять нечего.'); return; }
 
   // YouTube принимает переводы, только если у видео указан язык названия.
   var body = { id: v.id, localizations: {} }, parts = 'localizations', s = v.snippet;
@@ -38,27 +42,55 @@ function addTranslations_(key) {
     if (s.tags) body.snippet.tags = s.tags;
     if (s.defaultAudioLanguage) body.snippet.defaultAudioLanguage = s.defaultAudioLanguage;
   }
-  var old = v.localizations || {};
-  for (var c in old) body.localizations[c] = old[c];
-  miss.forEach(function (c) {
-    body.localizations[c === 'pt' ? 'pt-BR' : c] = { title: texts[c][0], description: texts[c][1] };
+  var old = v.localizations || {}, c;
+  for (c in old) body.localizations[c] = old[c];
+  todo.forEach(function (l) {
+    var text = { title: texts[l][0], description: texts[l][1] }, codes = codes_(old, l);
+    codes.forEach(function (x) {
+      if (!ours_(old[x], texts[l])) Logger.log('   Было (' + x + '): ' + old[x].title);
+      body.localizations[x] = text;
+    });
+    if (!hasMain_(codes, l)) body.localizations[PUT[l] || l] = text;
   });
-  var answer = YouTube.Videos.update(body, parts);
-  Logger.log('Ответ YouTube, языки: ' + (Object.keys((answer && answer.localizations) || {}).join(', ') || 'не указаны'));
+  YouTube.Videos.update(body, parts);
 
-  // Перечитываем видео с YouTube и сверяем
-  var now = getVideo_(v.id), left = missing_(now, texts);
-  for (var i = 0; i < 8 && left.length; i++) { // YouTube обновляет данные не сразу
-    Utilities.sleep(5000);
-    now = getVideo_(v.id); left = missing_(now, texts);
-  }
-  var same = now.snippet.title === s.title && now.snippet.description === s.description &&
-    (now.snippet.tags || []).slice().sort().join('|') === (s.tags || []).slice().sort().join('|');
-  var done = miss.filter(function (c) { return left.indexOf(c) < 0; });
-  Logger.log('Добавлено: ' + (done.map(name_).join(', ') || 'ничего'));
+  // Перечитываем видео с YouTube и сверяем. YouTube обновляет данные не сразу.
+  var now, q, left, i = 0;
+  do {
+    if (i) Utilities.sleep(5000);
+    now = getVideo_(v.id); q = plan_(now, texts); left = q.add.concat(q.swap);
+  } while (left.length && ++i < 9);
+  var tags = function (x) { return (x.tags || []).slice().sort().join('|'); };
+  var same = now.snippet.title === s.title && now.snippet.description === s.description && tags(now.snippet) === tags(s);
+  var done = todo.filter(function (l) { return left.indexOf(l) < 0; });
+  Logger.log('Поставлены наши тексты: ' + (done.map(name_).join(', ') || 'пока ничего'));
   if (left.length) Logger.log('⚠️ YouTube пока не показывает: ' + left.map(name_).join(', '));
   Logger.log(same ? 'Английские тексты и теги прежние.' : '⚠️ Английские тексты или теги отличаются, проверьте в Studio.');
   Logger.log(left.length || !same ? '⚠️ Пришлите снимок этого окна Claude.' : '✅ Готово.');
+}
+
+// Что добавить и что заменить
+function plan_(v, texts) {
+  var old = v.localizations || {}, r = { add: [], swap: [] };
+  Object.keys(texts).forEach(function (l) {
+    var codes = codes_(old, l);
+    if (codes.some(function (x) { return !ours_(old[x], texts[l]); })) r.swap.push(l);
+    else if (!hasMain_(codes, l)) r.add.push(l);
+  });
+  return r;
+}
+// Все варианты языка у видео: es, es-US, es-ES и так далее
+function codes_(old, l) {
+  var base = SAME[l] || [l];
+  return Object.keys(old).filter(function (x) { return base.indexOf(x.split('-')[0]) >= 0; });
+}
+function hasMain_(codes, l) {
+  var main = (SAME[l] || [l]).concat(PUT[l] || []);
+  return codes.some(function (x) { return main.indexOf(x) >= 0; });
+}
+function ours_(have, text) {
+  var f = function (x) { return String(x || '').replace(/\s+/g, ''); };
+  return f(have.title) === f(text[0]) && f(have.description) === f(text[1]);
 }
 
 function checkChannel_() {
@@ -72,17 +104,109 @@ function getVideo_(id) {
   if (!r.items || !r.items.length) throw new Error('Не нашёл видео ' + id + '. Ничего не менял.');
   return r.items[0];
 }
-function missing_(v, texts) {
-  var have = Object.keys(v.localizations || {});
-  return Object.keys(texts).filter(function (c) {
-    return !(SAME[c] || [c]).some(function (x) { return have.indexOf(x) >= 0; });
-  });
-}
 function name_(c) { return NAMES[c] || c; }
 
 // Тексты переводов
 
 var VIDEOS = {
+ "TEA_HOUSE": {
+  "id": "p7bLRxMcOW4",
+  "texts": {
+   "ja": [
+    "眠れる仏教の物語 雨の夜、京都の茶屋で|大人のための睡眠朗読(英語)1時間",
+    "1760年代の京都。茶屋のおキクは、最後の客が帰ったあと、毎晩お茶をもう一杯いれて窓辺に置きます。三十年続けているのに、誰のための一杯なのか思い出せません。ある晩、新しく入った娘がそれを尋ねました。\n\n静かな声とやさしい雨音でお届けする、約1時間の大人のための眠りの物語です。音楽はありません。3分ほどで画面はほとんど暗くなるので、枕元に置いたままでも大丈夫です。朗読は英語、英語字幕付きです。\n\n毎週新しい物語を公開しています。チャンネル登録をお願いします。\n\n#睡眠用 #雨音 #sleepstory #zenstories"
+   ],
+   "es": [
+    "Cuento Budista para Dormir con Lluvia | La Taza que Nadie Vino a Buscar (1 Hora, en Inglés)",
+    "Kioto, hacia 1760. Cada noche, cuando se va el último cliente, Okiku sirve una taza de té de más y la deja junto a la ventana. Lleva treinta años haciéndolo y ya no recuerda para quién es. Hasta que la chica nueva se lo pregunta.\n\nEs un cuento para adultos de una hora, con una sola voz tranquila y lluvia suave de fondo. No hay música. A los tres minutos la pantalla se queda casi a oscuras, así que puedes dejarlo puesto junto a la cama. La narración está en inglés, con subtítulos en inglés.\n\nHay un cuento nuevo cada semana. Suscríbete si quieres escuchar el siguiente.\n\n#cuentosparadormir #lluviaparadormir #sleepstory #zenstories"
+   ],
+   "pt": [
+    "História Budista para Dormir com Chuva | A Xícara que Ninguém Veio Buscar (1 Hora, em Inglês)",
+    "Quioto, por volta de 1760. Toda noite, depois que o último cliente vai embora, Okiku serve uma xícara de chá a mais e a deixa perto da janela. Faz isso há trinta anos e já não lembra para quem é. Até que a moça nova pergunta.\n\nÉ uma história para adultos, com uma hora de duração, uma única voz calma e chuva leve ao fundo. Não tem música. Depois de uns três minutos a tela fica quase escura, então dá para deixar ao lado da cama. A narração é em inglês, com legendas em inglês.\n\nTem história nova toda semana. Se inscreva para ouvir a próxima.\n\n#historiasparadormir #chuvaparadormir #sleepstory #zenstories"
+   ],
+   "ko": [
+    "비 오는 밤 듣는 불교 수면 동화 | 아무도 찾지 않은 찻잔 (영어 낭독, 1시간)",
+    "1760년대 교토의 작은 찻집. 오키쿠는 매일 밤 마지막 손님이 떠나면 차를 한 잔 더 따라 창가에 놓아둡니다. 삼십 년째 하는 일인데 누구를 위한 잔인지 기억나지 않습니다. 어느 날 새로 온 아이가 그걸 물어봅니다.\n\n차분한 목소리와 잔잔한 빗소리로 들려주는 한 시간짜리 어른들을 위한 수면 동화입니다. 음악은 없습니다. 3분쯤 지나면 화면이 거의 어두워지니 머리맡에 켜 두셔도 됩니다. 낭독은 영어이고 영어 자막이 있습니다.\n\n매주 새 이야기를 올립니다. 다음 이야기도 듣고 싶다면 구독해 주세요.\n\n#수면동화 #빗소리 #sleepstory #zenstories"
+   ],
+   "de": [
+    "Buddhistische Einschlafgeschichte mit Regen | Die Tasse, die niemand abholte (1 Std., Englisch)",
+    "Kyoto, um 1760. Jeden Abend, wenn der letzte Gast gegangen ist, schenkt Okiku eine Tasse Tee zu viel ein und stellt sie ans Fenster. Das macht sie seit dreißig Jahren und weiß nicht mehr, für wen. Dann fragt das neue Mädchen danach.\n\nEine Einschlafgeschichte für Erwachsene, eine Stunde lang, mit einer ruhigen Stimme und leisem Regen. Musik gibt es keine. Nach etwa drei Minuten wird das Bild fast dunkel, du kannst sie also neben dem Bett laufen lassen. Erzählt wird auf Englisch, mit englischen Untertiteln.\n\nJede Woche kommt eine neue Geschichte. Abonniere den Kanal, wenn du die nächste hören möchtest.\n\n#einschlafgeschichten #regengeräusche #sleepstory #zenstories"
+   ],
+   "fr": [
+    "Histoire Bouddhiste pour Dormir, Pluie | La Tasse que Nul n'est Venu Boire (1 H, en Anglais)",
+    "Kyoto, vers 1760. Chaque soir, une fois le dernier client parti, Okiku sert une tasse de thé de trop et la pose près de la fenêtre. Elle fait cela depuis trente ans et ne sait plus pour qui. Un soir, la nouvelle employée lui pose la question.\n\nC'est une histoire pour adultes d'une heure, avec une seule voix calme et une pluie légère. Il n'y a pas de musique. Au bout de trois minutes environ, l'écran devient presque noir : vous pouvez la laisser tourner près du lit. La narration est en anglais, avec des sous-titres anglais.\n\nIl y a une nouvelle histoire chaque semaine. Abonnez-vous pour écouter la prochaine.\n\n#histoirepourdormir #bruitdepluie #sleepstory #zenstories"
+   ],
+   "ru": [
+    "Буддийская история для сна под дождь | Чашка, за которой никто не пришёл (1 час, на английском)",
+    "Киото, 1760-е годы. Каждый вечер, проводив последнего гостя, Окику наливает лишнюю чашку чая и ставит её у окна. Она делает так тридцать лет и уже не помнит, для кого. А потом об этом спрашивает новая помощница.\n\nЭто история на ночь для взрослых, она идёт час. Один спокойный голос и тихий дождь, музыки нет. Минуты через три экран почти гаснет, так что видео можно оставить включённым у кровати. Рассказ на английском, есть английские субтитры.\n\nНовая история выходит каждую неделю. Подпишитесь, если хотите услышать следующую.\n\n#историидлясна #шумдождя #sleepstory #zenstories"
+   ],
+   "id": [
+    "Cerita Buddhis Pengantar Tidur dengan Hujan | Cangkir yang Tak Pernah Diambil (1 Jam, Inggris)",
+    "Kyoto, sekitar tahun 1760. Setiap malam, setelah tamu terakhir pulang, Okiku menuang satu cangkir teh lagi dan menaruhnya di dekat jendela. Sudah tiga puluh tahun ia melakukannya dan ia tak ingat lagi untuk siapa. Lalu gadis yang baru bekerja di sana bertanya.\n\nIni cerita pengantar tidur untuk orang dewasa, satu jam, dengan satu suara yang tenang dan hujan pelan. Tidak ada musik. Setelah sekitar tiga menit layar menjadi hampir gelap, jadi bisa dibiarkan menyala di samping tempat tidur. Narasinya berbahasa Inggris, dengan subtitle bahasa Inggris.\n\nAda cerita baru setiap minggu. Subscribe kalau ingin mendengar yang berikutnya.\n\n#ceritapengantartidur #suarahujan #sleepstory #zenstories"
+   ],
+   "pl": [
+    "Buddyjska Opowieść na Dobranoc z Deszczem | Czarka, po którą nikt nie przyszedł (1 h, po ang.)",
+    "Kioto, około 1760 roku. Co wieczór, gdy wyjdzie ostatni gość, Okiku nalewa o jedną czarkę herbaty za dużo i stawia ją przy oknie. Robi tak od trzydziestu lat i nie pamięta już, dla kogo. Aż pyta ją o to nowa pomocnica.\n\nTo opowieść na dobranoc dla dorosłych. Trwa godzinę, jest w niej jeden spokojny głos i cichy deszcz, a muzyki nie ma. Po około trzech minutach ekran robi się prawie ciemny, więc możesz zostawić ją włączoną przy łóżku. Narracja jest po angielsku, z angielskimi napisami.\n\nNowa opowieść pojawia się co tydzień. Zasubskrybuj, jeśli chcesz usłyszeć następną.\n\n#bajkinadobranoc #deszczdosnu #sleepstory #zenstories"
+   ],
+   "he": [
+    "סיפור בודהיסטי לשינה עם גשם | הכוס שאיש לא בא לקחת (שעה, באנגלית)",
+    "קיוטו, בסביבות 1760. בכל ערב, אחרי שאחרון האורחים הולך, אוקיקו מוזגת כוס תה אחת מיותרת ומניחה אותה ליד החלון. היא עושה את זה כבר שלושים שנה ולא זוכרת בשביל מי. ואז העובדת החדשה שואלת.\n\nזה סיפור לפני השינה למבוגרים, באורך שעה, עם קול אחד רגוע וגשם שקט ברקע. אין מוזיקה. אחרי בערך שלוש דקות המסך כמעט נחשך, אז אפשר להשאיר אותו דולק ליד המיטה. הקריינות באנגלית, עם כתוביות באנגלית.\n\nסיפור חדש עולה בכל שבוע. הירשמו לערוץ אם תרצו לשמוע את הבא.\n\n#סיפוריםלשינה #גשםלשינה #sleepstory #zenstories"
+   ],
+   "uk": [
+    "Буддійська історія для сну під дощ | Чашка, по яку ніхто не прийшов (1 година, англійською)",
+    "Кіото, 1760-ті роки. Щовечора, провівши останнього гостя, Окіку наливає зайву чашку чаю й ставить її біля вікна. Вона робить так тридцять років і вже не пам'ятає, для кого. Аж ось про це питає нова помічниця.\n\nЦе історія на ніч для дорослих, вона триває годину. Один спокійний голос і тихий дощ, музики немає. Хвилини за три екран майже гасне, тож відео можна залишити ввімкненим біля ліжка. Розповідь англійською, є англійські субтитри.\n\nНова історія виходить щотижня. Підпишіться, якщо хочете почути наступну.\n\n#історіїдлясну #шумдощу #sleepstory #zenstories"
+   ]
+  }
+ },
+ "MONK": {
+  "id": "kWwNaeWtcyM",
+  "texts": {
+   "ja": [
+    "眠れる仏教の物語 眠れない僧|大人のための睡眠朗読(英語)1時間",
+    "若い禅僧レンは、もう十九晩も眠っていません。老師は提灯を渡し、朝までにやり残したことがないか、寺を見回ってくるように言います。外にはもうひとり夜番がいるから、会ったらよろしく伝えてくれ、とも。\n\n静かな声だけで語る、約1時間の大人のための眠りの物語です。音楽はありません。3分ほどで画面はほとんど暗くなるので、枕元に置いたままでも大丈夫です。朗読は英語です。最後まで聴かなくてもかまいません。\n\n毎週新しい物語を公開しています。チャンネル登録をお願いします。\n\n#睡眠用 #禅 #sleepstory #zenstories"
+   ],
+   "es": [
+    "Cuento Budista para Dormir | El Monje que No Podía Dormir (1 Hora, en Inglés)",
+    "Ren, un joven monje zen, lleva diecinueve noches sin dormir. Su viejo maestro le da un farol y lo manda a recorrer el templo para ver qué queda por hacer antes del amanecer. Ahí fuera hay otro vigilante, le dice. Si lo encuentras, salúdalo de mi parte.\n\nEs un cuento para adultos de una hora, con una sola voz tranquila y sin música. A los tres minutos la pantalla se queda casi a oscuras, así que puedes dejarlo puesto junto a la cama. La narración está en inglés. No hace falta llegar al final.\n\nHay un cuento nuevo cada semana. Suscríbete si quieres escuchar el siguiente.\n\n#cuentosparadormir #budismo #sleepstory #zenstories"
+   ],
+   "pt": [
+    "História Budista para Dormir | O Monge que Não Conseguia Dormir (1 Hora, em Inglês)",
+    "Ren, um jovem monge zen, não dorme há dezenove noites. Seu velho mestre lhe entrega uma lanterna e o manda andar pelo templo para ver o que ainda falta fazer antes do amanhecer. Lá fora há outro vigia, avisa ele. Se o encontrar, mande lembranças minhas.\n\nÉ uma história para adultos, com uma hora de duração, uma única voz calma e nenhuma música. Depois de uns três minutos a tela fica quase escura, então dá para deixar ao lado da cama. A narração é em inglês. Não precisa chegar ao fim.\n\nTem história nova toda semana. Se inscreva para ouvir a próxima.\n\n#historiasparadormir #budismo #sleepstory #zenstories"
+   ],
+   "ko": [
+    "잠들기 전 듣는 불교 수면 동화 | 잠들지 못한 스님 (영어 낭독, 1시간)",
+    "젊은 선승 렌은 열아홉 밤째 잠을 이루지 못했습니다. 늙은 스승은 등불을 건네며 아침이 오기 전에 할 일이 남았는지 절을 둘러보라고 합니다. 밖에 야경꾼이 한 사람 더 있으니 만나거든 안부를 전해 달라고도 합니다.\n\n차분한 목소리 하나로 들려주는 한 시간짜리 어른들을 위한 수면 동화입니다. 음악은 없습니다. 3분쯤 지나면 화면이 거의 어두워지니 머리맡에 켜 두셔도 됩니다. 낭독은 영어입니다. 끝까지 듣지 않으셔도 괜찮습니다.\n\n매주 새 이야기를 올립니다. 다음 이야기도 듣고 싶다면 구독해 주세요.\n\n#수면동화 #불교 #sleepstory #zenstories"
+   ],
+   "de": [
+    "Buddhistische Einschlafgeschichte | Der Mönch, der nicht schlafen konnte (1 Std., Englisch)",
+    "Ren, ein junger Zen-Mönch, hat seit neunzehn Nächten nicht geschlafen. Sein alter Lehrer drückt ihm eine Laterne in die Hand und schickt ihn durch den Tempel. Er soll nachsehen, was bis zum Morgen noch zu tun ist. Da draußen ist noch ein Wächter, sagt er. Wenn du ihn triffst, grüß ihn von mir.\n\nEine Einschlafgeschichte für Erwachsene, eine Stunde lang, mit einer ruhigen Stimme und ohne Musik. Nach etwa drei Minuten wird das Bild fast dunkel, du kannst sie also neben dem Bett laufen lassen. Erzählt wird auf Englisch. Bis zum Ende musst du nicht wach bleiben.\n\nJede Woche kommt eine neue Geschichte. Abonniere den Kanal, wenn du die nächste hören möchtest.\n\n#einschlafgeschichten #buddhismus #sleepstory #zenstories"
+   ],
+   "fr": [
+    "Histoire Bouddhiste pour Dormir | Le Moine qui ne Pouvait pas Dormir (1 Heure, en Anglais)",
+    "Ren, un jeune moine zen, n'a pas dormi depuis dix-neuf nuits. Son vieux maître lui donne une lanterne et l'envoie faire le tour du temple pour voir ce qu'il reste à faire avant le matin. Il y a un autre veilleur dehors, ajoute-t-il. Si tu le croises, salue-le de ma part.\n\nC'est une histoire pour adultes d'une heure, avec une seule voix calme et sans musique. Au bout de trois minutes environ, l'écran devient presque noir : vous pouvez la laisser tourner près du lit. La narration est en anglais. Inutile d'aller jusqu'au bout.\n\nIl y a une nouvelle histoire chaque semaine. Abonnez-vous pour écouter la prochaine.\n\n#histoirepourdormir #bouddhisme #sleepstory #zenstories"
+   ],
+   "ru": [
+    "Буддийская история для сна | Монах, который не мог заснуть (1 час, на английском)",
+    "Молодой дзенский монах Рэн не спит уже девятнадцать ночей. Старый учитель даёт ему фонарь и отправляет обойти храм: посмотреть, что ещё нужно сделать до утра. Там ходит ещё один сторож, говорит он. Встретишь, передай от меня привет.\n\nЭто история на ночь для взрослых, она идёт час. Один спокойный голос, без музыки. Минуты через три экран почти гаснет, так что видео можно оставить включённым у кровати. Рассказ на английском. Дослушивать до конца не обязательно.\n\nНовая история выходит каждую неделю. Подпишитесь, если хотите услышать следующую.\n\n#историидлясна #буддизм #sleepstory #zenstories"
+   ],
+   "id": [
+    "Cerita Buddhis Pengantar Tidur | Biksu yang Tak Bisa Tidur (1 Jam, Bahasa Inggris)",
+    "Ren, seorang biksu Zen muda, sudah sembilan belas malam tidak tidur. Gurunya yang tua memberinya lentera dan menyuruhnya berkeliling kuil untuk melihat apa yang masih harus dikerjakan sebelum pagi. Di luar sana ada penjaga malam yang lain, katanya. Kalau bertemu, sampaikan salamku.\n\nIni cerita pengantar tidur untuk orang dewasa, satu jam, dengan satu suara yang tenang dan tanpa musik. Setelah sekitar tiga menit layar menjadi hampir gelap, jadi bisa dibiarkan menyala di samping tempat tidur. Narasinya berbahasa Inggris. Tidak perlu mendengarkan sampai selesai.\n\nAda cerita baru setiap minggu. Subscribe kalau ingin mendengar yang berikutnya.\n\n#ceritapengantartidur #buddhisme #sleepstory #zenstories"
+   ],
+   "pl": [
+    "Buddyjska Opowieść na Dobranoc | Mnich, który nie mógł zasnąć (1 Godzina, po Angielsku)",
+    "Ren, młody mnich zen, nie śpi już od dziewiętnastu nocy. Stary nauczyciel daje mu latarnię i każe obejść świątynię, żeby sprawdził, co jeszcze trzeba zrobić przed świtem. Jest tam jeszcze jeden stróż, mówi. Jeśli go spotkasz, pozdrów go ode mnie.\n\nTo opowieść na dobranoc dla dorosłych. Trwa godzinę, jest w niej jeden spokojny głos i nie ma muzyki. Po około trzech minutach ekran robi się prawie ciemny, więc możesz zostawić ją włączoną przy łóżku. Narracja jest po angielsku. Nie trzeba słuchać do końca.\n\nNowa opowieść pojawia się co tydzień. Zasubskrybuj, jeśli chcesz usłyszeć następną.\n\n#bajkinadobranoc #buddyzm #sleepstory #zenstories"
+   ],
+   "he": [
+    "סיפור בודהיסטי לשינה | הנזיר שלא הצליח להירדם (שעה, באנגלית)",
+    "רן, נזיר זן צעיר, לא ישן כבר תשעה עשר לילות. המורה הזקן שלו נותן לו פנס ושולח אותו להסתובב במקדש ולבדוק מה עוד צריך לעשות לפני הבוקר. יש שם בחוץ עוד שומר, הוא אומר. אם תפגוש אותו, מסור לו דרישת שלום.\n\nזה סיפור לפני השינה למבוגרים, באורך שעה, עם קול אחד רגוע ובלי מוזיקה. אחרי בערך שלוש דקות המסך כמעט נחשך, אז אפשר להשאיר אותו דולק ליד המיטה. הקריינות באנגלית. לא חייבים להגיע לסוף.\n\nסיפור חדש עולה בכל שבוע. הירשמו לערוץ אם תרצו לשמוע את הבא.\n\n#סיפוריםלשינה #בודהיזם #sleepstory #zenstories"
+   ],
+   "uk": [
+    "Буддійська історія для сну | Монах, який не міг заснути (1 година, англійською)",
+    "Молодий дзенський монах Рен не спить уже дев'ятнадцять ночей. Старий учитель дає йому ліхтар і посилає обійти храм: подивитися, що ще треба зробити до ранку. Там ходить ще один сторож, каже він. Зустрінеш, передай від мене вітання.\n\nЦе історія на ніч для дорослих, вона триває годину. Один спокійний голос, без музики. Хвилини за три екран майже гасне, тож відео можна залишити ввімкненим біля ліжка. Розповідь англійською. Дослухати до кінця не обов'язково.\n\nНова історія виходить щотижня. Підпишіться, якщо хочете почути наступну.\n\n#історіїдлясну #буддизм #sleepstory #zenstories"
+   ]
+  }
+ },
  "MUSASHI": {
   "id": "s3Lx5k_mCGs",
   "texts": {

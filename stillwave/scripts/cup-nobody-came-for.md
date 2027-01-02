@@ -1286,3 +1286,181 @@ One poem for every cup
 ```
 Known as Baisaō, "the old tea seller", he left his temple and sold tea around Kyoto. His sign said, more or less: any price from a hundred gold pieces down to half a coin. Drink for free if you like. I'm only sorry I can't let you have it for less. He turns up in this week's sleep story.
 ```
+
+## Translations (11 языков: название + короткое описание)
+
+### Japanese (ja)
+
+```
+眠れる仏教の物語 雨の夜、京都の茶屋で|大人のための睡眠朗読(英語)1時間
+```
+
+```
+1760年代の京都。茶屋のおキクは、最後の客が帰ったあと、毎晩お茶をもう一杯いれて窓辺に置きます。三十年続けているのに、誰のための一杯なのか思い出せません。ある晩、新しく入った娘がそれを尋ねました。
+
+静かな声とやさしい雨音でお届けする、約1時間の大人のための眠りの物語です。音楽はありません。3分ほどで画面はほとんど暗くなるので、枕元に置いたままでも大丈夫です。朗読は英語、英語字幕付きです。
+
+毎週新しい物語を公開しています。チャンネル登録をお願いします。
+
+#睡眠用 #雨音 #sleepstory #zenstories
+```
+
+### Spanish (es)
+
+```
+Cuento Budista para Dormir con Lluvia | La Taza que Nadie Vino a Buscar (1 Hora, en Inglés)
+```
+
+```
+Kioto, hacia 1760. Cada noche, cuando se va el último cliente, Okiku sirve una taza de té de más y la deja junto a la ventana. Lleva treinta años haciéndolo y ya no recuerda para quién es. Hasta que la chica nueva se lo pregunta.
+
+Es un cuento para adultos de una hora, con una sola voz tranquila y lluvia suave de fondo. No hay música. A los tres minutos la pantalla se queda casi a oscuras, así que puedes dejarlo puesto junto a la cama. La narración está en inglés, con subtítulos en inglés.
+
+Hay un cuento nuevo cada semana. Suscríbete si quieres escuchar el siguiente.
+
+#cuentosparadormir #lluviaparadormir #sleepstory #zenstories
+```
+
+### Portuguese (pt)
+
+```
+História Budista para Dormir com Chuva | A Xícara que Ninguém Veio Buscar (1 Hora, em Inglês)
+```
+
+```
+Quioto, por volta de 1760. Toda noite, depois que o último cliente vai embora, Okiku serve uma xícara de chá a mais e a deixa perto da janela. Faz isso há trinta anos e já não lembra para quem é. Até que a moça nova pergunta.
+
+É uma história para adultos, com uma hora de duração, uma única voz calma e chuva leve ao fundo. Não tem música. Depois de uns três minutos a tela fica quase escura, então dá para deixar ao lado da cama. A narração é em inglês, com legendas em inglês.
+
+Tem história nova toda semana. Se inscreva para ouvir a próxima.
+
+#historiasparadormir #chuvaparadormir #sleepstory #zenstories
+```
+
+### Korean (ko)
+
+```
+비 오는 밤 듣는 불교 수면 동화 | 아무도 찾지 않은 찻잔 (영어 낭독, 1시간)
+```
+
+```
+1760년대 교토의 작은 찻집. 오키쿠는 매일 밤 마지막 손님이 떠나면 차를 한 잔 더 따라 창가에 놓아둡니다. 삼십 년째 하는 일인데 누구를 위한 잔인지 기억나지 않습니다. 어느 날 새로 온 아이가 그걸 물어봅니다.
+
+차분한 목소리와 잔잔한 빗소리로 들려주는 한 시간짜리 어른들을 위한 수면 동화입니다. 음악은 없습니다. 3분쯤 지나면 화면이 거의 어두워지니 머리맡에 켜 두셔도 됩니다. 낭독은 영어이고 영어 자막이 있습니다.
+
+매주 새 이야기를 올립니다. 다음 이야기도 듣고 싶다면 구독해 주세요.
+
+#수면동화 #빗소리 #sleepstory #zenstories
+```
+
+### German (de)
+
+```
+Buddhistische Einschlafgeschichte mit Regen | Die Tasse, die niemand abholte (1 Std., Englisch)
+```
+
+```
+Kyoto, um 1760. Jeden Abend, wenn der letzte Gast gegangen ist, schenkt Okiku eine Tasse Tee zu viel ein und stellt sie ans Fenster. Das macht sie seit dreißig Jahren und weiß nicht mehr, für wen. Dann fragt das neue Mädchen danach.
+
+Eine Einschlafgeschichte für Erwachsene, eine Stunde lang, mit einer ruhigen Stimme und leisem Regen. Musik gibt es keine. Nach etwa drei Minuten wird das Bild fast dunkel, du kannst sie also neben dem Bett laufen lassen. Erzählt wird auf Englisch, mit englischen Untertiteln.
+
+Jede Woche kommt eine neue Geschichte. Abonniere den Kanal, wenn du die nächste hören möchtest.
+
+#einschlafgeschichten #regengeräusche #sleepstory #zenstories
+```
+
+### French (fr)
+
+```
+Histoire Bouddhiste pour Dormir, Pluie | La Tasse que Nul n'est Venu Boire (1 H, en Anglais)
+```
+
+```
+Kyoto, vers 1760. Chaque soir, une fois le dernier client parti, Okiku sert une tasse de thé de trop et la pose près de la fenêtre. Elle fait cela depuis trente ans et ne sait plus pour qui. Un soir, la nouvelle employée lui pose la question.
+
+C'est une histoire pour adultes d'une heure, avec une seule voix calme et une pluie légère. Il n'y a pas de musique. Au bout de trois minutes environ, l'écran devient presque noir : vous pouvez la laisser tourner près du lit. La narration est en anglais, avec des sous-titres anglais.
+
+Il y a une nouvelle histoire chaque semaine. Abonnez-vous pour écouter la prochaine.
+
+#histoirepourdormir #bruitdepluie #sleepstory #zenstories
+```
+
+### Russian (ru)
+
+```
+Буддийская история для сна под дождь | Чашка, за которой никто не пришёл (1 час, на английском)
+```
+
+```
+Киото, 1760-е годы. Каждый вечер, проводив последнего гостя, Окику наливает лишнюю чашку чая и ставит её у окна. Она делает так тридцать лет и уже не помнит, для кого. А потом об этом спрашивает новая помощница.
+
+Это история на ночь для взрослых, она идёт час. Один спокойный голос и тихий дождь, музыки нет. Минуты через три экран почти гаснет, так что видео можно оставить включённым у кровати. Рассказ на английском, есть английские субтитры.
+
+Новая история выходит каждую неделю. Подпишитесь, если хотите услышать следующую.
+
+#историидлясна #шумдождя #sleepstory #zenstories
+```
+
+### Indonesian (id)
+
+```
+Cerita Buddhis Pengantar Tidur dengan Hujan | Cangkir yang Tak Pernah Diambil (1 Jam, Inggris)
+```
+
+```
+Kyoto, sekitar tahun 1760. Setiap malam, setelah tamu terakhir pulang, Okiku menuang satu cangkir teh lagi dan menaruhnya di dekat jendela. Sudah tiga puluh tahun ia melakukannya dan ia tak ingat lagi untuk siapa. Lalu gadis yang baru bekerja di sana bertanya.
+
+Ini cerita pengantar tidur untuk orang dewasa, satu jam, dengan satu suara yang tenang dan hujan pelan. Tidak ada musik. Setelah sekitar tiga menit layar menjadi hampir gelap, jadi bisa dibiarkan menyala di samping tempat tidur. Narasinya berbahasa Inggris, dengan subtitle bahasa Inggris.
+
+Ada cerita baru setiap minggu. Subscribe kalau ingin mendengar yang berikutnya.
+
+#ceritapengantartidur #suarahujan #sleepstory #zenstories
+```
+
+### Hebrew (he)
+
+```
+סיפור בודהיסטי לשינה עם גשם | הכוס שאיש לא בא לקחת (שעה, באנגלית)
+```
+
+```
+קיוטו, בסביבות 1760. בכל ערב, אחרי שאחרון האורחים הולך, אוקיקו מוזגת כוס תה אחת מיותרת ומניחה אותה ליד החלון. היא עושה את זה כבר שלושים שנה ולא זוכרת בשביל מי. ואז העובדת החדשה שואלת.
+
+זה סיפור לפני השינה למבוגרים, באורך שעה, עם קול אחד רגוע וגשם שקט ברקע. אין מוזיקה. אחרי בערך שלוש דקות המסך כמעט נחשך, אז אפשר להשאיר אותו דולק ליד המיטה. הקריינות באנגלית, עם כתוביות באנגלית.
+
+סיפור חדש עולה בכל שבוע. הירשמו לערוץ אם תרצו לשמוע את הבא.
+
+#סיפוריםלשינה #גשםלשינה #sleepstory #zenstories
+```
+
+### Polish (pl)
+
+```
+Buddyjska Opowieść na Dobranoc z Deszczem | Czarka, po którą nikt nie przyszedł (1 h, po ang.)
+```
+
+```
+Kioto, około 1760 roku. Co wieczór, gdy wyjdzie ostatni gość, Okiku nalewa o jedną czarkę herbaty za dużo i stawia ją przy oknie. Robi tak od trzydziestu lat i nie pamięta już, dla kogo. Aż pyta ją o to nowa pomocnica.
+
+To opowieść na dobranoc dla dorosłych. Trwa godzinę, jest w niej jeden spokojny głos i cichy deszcz, a muzyki nie ma. Po około trzech minutach ekran robi się prawie ciemny, więc możesz zostawić ją włączoną przy łóżku. Narracja jest po angielsku, z angielskimi napisami.
+
+Nowa opowieść pojawia się co tydzień. Zasubskrybuj, jeśli chcesz usłyszeć następną.
+
+#bajkinadobranoc #deszczdosnu #sleepstory #zenstories
+```
+
+### Ukrainian (uk)
+
+```
+Буддійська історія для сну під дощ | Чашка, по яку ніхто не прийшов (1 година, англійською)
+```
+
+```
+Кіото, 1760-ті роки. Щовечора, провівши останнього гостя, Окіку наливає зайву чашку чаю й ставить її біля вікна. Вона робить так тридцять років і вже не пам'ятає, для кого. Аж ось про це питає нова помічниця.
+
+Це історія на ніч для дорослих, вона триває годину. Один спокійний голос і тихий дощ, музики немає. Хвилини за три екран майже гасне, тож відео можна залишити ввімкненим біля ліжка. Розповідь англійською, є англійські субтитри.
+
+Нова історія виходить щотижня. Підпишіться, якщо хочете почути наступну.
+
+#історіїдлясну #шумдощу #sleepstory #zenstories
+```

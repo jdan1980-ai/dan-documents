@@ -1204,3 +1204,181 @@ https://youtu.be/kWwNaeWtcyM
 Вывод: слушают долго, узкое место в показах и клике (название, обложка), а не в самой истории.
 
 **Для сравнения, музыка TSURU (2 часа), около 5 дней после выхода, 2026-12-30:** 313 просмотров, 146 заинтересованных, 52,8 часа, показы 2400, CTR 4,4%, средняя продолжительность 20:58 (17%), +1 подписчик; новые зрители 71%, случайные 26%, постоянные 2%.
+
+## Translations (11 языков: название + короткое описание)
+
+### Japanese (ja)
+
+```
+眠れる仏教の物語 眠れない僧|大人のための睡眠朗読(英語)1時間
+```
+
+```
+若い禅僧レンは、もう十九晩も眠っていません。老師は提灯を渡し、朝までにやり残したことがないか、寺を見回ってくるように言います。外にはもうひとり夜番がいるから、会ったらよろしく伝えてくれ、とも。
+
+静かな声だけで語る、約1時間の大人のための眠りの物語です。音楽はありません。3分ほどで画面はほとんど暗くなるので、枕元に置いたままでも大丈夫です。朗読は英語です。最後まで聴かなくてもかまいません。
+
+毎週新しい物語を公開しています。チャンネル登録をお願いします。
+
+#睡眠用 #禅 #sleepstory #zenstories
+```
+
+### Spanish (es)
+
+```
+Cuento Budista para Dormir | El Monje que No Podía Dormir (1 Hora, en Inglés)
+```
+
+```
+Ren, un joven monje zen, lleva diecinueve noches sin dormir. Su viejo maestro le da un farol y lo manda a recorrer el templo para ver qué queda por hacer antes del amanecer. Ahí fuera hay otro vigilante, le dice. Si lo encuentras, salúdalo de mi parte.
+
+Es un cuento para adultos de una hora, con una sola voz tranquila y sin música. A los tres minutos la pantalla se queda casi a oscuras, así que puedes dejarlo puesto junto a la cama. La narración está en inglés. No hace falta llegar al final.
+
+Hay un cuento nuevo cada semana. Suscríbete si quieres escuchar el siguiente.
+
+#cuentosparadormir #budismo #sleepstory #zenstories
+```
+
+### Portuguese (pt)
+
+```
+História Budista para Dormir | O Monge que Não Conseguia Dormir (1 Hora, em Inglês)
+```
+
+```
+Ren, um jovem monge zen, não dorme há dezenove noites. Seu velho mestre lhe entrega uma lanterna e o manda andar pelo templo para ver o que ainda falta fazer antes do amanhecer. Lá fora há outro vigia, avisa ele. Se o encontrar, mande lembranças minhas.
+
+É uma história para adultos, com uma hora de duração, uma única voz calma e nenhuma música. Depois de uns três minutos a tela fica quase escura, então dá para deixar ao lado da cama. A narração é em inglês. Não precisa chegar ao fim.
+
+Tem história nova toda semana. Se inscreva para ouvir a próxima.
+
+#historiasparadormir #budismo #sleepstory #zenstories
+```
+
+### Korean (ko)
+
+```
+잠들기 전 듣는 불교 수면 동화 | 잠들지 못한 스님 (영어 낭독, 1시간)
+```
+
+```
+젊은 선승 렌은 열아홉 밤째 잠을 이루지 못했습니다. 늙은 스승은 등불을 건네며 아침이 오기 전에 할 일이 남았는지 절을 둘러보라고 합니다. 밖에 야경꾼이 한 사람 더 있으니 만나거든 안부를 전해 달라고도 합니다.
+
+차분한 목소리 하나로 들려주는 한 시간짜리 어른들을 위한 수면 동화입니다. 음악은 없습니다. 3분쯤 지나면 화면이 거의 어두워지니 머리맡에 켜 두셔도 됩니다. 낭독은 영어입니다. 끝까지 듣지 않으셔도 괜찮습니다.
+
+매주 새 이야기를 올립니다. 다음 이야기도 듣고 싶다면 구독해 주세요.
+
+#수면동화 #불교 #sleepstory #zenstories
+```
+
+### German (de)
+
+```
+Buddhistische Einschlafgeschichte | Der Mönch, der nicht schlafen konnte (1 Std., Englisch)
+```
+
+```
+Ren, ein junger Zen-Mönch, hat seit neunzehn Nächten nicht geschlafen. Sein alter Lehrer drückt ihm eine Laterne in die Hand und schickt ihn durch den Tempel. Er soll nachsehen, was bis zum Morgen noch zu tun ist. Da draußen ist noch ein Wächter, sagt er. Wenn du ihn triffst, grüß ihn von mir.
+
+Eine Einschlafgeschichte für Erwachsene, eine Stunde lang, mit einer ruhigen Stimme und ohne Musik. Nach etwa drei Minuten wird das Bild fast dunkel, du kannst sie also neben dem Bett laufen lassen. Erzählt wird auf Englisch. Bis zum Ende musst du nicht wach bleiben.
+
+Jede Woche kommt eine neue Geschichte. Abonniere den Kanal, wenn du die nächste hören möchtest.
+
+#einschlafgeschichten #buddhismus #sleepstory #zenstories
+```
+
+### French (fr)
+
+```
+Histoire Bouddhiste pour Dormir | Le Moine qui ne Pouvait pas Dormir (1 Heure, en Anglais)
+```
+
+```
+Ren, un jeune moine zen, n'a pas dormi depuis dix-neuf nuits. Son vieux maître lui donne une lanterne et l'envoie faire le tour du temple pour voir ce qu'il reste à faire avant le matin. Il y a un autre veilleur dehors, ajoute-t-il. Si tu le croises, salue-le de ma part.
+
+C'est une histoire pour adultes d'une heure, avec une seule voix calme et sans musique. Au bout de trois minutes environ, l'écran devient presque noir : vous pouvez la laisser tourner près du lit. La narration est en anglais. Inutile d'aller jusqu'au bout.
+
+Il y a une nouvelle histoire chaque semaine. Abonnez-vous pour écouter la prochaine.
+
+#histoirepourdormir #bouddhisme #sleepstory #zenstories
+```
+
+### Russian (ru)
+
+```
+Буддийская история для сна | Монах, который не мог заснуть (1 час, на английском)
+```
+
+```
+Молодой дзенский монах Рэн не спит уже девятнадцать ночей. Старый учитель даёт ему фонарь и отправляет обойти храм: посмотреть, что ещё нужно сделать до утра. Там ходит ещё один сторож, говорит он. Встретишь, передай от меня привет.
+
+Это история на ночь для взрослых, она идёт час. Один спокойный голос, без музыки. Минуты через три экран почти гаснет, так что видео можно оставить включённым у кровати. Рассказ на английском. Дослушивать до конца не обязательно.
+
+Новая история выходит каждую неделю. Подпишитесь, если хотите услышать следующую.
+
+#историидлясна #буддизм #sleepstory #zenstories
+```
+
+### Indonesian (id)
+
+```
+Cerita Buddhis Pengantar Tidur | Biksu yang Tak Bisa Tidur (1 Jam, Bahasa Inggris)
+```
+
+```
+Ren, seorang biksu Zen muda, sudah sembilan belas malam tidak tidur. Gurunya yang tua memberinya lentera dan menyuruhnya berkeliling kuil untuk melihat apa yang masih harus dikerjakan sebelum pagi. Di luar sana ada penjaga malam yang lain, katanya. Kalau bertemu, sampaikan salamku.
+
+Ini cerita pengantar tidur untuk orang dewasa, satu jam, dengan satu suara yang tenang dan tanpa musik. Setelah sekitar tiga menit layar menjadi hampir gelap, jadi bisa dibiarkan menyala di samping tempat tidur. Narasinya berbahasa Inggris. Tidak perlu mendengarkan sampai selesai.
+
+Ada cerita baru setiap minggu. Subscribe kalau ingin mendengar yang berikutnya.
+
+#ceritapengantartidur #buddhisme #sleepstory #zenstories
+```
+
+### Hebrew (he)
+
+```
+סיפור בודהיסטי לשינה | הנזיר שלא הצליח להירדם (שעה, באנגלית)
+```
+
+```
+רן, נזיר זן צעיר, לא ישן כבר תשעה עשר לילות. המורה הזקן שלו נותן לו פנס ושולח אותו להסתובב במקדש ולבדוק מה עוד צריך לעשות לפני הבוקר. יש שם בחוץ עוד שומר, הוא אומר. אם תפגוש אותו, מסור לו דרישת שלום.
+
+זה סיפור לפני השינה למבוגרים, באורך שעה, עם קול אחד רגוע ובלי מוזיקה. אחרי בערך שלוש דקות המסך כמעט נחשך, אז אפשר להשאיר אותו דולק ליד המיטה. הקריינות באנגלית. לא חייבים להגיע לסוף.
+
+סיפור חדש עולה בכל שבוע. הירשמו לערוץ אם תרצו לשמוע את הבא.
+
+#סיפוריםלשינה #בודהיזם #sleepstory #zenstories
+```
+
+### Polish (pl)
+
+```
+Buddyjska Opowieść na Dobranoc | Mnich, który nie mógł zasnąć (1 Godzina, po Angielsku)
+```
+
+```
+Ren, młody mnich zen, nie śpi już od dziewiętnastu nocy. Stary nauczyciel daje mu latarnię i każe obejść świątynię, żeby sprawdził, co jeszcze trzeba zrobić przed świtem. Jest tam jeszcze jeden stróż, mówi. Jeśli go spotkasz, pozdrów go ode mnie.
+
+To opowieść na dobranoc dla dorosłych. Trwa godzinę, jest w niej jeden spokojny głos i nie ma muzyki. Po około trzech minutach ekran robi się prawie ciemny, więc możesz zostawić ją włączoną przy łóżku. Narracja jest po angielsku. Nie trzeba słuchać do końca.
+
+Nowa opowieść pojawia się co tydzień. Zasubskrybuj, jeśli chcesz usłyszeć następną.
+
+#bajkinadobranoc #buddyzm #sleepstory #zenstories
+```
+
+### Ukrainian (uk)
+
+```
+Буддійська історія для сну | Монах, який не міг заснути (1 година, англійською)
+```
+
+```
+Молодий дзенський монах Рен не спить уже дев'ятнадцять ночей. Старий учитель дає йому ліхтар і посилає обійти храм: подивитися, що ще треба зробити до ранку. Там ходить ще один сторож, каже він. Зустрінеш, передай від мене вітання.
+
+Це історія на ніч для дорослих, вона триває годину. Один спокійний голос, без музики. Хвилини за три екран майже гасне, тож відео можна залишити ввімкненим біля ліжка. Розповідь англійською. Дослухати до кінця не обов'язково.
+
+Нова історія виходить щотижня. Підпишіться, якщо хочете почути наступну.
+
+#історіїдлясну #буддизм #sleepstory #zenstories
+```
