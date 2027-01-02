@@ -27,6 +27,7 @@ function step2_tea_house() { putTranslations_('TEA_HOUSE'); }
 function step3_monk() { putTranslations_('MONK'); }
 function step4_potter() { putTranslations_('POTTER'); }
 function step5_musashi() { putTranslations_('MUSASHI'); }
+function step6_shika() { putTranslations_('SHIKA'); }
 
 function putTranslations_(key) {
   checkChannel_();
@@ -204,6 +205,55 @@ var VIDEOS = {
    "uk": [
     "Буддійська історія для сну | Монах, який не міг заснути (1 година, англійською)",
     "Молодий дзенський монах Рен не спить уже дев'ятнадцять ночей. Старий учитель дає йому ліхтар і посилає обійти храм: подивитися, що ще треба зробити до ранку. Там ходить ще один сторож, каже він. Зустрінеш, передай від мене вітання.\n\nЦе історія на ніч для дорослих, вона триває годину. Один спокійний голос, без музики. Хвилини за три екран майже гасне, тож відео можна залишити ввімкненим біля ліжка. Розповідь англійською. Дослухати до кінця не обов'язково.\n\nНова історія виходить щотижня. Підпишіться, якщо хочете почути наступну.\n\n#історіїдлясну #буддизм #sleepstory #zenstories"
+   ]
+  }
+ },
+ "SHIKA": {
+  "id": "Aip-RhENpnE",
+  "texts": {
+   "ja": [
+    "侍の瞑想音楽｜初雪の鹿 SHIKA（3時間）尺八と琴｜作業用・勉強用・睡眠用",
+    "初雪の杉林を、侍がひとりで歩いています。小川の向こうから、一頭の鹿がじっとこちらを見ています。侍は腰をおろし、ただ静かに待ちました。しばらくすると、鹿のほうからそばに来てくれました。\n\n尺八と琴のゆっくりした音楽を3時間。仕事や勉強のおともに、瞑想に、眠る前に。歌は入っていません。\n\n毎週、新しい和の禅音楽を公開しています。よかったらチャンネル登録してください。\n\n#作業用BGM #睡眠用BGM #samuraimusic #zenmusic"
+   ],
+   "es": [
+    "Música samurái para concentrarse y dormir | El ciervo y la primera nieve — SHIKA (3 horas)",
+    "Un samurái camina solo por un bosque de cedros con la primera nieve. Desde el otro lado del arroyo lo mira un ciervo. Él se sienta y se queda quieto, sin pedir nada. Al rato, el ciervo se acerca y se queda a su lado.\n\nTres horas de flauta shakuhachi y koto, muy tranquilas. Para trabajar, estudiar, meditar o dormir. Sin voces.\n\nCada semana hay música zen japonesa nueva. Suscríbete si quieres escuchar la próxima.\n\n#musicaparaestudiar #musicaparadormir #samuraimusic #zenmusic"
+   ],
+   "pt": [
+    "Música samurai para foco e sono | O cervo e a primeira neve — SHIKA (3 horas)",
+    "Um samurai caminha sozinho por uma floresta de cedros na primeira neve. Do outro lado do riacho, um cervo olha para ele. O samurai se senta e fica quieto, sem pedir nada. Depois de um tempo, o cervo chega perto e fica ao lado dele.\n\nTrês horas de flauta shakuhachi e koto, bem calmas. Para trabalhar, estudar, meditar ou dormir. Sem vocais.\n\nToda semana tem música zen japonesa nova. Se inscreva para ouvir a próxima.\n\n#musicaparaestudar #musicaparadormir #samuraimusic #zenmusic"
+   ],
+   "ko": [
+    "사무라이 명상 음악 | 첫눈과 사슴 SHIKA (3시간) 집중, 공부, 수면",
+    "첫눈이 내린 삼나무 숲을 사무라이가 혼자 걷고 있습니다. 개울 건너에서 사슴 한 마리가 그를 바라봅니다. 사무라이는 자리에 앉아 아무것도 바라지 않고 가만히 있습니다. 얼마 뒤 사슴이 다가와 곁에 섭니다.\n\n샤쿠하치와 고토로 만든 잔잔한 음악 3시간입니다. 일할 때, 공부할 때, 명상할 때, 잠들기 전에 틀어 두세요. 노래는 없습니다.\n\n매주 새로운 일본 선 음악이 올라옵니다. 다음 음악도 듣고 싶다면 구독해 주세요.\n\n#집중음악 #수면음악 #samuraimusic #zenmusic"
+   ],
+   "de": [
+    "Samurai-Musik zum Lernen & Einschlafen | Der Hirsch im ersten Schnee — SHIKA (3 Std.)",
+    "Ein Samurai geht allein durch einen Zedernwald, es ist der erste Schnee. Vom anderen Ufer des Bachs schaut ihm ein Hirsch zu. Er setzt sich hin, bleibt ruhig und will nichts von ihm. Nach einer Weile kommt der Hirsch und stellt sich neben ihn.\n\nDrei Stunden ruhige Musik mit Shakuhachi-Flöte und Koto. Zum Arbeiten, Lernen, Meditieren oder Einschlafen. Ohne Gesang.\n\nJede Woche gibt es hier neue japanische Zen-Musik. Abonniere den Kanal, wenn du die nächste hören möchtest.\n\n#Konzentrationsmusik #Einschlafmusik #samuraimusic #zenmusic"
+   ],
+   "fr": [
+    "Musique samouraï pour étudier et dormir | Le cerf et la première neige — SHIKA (3 h)",
+    "Un samouraï marche seul dans une forêt de cèdres, sous la première neige. De l'autre côté du ruisseau, un cerf le regarde. Il s'assoit et ne bouge plus, sans rien demander. Au bout d'un moment, le cerf vient se mettre à côté de lui.\n\nTrois heures de flûte shakuhachi et de koto, tout en douceur. Pour travailler, étudier, méditer ou s'endormir. Sans voix.\n\nIl y a de la nouvelle musique zen japonaise chaque semaine. Abonnez-vous si vous voulez entendre la prochaine.\n\n#musiquepouretudier #musiquepourdormir #samuraimusic #zenmusic"
+   ],
+   "ru": [
+    "Самурайская музыка для работы, учёбы и сна | Олень и первый снег — SHIKA (3 часа)",
+    "Самурай идёт один по кедровому лесу, только что выпал первый снег. С другого берега ручья на него смотрит олень. Самурай садится и просто сидит тихо, ничего от него не хочет. Через какое-то время олень сам подходит и встаёт рядом.\n\nТри часа спокойной музыки: флейта сякухати и кото. Для работы, учёбы, медитации или сна. Без вокала.\n\nКаждую неделю здесь выходит новая японская дзен-музыка. Подпишитесь, если хотите услышать следующую.\n\n#музыкадляработы #музыкадлясна #samuraimusic #zenmusic"
+   ],
+   "id": [
+    "Musik samurai untuk fokus & tidur | Rusa dan salju pertama — SHIKA (3 Jam)",
+    "Seorang samurai berjalan sendirian di hutan cedar saat salju pertama turun. Dari seberang sungai kecil, seekor rusa memandanginya. Dia duduk dan diam saja, tidak meminta apa-apa. Tidak lama kemudian, rusa itu datang dan berdiri di sampingnya.\n\nTiga jam musik tenang dengan seruling shakuhachi dan koto. Untuk bekerja, belajar, meditasi, atau tidur. Tanpa vokal.\n\nSetiap minggu ada musik zen Jepang baru di sini. Subscribe kalau ingin mendengar yang berikutnya.\n\n#musikbelajar #musiktidur #samuraimusic #zenmusic"
+   ],
+   "pl": [
+    "Muzyka samurajska do nauki i snu | Jeleń i pierwszy śnieg — SHIKA (3 godz.)",
+    "Samuraj idzie sam przez cedrowy las, spadł właśnie pierwszy śnieg. Z drugiego brzegu strumienia patrzy na niego jeleń. Samuraj siada i siedzi cicho, niczego od niego nie chce. Po chwili jeleń sam podchodzi i staje obok.\n\nTrzy godziny spokojnej muzyki na flet shakuhachi i koto. Do pracy, nauki, medytacji albo snu. Bez wokalu.\n\nCo tydzień pojawia się tu nowa japońska muzyka zen. Zasubskrybuj, jeśli chcesz usłyszeć następną.\n\n#muzykadonauki #muzykadosnu #samuraimusic #zenmusic"
+   ],
+   "he": [
+    "מוזיקת סמוראים לריכוז ולשינה | האייל והשלג הראשון — SHIKA (3 שעות)",
+    "סמוראי הולך לבד ביער ארזים, בדיוק ירד השלג הראשון. מהצד השני של הנחל מסתכל עליו אייל. הוא מתיישב ופשוט יושב בשקט, בלי לבקש כלום. אחרי כמה זמן האייל בא לבד ונעמד לידו.\n\nשלוש שעות של מוזיקה רגועה עם חליל שאקוהאצ'י וקוטו. לעבודה, ללימודים, למדיטציה או לשינה. בלי שירה.\n\nבכל שבוע עולה כאן מוזיקת זן יפנית חדשה. תירשמו לערוץ אם בא לכם לשמוע את הבאה.\n\n#מוזיקהלריכוז #מוזיקהלשינה #samuraimusic #zenmusic"
+   ],
+   "uk": [
+    "Самурайська музика для роботи, навчання та сну | Олень і перший сніг — SHIKA (3 години)",
+    "Самурай іде сам кедровим лісом, щойно випав перший сніг. З другого берега струмка на нього дивиться олень. Самурай сідає і просто тихо сидить, нічого від нього не хоче. За якийсь час олень сам підходить і стає поруч.\n\nТри години спокійної музики: флейта сякухаті й кото. Для роботи, навчання, медитації чи сну. Без вокалу.\n\nЩотижня тут виходить нова японська дзен-музика. Підпишіться, якщо хочете почути наступну.\n\n#музикадляроботи #музикадлясну #samuraimusic #zenmusic"
    ]
   }
  },
