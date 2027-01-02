@@ -320,3 +320,4 @@ miyamoto musashi, musashi, samurai, book of five rings, samurai philosophy, japa
 ```
 Swords or a brush: which one do you think was harder for him? The full 3 hours of music are here: https://youtu.be/s3Lx5k_mCGs
 ```
+- **Шортс загружен:** https://youtu.be/faLsOTbL_RA. 2.01.2027 стоит на 11 января 03:00, в ту же минуту, что и «Гончар»; нужно 10 января 04:00, пользователю сказано.

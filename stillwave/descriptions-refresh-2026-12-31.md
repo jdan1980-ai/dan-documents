@@ -332,3 +332,5 @@ Tracklist
 
 #WabiSabi #JapaneseRelaxingMusic #HealingMeditation #ZenMusic #LettingGoMusic #JapaneseAmbientMusic #KotoMusic #Shakuhachi #MindfulnessMusic #StillWaveZen
 ```
+
+**Проверено 2.01.2027:** KIRI, NAGOMI, WABI-SABI обновлены, тег joe hisaishi снят во всех четырёх видео.
