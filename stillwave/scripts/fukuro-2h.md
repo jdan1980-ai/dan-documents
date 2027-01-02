@@ -346,3 +346,27 @@ Co tydzień pojawia się tu nowa japońska muzyka zen. Zasubskrybuj, jeśli chce
 
 #музикадлясну #звукиприроди #samuraimusic #zenmusic
 ```
+
+## Шортс, 14 января 2027, 04:00 по Израилю
+31 секунда, 1080×1920. Кадры `assets/fukuro-short/`, туман и свет фонаря как в длинном видео, фонарь гаснет в кадре, в начале ухает сова. Надписи: An owl followed him all night. / He had one lantern. / Then it went out. / He didn't light it again. / So the owl came down. / They sat there until morning. / The owl left one feather. Ждёт согласия.
+
+### Название шортса
+```
+An Owl Followed This Samurai All Night
+```
+### Описание шортса
+```
+He walked into the forest with one lantern. When it went out, he didn't light it again, and the owl came down and sat next to him.
+
+2 hours of Japanese flute and night forest sounds for sleep: ССЫЛКА
+
+#owl #samurai #japan #sleepmusic #shorts
+```
+### Теги шортса
+```
+owl, samurai, japanese owl, fukuro, samurai story, night forest, night sounds, japanese flute music, sleep music, samurai meditation music, japanese zen music, zen, stillwave zen
+```
+### Комментарий под шортсом
+```
+Would you have lit the lantern again? The full 2 hours with the owl are here: ССЫЛКА
+```
