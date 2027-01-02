@@ -40,14 +40,16 @@ Ultra-realistic cinematic wildlife photograph, 16:9 horizontal, 4K. The same Ura
 Dark blurred trunks and thin mist behind, the left third almost black. Shallow depth of field, sharp focus on the eyes and the face. Still and watchful mood. Exactly one owl, no people, no buildings, no snow, no moon in the frame, no text, no letters, no watermark.
 ```
 
-### 4. Он гасит фонарь
+### 4. Фонарь погас
 Приложите главную картинку.
 ```
-Use the attached image as a reference for the man, his face, his hair, his clothes, the forest, the light and the colours. Create a new image.
+Use the attached image as a reference for the man, his face, his hair, his clothes, the forest and the lantern. Create a new image.
 
-Ultra-realistic cinematic medium close-up photograph, 16:9 horizontal, 4K. The same samurai sits at the foot of the old cedar, seen from the side, his face and body turned to the left. He holds a small open paper lantern up in both hands, close to his face, and gently blows out the candle inside. The little flame bends and is almost out, a thin thread of smoke rises. The last warm golden light lies on his face, his short grey beard and his fingers. Behind him the forest is already cold blue and black.
+Ultra-realistic cinematic photograph, 16:9 horizontal, 4K. The same samurai sits on the low mossy stone at the foot of the old cedar and leans forward, his face and body turned to the left. In front of him on the ground stands the same large round white paper lantern from the reference image, the same size: as tall as his leg from the foot to the knee, and wider than his head. It has just gone out. Only a last dim orange ember glows deep inside the paper, and a thin thread of pale smoke rises from the open top. He rests one hand on the black top rim of the lantern and quietly watches the smoke. His other hand lies on his knee.
 
-He is right of centre, the left third is very dark. Thin mist, frost on the moss. Shallow depth of field, sharp focus on the flame and his face. Tender, quiet mood. Exactly one man, two natural hands with five fingers each, exactly one lantern with one flame. No owl, no snow on the ground, no moon in the frame, no text, no letters, no watermark.
+The last weak warm light touches his fingers and the lower part of his sleeve. His face is already lit by cold silver blue moonlight. The forest behind is blue and black with thin mist and frost on the ferns. He is right of centre, the left third is very dark. Sharp focus on his face, his hand and the smoke. Tender, quiet mood.
+
+Exactly one man, two natural hands with five fingers each, exactly two sheathed swords at his left hip, exactly one large lantern standing on the ground. No lantern in his hands, no open flame, no owl, no snow on the ground, no moon in the frame, no text, no letters, no watermark.
 ```
 
 ### 5. Сова летит
