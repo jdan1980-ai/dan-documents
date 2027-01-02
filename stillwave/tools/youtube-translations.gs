@@ -43,10 +43,15 @@ function addTranslations_(key) {
   miss.forEach(function (c) {
     body.localizations[c === 'pt' ? 'pt-BR' : c] = { title: texts[c][0], description: texts[c][1] };
   });
-  YouTube.Videos.update(body, parts);
+  var answer = YouTube.Videos.update(body, parts);
+  Logger.log('Ответ YouTube, языки: ' + (Object.keys((answer && answer.localizations) || {}).join(', ') || 'не указаны'));
 
   // Перечитываем видео с YouTube и сверяем
   var now = getVideo_(v.id), left = missing_(now, texts);
+  for (var i = 0; i < 8 && left.length; i++) { // YouTube обновляет данные не сразу
+    Utilities.sleep(5000);
+    now = getVideo_(v.id); left = missing_(now, texts);
+  }
   var same = now.snippet.title === s.title && now.snippet.description === s.description &&
     (now.snippet.tags || []).slice().sort().join('|') === (s.tags || []).slice().sort().join('|');
   var done = miss.filter(function (c) { return left.indexOf(c) < 0; });
