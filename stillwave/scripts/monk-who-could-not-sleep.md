@@ -1246,7 +1246,7 @@ História Budista para Dormir | O Monge que Não Conseguia Dormir (1 Hora, em In
 ```
 
 ```
-Ren, um jovem monge zen, não dorme há dezenove noites. Seu velho mestre lhe entrega uma lanterna e o manda andar pelo templo para ver o que ainda falta fazer antes do amanhecer. Lá fora há outro vigia, avisa ele. Se o encontrar, mande lembranças minhas.
+Ren, um jovem monge zen, não dorme há dezenove noites. O velho mestre dá uma lanterna a ele e pede que dê uma volta pelo templo para ver o que ainda falta fazer antes do amanhecer. Lá fora há outro vigia, avisa ele. Se encontrar com ele, manda um abraço meu.
 
 É uma história para adultos, com uma hora de duração, uma única voz calma e nenhuma música. Depois de uns três minutos a tela fica quase escura, então dá para deixar ao lado da cama. A narração é em inglês. Não precisa chegar ao fim.
 
@@ -1294,9 +1294,9 @@ Histoire Bouddhiste pour Dormir | Le Moine qui ne Pouvait pas Dormir (1 Heure, e
 ```
 
 ```
-Ren, un jeune moine zen, n'a pas dormi depuis dix-neuf nuits. Son vieux maître lui donne une lanterne et l'envoie faire le tour du temple pour voir ce qu'il reste à faire avant le matin. Il y a un autre veilleur dehors, ajoute-t-il. Si tu le croises, salue-le de ma part.
+Ren, un jeune moine zen, n'a pas dormi depuis dix-neuf nuits. Son vieux maître lui donne une lanterne et l'envoie faire le tour du temple pour voir ce qu'il reste à faire avant le matin. Il y a un autre veilleur dehors, ajoute-t-il. Si tu le croises, passe-lui le bonjour.
 
-C'est une histoire pour adultes d'une heure, avec une seule voix calme et sans musique. Au bout de trois minutes environ, l'écran devient presque noir : vous pouvez la laisser tourner près du lit. La narration est en anglais. Inutile d'aller jusqu'au bout.
+C'est une histoire pour adultes d'une heure, avec une seule voix calme et sans musique. Au bout de trois minutes environ, l'écran devient presque noir : vous pouvez la laisser tourner près du lit. La narration est en anglais. Pas besoin d'aller jusqu'au bout.
 
 Il y a une nouvelle histoire chaque semaine. Abonnez-vous pour écouter la prochaine.
 
@@ -1326,9 +1326,9 @@ Cerita Buddhis Pengantar Tidur | Biksu yang Tak Bisa Tidur (1 Jam, Bahasa Inggri
 ```
 
 ```
-Ren, seorang biksu Zen muda, sudah sembilan belas malam tidak tidur. Gurunya yang tua memberinya lentera dan menyuruhnya berkeliling kuil untuk melihat apa yang masih harus dikerjakan sebelum pagi. Di luar sana ada penjaga malam yang lain, katanya. Kalau bertemu, sampaikan salamku.
+Ren, seorang biksu Zen muda, sudah sembilan belas malam tidak tidur. Gurunya yang tua memberinya lentera dan menyuruhnya berkeliling kuil untuk melihat apa yang masih harus dikerjakan sebelum pagi. Di luar sana ada penjaga malam yang lain, katanya. Kalau ketemu, titip salam dariku.
 
-Ini cerita pengantar tidur untuk orang dewasa, satu jam, dengan satu suara yang tenang dan tanpa musik. Setelah sekitar tiga menit layar menjadi hampir gelap, jadi bisa dibiarkan menyala di samping tempat tidur. Narasinya berbahasa Inggris. Tidak perlu mendengarkan sampai selesai.
+Ini cerita pengantar tidur untuk orang dewasa, satu jam, dengan satu suara yang tenang dan tanpa musik. Setelah sekitar tiga menit layar menjadi hampir gelap, jadi bisa dibiarkan menyala di samping tempat tidur. Ceritanya dalam bahasa Inggris. Tidak perlu mendengarkan sampai selesai.
 
 Ada cerita baru setiap minggu. Subscribe kalau ingin mendengar yang berikutnya.
 
@@ -1342,11 +1342,11 @@ Ada cerita baru setiap minggu. Subscribe kalau ingin mendengar yang berikutnya.
 ```
 
 ```
-רן, נזיר זן צעיר, לא ישן כבר תשעה עשר לילות. המורה הזקן שלו נותן לו פנס ושולח אותו להסתובב במקדש ולבדוק מה עוד צריך לעשות לפני הבוקר. יש שם בחוץ עוד שומר, הוא אומר. אם תפגוש אותו, מסור לו דרישת שלום.
+רן, נזיר זן צעיר, לא ישן כבר תשעה עשר לילות. המורה הזקן שלו נותן לו פנס ושולח אותו להסתובב במקדש ולבדוק מה עוד צריך לעשות לפני הבוקר. יש שם בחוץ עוד שומר, הוא אומר. אם תפגוש אותו, תמסור לו ד״ש ממני.
 
 זה סיפור לפני השינה למבוגרים, באורך שעה, עם קול אחד רגוע ובלי מוזיקה. אחרי בערך שלוש דקות המסך כמעט נחשך, אז אפשר להשאיר אותו דולק ליד המיטה. הקריינות באנגלית. לא חייבים להגיע לסוף.
 
-סיפור חדש עולה בכל שבוע. הירשמו לערוץ אם תרצו לשמוע את הבא.
+סיפור חדש עולה בכל שבוע. תירשמו לערוץ אם בא לכם לשמוע את הבא.
 
 #סיפוריםלשינה #בודהיזם #sleepstory #zenstories
 ```

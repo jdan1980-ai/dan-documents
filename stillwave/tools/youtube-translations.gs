@@ -133,8 +133,8 @@ var VIDEOS = {
     "Kyoto, um 1760. Jeden Abend, wenn der letzte Gast gegangen ist, schenkt Okiku eine Tasse Tee zu viel ein und stellt sie ans Fenster. Das macht sie seit dreißig Jahren und weiß nicht mehr, für wen. Dann fragt das neue Mädchen danach.\n\nEine Einschlafgeschichte für Erwachsene, eine Stunde lang, mit einer ruhigen Stimme und leisem Regen. Musik gibt es keine. Nach etwa drei Minuten wird das Bild fast dunkel, du kannst sie also neben dem Bett laufen lassen. Erzählt wird auf Englisch, mit englischen Untertiteln.\n\nJede Woche kommt eine neue Geschichte. Abonniere den Kanal, wenn du die nächste hören möchtest.\n\n#einschlafgeschichten #regengeräusche #sleepstory #zenstories"
    ],
    "fr": [
-    "Histoire Bouddhiste pour Dormir, Pluie | La Tasse que Nul n'est Venu Boire (1 H, en Anglais)",
-    "Kyoto, vers 1760. Chaque soir, une fois le dernier client parti, Okiku sert une tasse de thé de trop et la pose près de la fenêtre. Elle fait cela depuis trente ans et ne sait plus pour qui. Un soir, la nouvelle employée lui pose la question.\n\nC'est une histoire pour adultes d'une heure, avec une seule voix calme et une pluie légère. Il n'y a pas de musique. Au bout de trois minutes environ, l'écran devient presque noir : vous pouvez la laisser tourner près du lit. La narration est en anglais, avec des sous-titres anglais.\n\nIl y a une nouvelle histoire chaque semaine. Abonnez-vous pour écouter la prochaine.\n\n#histoirepourdormir #bruitdepluie #sleepstory #zenstories"
+    "Histoire Bouddhiste pour Dormir, Pluie | La Tasse que Personne n'est Venu Boire (1 H, en Anglais)",
+    "Kyoto, vers 1760. Chaque soir, quand le dernier client est parti, Okiku sert une tasse de thé de trop et la pose près de la fenêtre. Elle fait ça depuis trente ans et ne sait plus pour qui. Un soir, la nouvelle employée lui pose la question.\n\nC'est une histoire pour adultes d'une heure, avec une seule voix calme et une pluie légère. Il n'y a pas de musique. Au bout de trois minutes environ, l'écran devient presque noir : vous pouvez la laisser tourner près du lit. La narration est en anglais, avec des sous-titres anglais.\n\nIl y a une nouvelle histoire chaque semaine. Abonnez-vous pour écouter la prochaine.\n\n#histoirepourdormir #bruitdepluie #sleepstory #zenstories"
    ],
    "ru": [
     "Буддийская история для сна под дождь | Чашка, за которой никто не пришёл (1 час, на английском)",
@@ -142,7 +142,7 @@ var VIDEOS = {
    ],
    "id": [
     "Cerita Buddhis Pengantar Tidur dengan Hujan | Cangkir yang Tak Pernah Diambil (1 Jam, Inggris)",
-    "Kyoto, sekitar tahun 1760. Setiap malam, setelah tamu terakhir pulang, Okiku menuang satu cangkir teh lagi dan menaruhnya di dekat jendela. Sudah tiga puluh tahun ia melakukannya dan ia tak ingat lagi untuk siapa. Lalu gadis yang baru bekerja di sana bertanya.\n\nIni cerita pengantar tidur untuk orang dewasa, satu jam, dengan satu suara yang tenang dan hujan pelan. Tidak ada musik. Setelah sekitar tiga menit layar menjadi hampir gelap, jadi bisa dibiarkan menyala di samping tempat tidur. Narasinya berbahasa Inggris, dengan subtitle bahasa Inggris.\n\nAda cerita baru setiap minggu. Subscribe kalau ingin mendengar yang berikutnya.\n\n#ceritapengantartidur #suarahujan #sleepstory #zenstories"
+    "Kyoto, sekitar tahun 1760. Setiap malam, setelah tamu terakhir pulang, Okiku menuang satu cangkir teh lagi dan menaruhnya di dekat jendela. Sudah tiga puluh tahun dia melakukannya dan dia tidak ingat lagi untuk siapa. Lalu gadis yang baru bekerja di sana bertanya.\n\nIni cerita pengantar tidur untuk orang dewasa, satu jam, dengan satu suara yang tenang dan hujan pelan. Tidak ada musik. Setelah sekitar tiga menit layar menjadi hampir gelap, jadi bisa dibiarkan menyala di samping tempat tidur. Ceritanya dalam bahasa Inggris, dengan subtitle bahasa Inggris.\n\nAda cerita baru setiap minggu. Subscribe kalau ingin mendengar yang berikutnya.\n\n#ceritapengantartidur #suarahujan #sleepstory #zenstories"
    ],
    "pl": [
     "Buddyjska Opowieść na Dobranoc z Deszczem | Czarka, po którą nikt nie przyszedł (1 h, po ang.)",
@@ -150,7 +150,7 @@ var VIDEOS = {
    ],
    "he": [
     "סיפור בודהיסטי לשינה עם גשם | הכוס שאיש לא בא לקחת (שעה, באנגלית)",
-    "קיוטו, בסביבות 1760. בכל ערב, אחרי שאחרון האורחים הולך, אוקיקו מוזגת כוס תה אחת מיותרת ומניחה אותה ליד החלון. היא עושה את זה כבר שלושים שנה ולא זוכרת בשביל מי. ואז העובדת החדשה שואלת.\n\nזה סיפור לפני השינה למבוגרים, באורך שעה, עם קול אחד רגוע וגשם שקט ברקע. אין מוזיקה. אחרי בערך שלוש דקות המסך כמעט נחשך, אז אפשר להשאיר אותו דולק ליד המיטה. הקריינות באנגלית, עם כתוביות באנגלית.\n\nסיפור חדש עולה בכל שבוע. הירשמו לערוץ אם תרצו לשמוע את הבא.\n\n#סיפוריםלשינה #גשםלשינה #sleepstory #zenstories"
+    "קיוטו, בסביבות 1760. בכל ערב, אחרי שאחרון האורחים הולך, אוקיקו מוזגת עוד כוס תה אחת ושמה אותה ליד החלון. היא עושה את זה כבר שלושים שנה ולא זוכרת בשביל מי. ואז העובדת החדשה שואלת.\n\nזה סיפור לפני השינה למבוגרים, באורך שעה, עם קול אחד רגוע וגשם שקט ברקע. אין מוזיקה. אחרי בערך שלוש דקות המסך כמעט נחשך, אז אפשר להשאיר אותו דולק ליד המיטה. הקריינות באנגלית, עם כתוביות באנגלית.\n\nסיפור חדש עולה בכל שבוע. תירשמו לערוץ אם בא לכם לשמוע את הבא.\n\n#סיפוריםלשינה #גשםלשינה #sleepstory #zenstories"
    ],
    "uk": [
     "Буддійська історія для сну під дощ | Чашка, по яку ніхто не прийшов (1 година, англійською)",
@@ -171,7 +171,7 @@ var VIDEOS = {
    ],
    "pt": [
     "História Budista para Dormir | O Monge que Não Conseguia Dormir (1 Hora, em Inglês)",
-    "Ren, um jovem monge zen, não dorme há dezenove noites. Seu velho mestre lhe entrega uma lanterna e o manda andar pelo templo para ver o que ainda falta fazer antes do amanhecer. Lá fora há outro vigia, avisa ele. Se o encontrar, mande lembranças minhas.\n\nÉ uma história para adultos, com uma hora de duração, uma única voz calma e nenhuma música. Depois de uns três minutos a tela fica quase escura, então dá para deixar ao lado da cama. A narração é em inglês. Não precisa chegar ao fim.\n\nTem história nova toda semana. Se inscreva para ouvir a próxima.\n\n#historiasparadormir #budismo #sleepstory #zenstories"
+    "Ren, um jovem monge zen, não dorme há dezenove noites. O velho mestre dá uma lanterna a ele e pede que dê uma volta pelo templo para ver o que ainda falta fazer antes do amanhecer. Lá fora há outro vigia, avisa ele. Se encontrar com ele, manda um abraço meu.\n\nÉ uma história para adultos, com uma hora de duração, uma única voz calma e nenhuma música. Depois de uns três minutos a tela fica quase escura, então dá para deixar ao lado da cama. A narração é em inglês. Não precisa chegar ao fim.\n\nTem história nova toda semana. Se inscreva para ouvir a próxima.\n\n#historiasparadormir #budismo #sleepstory #zenstories"
    ],
    "ko": [
     "잠들기 전 듣는 불교 수면 동화 | 잠들지 못한 스님 (영어 낭독, 1시간)",
@@ -183,7 +183,7 @@ var VIDEOS = {
    ],
    "fr": [
     "Histoire Bouddhiste pour Dormir | Le Moine qui ne Pouvait pas Dormir (1 Heure, en Anglais)",
-    "Ren, un jeune moine zen, n'a pas dormi depuis dix-neuf nuits. Son vieux maître lui donne une lanterne et l'envoie faire le tour du temple pour voir ce qu'il reste à faire avant le matin. Il y a un autre veilleur dehors, ajoute-t-il. Si tu le croises, salue-le de ma part.\n\nC'est une histoire pour adultes d'une heure, avec une seule voix calme et sans musique. Au bout de trois minutes environ, l'écran devient presque noir : vous pouvez la laisser tourner près du lit. La narration est en anglais. Inutile d'aller jusqu'au bout.\n\nIl y a une nouvelle histoire chaque semaine. Abonnez-vous pour écouter la prochaine.\n\n#histoirepourdormir #bouddhisme #sleepstory #zenstories"
+    "Ren, un jeune moine zen, n'a pas dormi depuis dix-neuf nuits. Son vieux maître lui donne une lanterne et l'envoie faire le tour du temple pour voir ce qu'il reste à faire avant le matin. Il y a un autre veilleur dehors, ajoute-t-il. Si tu le croises, passe-lui le bonjour.\n\nC'est une histoire pour adultes d'une heure, avec une seule voix calme et sans musique. Au bout de trois minutes environ, l'écran devient presque noir : vous pouvez la laisser tourner près du lit. La narration est en anglais. Pas besoin d'aller jusqu'au bout.\n\nIl y a une nouvelle histoire chaque semaine. Abonnez-vous pour écouter la prochaine.\n\n#histoirepourdormir #bouddhisme #sleepstory #zenstories"
    ],
    "ru": [
     "Буддийская история для сна | Монах, который не мог заснуть (1 час, на английском)",
@@ -191,7 +191,7 @@ var VIDEOS = {
    ],
    "id": [
     "Cerita Buddhis Pengantar Tidur | Biksu yang Tak Bisa Tidur (1 Jam, Bahasa Inggris)",
-    "Ren, seorang biksu Zen muda, sudah sembilan belas malam tidak tidur. Gurunya yang tua memberinya lentera dan menyuruhnya berkeliling kuil untuk melihat apa yang masih harus dikerjakan sebelum pagi. Di luar sana ada penjaga malam yang lain, katanya. Kalau bertemu, sampaikan salamku.\n\nIni cerita pengantar tidur untuk orang dewasa, satu jam, dengan satu suara yang tenang dan tanpa musik. Setelah sekitar tiga menit layar menjadi hampir gelap, jadi bisa dibiarkan menyala di samping tempat tidur. Narasinya berbahasa Inggris. Tidak perlu mendengarkan sampai selesai.\n\nAda cerita baru setiap minggu. Subscribe kalau ingin mendengar yang berikutnya.\n\n#ceritapengantartidur #buddhisme #sleepstory #zenstories"
+    "Ren, seorang biksu Zen muda, sudah sembilan belas malam tidak tidur. Gurunya yang tua memberinya lentera dan menyuruhnya berkeliling kuil untuk melihat apa yang masih harus dikerjakan sebelum pagi. Di luar sana ada penjaga malam yang lain, katanya. Kalau ketemu, titip salam dariku.\n\nIni cerita pengantar tidur untuk orang dewasa, satu jam, dengan satu suara yang tenang dan tanpa musik. Setelah sekitar tiga menit layar menjadi hampir gelap, jadi bisa dibiarkan menyala di samping tempat tidur. Ceritanya dalam bahasa Inggris. Tidak perlu mendengarkan sampai selesai.\n\nAda cerita baru setiap minggu. Subscribe kalau ingin mendengar yang berikutnya.\n\n#ceritapengantartidur #buddhisme #sleepstory #zenstories"
    ],
    "pl": [
     "Buddyjska Opowieść na Dobranoc | Mnich, który nie mógł zasnąć (1 Godzina, po Angielsku)",
@@ -199,7 +199,7 @@ var VIDEOS = {
    ],
    "he": [
     "סיפור בודהיסטי לשינה | הנזיר שלא הצליח להירדם (שעה, באנגלית)",
-    "רן, נזיר זן צעיר, לא ישן כבר תשעה עשר לילות. המורה הזקן שלו נותן לו פנס ושולח אותו להסתובב במקדש ולבדוק מה עוד צריך לעשות לפני הבוקר. יש שם בחוץ עוד שומר, הוא אומר. אם תפגוש אותו, מסור לו דרישת שלום.\n\nזה סיפור לפני השינה למבוגרים, באורך שעה, עם קול אחד רגוע ובלי מוזיקה. אחרי בערך שלוש דקות המסך כמעט נחשך, אז אפשר להשאיר אותו דולק ליד המיטה. הקריינות באנגלית. לא חייבים להגיע לסוף.\n\nסיפור חדש עולה בכל שבוע. הירשמו לערוץ אם תרצו לשמוע את הבא.\n\n#סיפוריםלשינה #בודהיזם #sleepstory #zenstories"
+    "רן, נזיר זן צעיר, לא ישן כבר תשעה עשר לילות. המורה הזקן שלו נותן לו פנס ושולח אותו להסתובב במקדש ולבדוק מה עוד צריך לעשות לפני הבוקר. יש שם בחוץ עוד שומר, הוא אומר. אם תפגוש אותו, תמסור לו ד״ש ממני.\n\nזה סיפור לפני השינה למבוגרים, באורך שעה, עם קול אחד רגוע ובלי מוזיקה. אחרי בערך שלוש דקות המסך כמעט נחשך, אז אפשר להשאיר אותו דולק ליד המיטה. הקריינות באנגלית. לא חייבים להגיע לסוף.\n\nסיפור חדש עולה בכל שבוע. תירשמו לערוץ אם בא לכם לשמוע את הבא.\n\n#סיפוריםלשינה #בודהיזם #sleepstory #zenstories"
    ],
    "uk": [
     "Буддійська історія для сну | Монах, який не міг заснути (1 година, англійською)",
@@ -289,11 +289,11 @@ var VIDEOS = {
    ],
    "id": [
     "Cerita Zen Pengantar Tidur | Pembuat Tembikar dan Kintsugi (1 Jam, Bahasa Inggris)",
-    "Pada suatu malam musim dingin, seorang pembuat tembikar tua di Jepang menerima mangkuk yang pecah menjadi tujuh keping. Seharusnya ada delapan. Ke mana keping yang terakhir?\n\nIni cerita pengantar tidur untuk orang dewasa, satu jam, dengan satu suara yang tenang dan tanpa musik. Setelah sekitar tiga menit layar menjadi hampir gelap, jadi bisa dibiarkan menyala di samping tempat tidur. Narasinya berbahasa Inggris, dengan subtitle bahasa Inggris.\n\nAda cerita baru setiap minggu. Subscribe kalau ingin mendengar yang berikutnya.\n\n#ceritapengantartidur #kintsugi #sleepstory #zenstories"
+    "Pada suatu malam musim dingin, seorang pembuat tembikar tua di Jepang menerima mangkuk yang pecah menjadi tujuh keping. Seharusnya ada delapan. Ke mana keping yang terakhir?\n\nIni cerita pengantar tidur untuk orang dewasa, satu jam, dengan satu suara yang tenang dan tanpa musik. Setelah sekitar tiga menit layar menjadi hampir gelap, jadi bisa dibiarkan menyala di samping tempat tidur. Ceritanya dalam bahasa Inggris, dengan subtitle bahasa Inggris.\n\nAda cerita baru setiap minggu. Subscribe kalau ingin mendengar yang berikutnya.\n\n#ceritapengantartidur #kintsugi #sleepstory #zenstories"
    ],
    "he": [
     "סיפור זן לשינה | הקדר שתיקן את השבור (שעה, באנגלית)",
-    "בערב חורף אחד מביאים לקדר יפני זקן קערה שנשברה לשבעה חלקים. היו צריכים להיות שמונה. לאן נעלם החלק האחרון?\n\nזה סיפור לפני השינה למבוגרים, באורך שעה, עם קול אחד רגוע ובלי מוזיקה. אחרי בערך שלוש דקות המסך כמעט נחשך, אז אפשר להשאיר אותו דולק ליד המיטה. הקריינות באנגלית, עם כתוביות באנגלית.\n\nסיפור חדש עולה בכל שבוע. הירשמו לערוץ אם תרצו לשמוע את הבא.\n\n#סיפוריםלשינה #קינצוגי #sleepstory #zenstories"
+    "בערב חורף אחד מביאים לקדר יפני זקן קערה שנשברה לשבעה חלקים. היו צריכים להיות שמונה. לאן נעלם החלק האחרון?\n\nזה סיפור לפני השינה למבוגרים, באורך שעה, עם קול אחד רגוע ובלי מוזיקה. אחרי בערך שלוש דקות המסך כמעט נחשך, אז אפשר להשאיר אותו דולק ליד המיטה. הקריינות באנגלית, עם כתוביות באנגלית.\n\nסיפור חדש עולה בכל שבוע. תירשמו לערוץ אם בא לכם לשמוע את הבא.\n\n#סיפוריםלשינה #קינצוגי #sleepstory #zenstories"
    ],
    "pl": [
     "Opowieść Zen na Dobranoc | Garncarz i Kintsugi (1 Godzina, po Angielsku)",

@@ -1372,11 +1372,11 @@ Jede Woche kommt eine neue Geschichte. Abonniere den Kanal, wenn du die nächste
 ### French (fr)
 
 ```
-Histoire Bouddhiste pour Dormir, Pluie | La Tasse que Nul n'est Venu Boire (1 H, en Anglais)
+Histoire Bouddhiste pour Dormir, Pluie | La Tasse que Personne n'est Venu Boire (1 H, en Anglais)
 ```
 
 ```
-Kyoto, vers 1760. Chaque soir, une fois le dernier client parti, Okiku sert une tasse de thé de trop et la pose près de la fenêtre. Elle fait cela depuis trente ans et ne sait plus pour qui. Un soir, la nouvelle employée lui pose la question.
+Kyoto, vers 1760. Chaque soir, quand le dernier client est parti, Okiku sert une tasse de thé de trop et la pose près de la fenêtre. Elle fait ça depuis trente ans et ne sait plus pour qui. Un soir, la nouvelle employée lui pose la question.
 
 C'est une histoire pour adultes d'une heure, avec une seule voix calme et une pluie légère. Il n'y a pas de musique. Au bout de trois minutes environ, l'écran devient presque noir : vous pouvez la laisser tourner près du lit. La narration est en anglais, avec des sous-titres anglais.
 
@@ -1408,9 +1408,9 @@ Cerita Buddhis Pengantar Tidur dengan Hujan | Cangkir yang Tak Pernah Diambil (1
 ```
 
 ```
-Kyoto, sekitar tahun 1760. Setiap malam, setelah tamu terakhir pulang, Okiku menuang satu cangkir teh lagi dan menaruhnya di dekat jendela. Sudah tiga puluh tahun ia melakukannya dan ia tak ingat lagi untuk siapa. Lalu gadis yang baru bekerja di sana bertanya.
+Kyoto, sekitar tahun 1760. Setiap malam, setelah tamu terakhir pulang, Okiku menuang satu cangkir teh lagi dan menaruhnya di dekat jendela. Sudah tiga puluh tahun dia melakukannya dan dia tidak ingat lagi untuk siapa. Lalu gadis yang baru bekerja di sana bertanya.
 
-Ini cerita pengantar tidur untuk orang dewasa, satu jam, dengan satu suara yang tenang dan hujan pelan. Tidak ada musik. Setelah sekitar tiga menit layar menjadi hampir gelap, jadi bisa dibiarkan menyala di samping tempat tidur. Narasinya berbahasa Inggris, dengan subtitle bahasa Inggris.
+Ini cerita pengantar tidur untuk orang dewasa, satu jam, dengan satu suara yang tenang dan hujan pelan. Tidak ada musik. Setelah sekitar tiga menit layar menjadi hampir gelap, jadi bisa dibiarkan menyala di samping tempat tidur. Ceritanya dalam bahasa Inggris, dengan subtitle bahasa Inggris.
 
 Ada cerita baru setiap minggu. Subscribe kalau ingin mendengar yang berikutnya.
 
@@ -1424,11 +1424,11 @@ Ada cerita baru setiap minggu. Subscribe kalau ingin mendengar yang berikutnya.
 ```
 
 ```
-קיוטו, בסביבות 1760. בכל ערב, אחרי שאחרון האורחים הולך, אוקיקו מוזגת כוס תה אחת מיותרת ומניחה אותה ליד החלון. היא עושה את זה כבר שלושים שנה ולא זוכרת בשביל מי. ואז העובדת החדשה שואלת.
+קיוטו, בסביבות 1760. בכל ערב, אחרי שאחרון האורחים הולך, אוקיקו מוזגת עוד כוס תה אחת ושמה אותה ליד החלון. היא עושה את זה כבר שלושים שנה ולא זוכרת בשביל מי. ואז העובדת החדשה שואלת.
 
 זה סיפור לפני השינה למבוגרים, באורך שעה, עם קול אחד רגוע וגשם שקט ברקע. אין מוזיקה. אחרי בערך שלוש דקות המסך כמעט נחשך, אז אפשר להשאיר אותו דולק ליד המיטה. הקריינות באנגלית, עם כתוביות באנגלית.
 
-סיפור חדש עולה בכל שבוע. הירשמו לערוץ אם תרצו לשמוע את הבא.
+סיפור חדש עולה בכל שבוע. תירשמו לערוץ אם בא לכם לשמוע את הבא.
 
 #סיפוריםלשינה #גשםלשינה #sleepstory #zenstories
 ```

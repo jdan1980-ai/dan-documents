@@ -1487,7 +1487,7 @@ Cerita Zen Pengantar Tidur | Pembuat Tembikar dan Kintsugi (1 Jam, Bahasa Inggri
 ```
 Pada suatu malam musim dingin, seorang pembuat tembikar tua di Jepang menerima mangkuk yang pecah menjadi tujuh keping. Seharusnya ada delapan. Ke mana keping yang terakhir?
 
-Ini cerita pengantar tidur untuk orang dewasa, satu jam, dengan satu suara yang tenang dan tanpa musik. Setelah sekitar tiga menit layar menjadi hampir gelap, jadi bisa dibiarkan menyala di samping tempat tidur. Narasinya berbahasa Inggris, dengan subtitle bahasa Inggris.
+Ini cerita pengantar tidur untuk orang dewasa, satu jam, dengan satu suara yang tenang dan tanpa musik. Setelah sekitar tiga menit layar menjadi hampir gelap, jadi bisa dibiarkan menyala di samping tempat tidur. Ceritanya dalam bahasa Inggris, dengan subtitle bahasa Inggris.
 
 Ada cerita baru setiap minggu. Subscribe kalau ingin mendengar yang berikutnya.
 
@@ -1505,7 +1505,7 @@ Ada cerita baru setiap minggu. Subscribe kalau ingin mendengar yang berikutnya.
 
 זה סיפור לפני השינה למבוגרים, באורך שעה, עם קול אחד רגוע ובלי מוזיקה. אחרי בערך שלוש דקות המסך כמעט נחשך, אז אפשר להשאיר אותו דולק ליד המיטה. הקריינות באנגלית, עם כתוביות באנגלית.
 
-סיפור חדש עולה בכל שבוע. הירשמו לערוץ אם תרצו לשמוע את הבא.
+סיפור חדש עולה בכל שבוע. תירשמו לערוץ אם בא לכם לשמוע את הבא.
 
 #סיפוריםלשינה #קינצוגי #sleepstory #zenstories
 ```
