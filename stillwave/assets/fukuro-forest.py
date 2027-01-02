@@ -18,14 +18,18 @@ def owl():
     n=2**int(np.ceil(np.log2(len(x)+m)));X=np.fft.rfft(x,n);o=[]
     for c in(0,1):
         ir=R.normal(size=m)*np.exp(-T*2.1);ir[:int(.03*sr)]=0;I=np.fft.rfft(ir/np.sqrt((ir**2).sum()),n);o.append(np.fft.irfft(X*I,n)[:len(x)+m])
-    y=np.stack(o,1);y[:len(x)]+=.35*x[:,None];y*=np.float32([1.,.72]);return (y/abs(y).max()).astype(np.float32)
+    y=np.stack(o,1);y*=.55;y[:len(x)]+=1.0*x[:,None]/abs(x).max()*abs(y).max()*1.6;y*=np.float32([1.,.72]);return (y/abs(y).max()).astype(np.float32)
 if __name__=='__main__':
-    N=100*sr;mu=rd('v/prev.m4a')[15*sr:15*sr+N];f=np.ones(N,np.float32);f[:3*sr]=np.linspace(0,1,3*sr);f[-5*sr:]=np.linspace(1,0,5*sr)**2
-    B=bed(100,11);wr('sfx/bed.wav',B*.05);b=B*.05*10**((-16-18-lu('sfx/bed.wav')[0])/20);O=owl()*10**(-20/20)
-    for name,w in(('les-1-veter',0),('les-2-veter-i-sova',1)):
-        y=mu+b
-        if w:
-            for at,g in((28,1.),(70,.8)): y[at*sr:at*sr+len(O)]+=O*g
-        wr(name+'.mp3',y*f[:,None],'-af','alimiter=limit=0.84:level=0','-b:a','192k');print(name,lu(name+'.mp3'))
-    wr('sfx/only.wav',b);print('forest alone',lu('sfx/only.wav'))
-    z=np.zeros((len(O),2),np.float32)+O;wr('sfx/o.wav',z);print('owl',lu('sfx/o.wav'))
+    import sys
+    N=60*sr;mu=rd('v/prev.m4a')[15*sr:15*sr+N];f=np.ones(N,np.float32);f[:2*sr]=np.linspace(0,1,2*sr);f[-4*sr:]=np.linspace(1,0,4*sr)**2
+    b=bed(100,11)[:N]*.05*10**((-16-18-lu('sfx/bed.wav')[0])/20);O=owl()
+    bp=lambda x:(wr('sfx/t.wav',x),rd('sfx/t.wav','highpass=f=450,lowpass=f=1100'))[1]
+    M=bp(mu);o=bp(O);h=int(.1*sr);e=lambda x:np.sqrt(np.add.reduceat((x**2).mean(1),np.arange(0,len(x),h))/h)
+    em,eo=e(M),e(o);v=np.argsort(-eo)[:12]                    # the 1.2 s where the owl is strongest
+    best=sorted((20*np.log10(em[a+v].mean()),a/10) for a in range(30,len(em)-len(eo)-40))   # quiet places in the music
+    a1=best[0][1];a2=next(x for _,x in best if abs(x-a1)>18);print('places',a1,a2,'music there',round(best[0][0],1))
+    G=10**((20*np.log10(np.median(em))+3-20*np.log10(eo[v].mean()))/20)*10**(-3/20)      # owl 3 dB above the usual music level in its own band
+    y=mu+b
+    for at,g in((a1,1.),(a2,.85)): k=int(at*sr);q=O[:max(0,N-k)]*G*g;y[k:k+len(q)]+=q
+    for at in(a1,a2): print('owl over music, dB',round(20*np.log10(eo[v].mean()*G/em[int(at*10)+v].mean()),1),'peak',round(20*np.log10(abs(O).max()*G),1))
+    wr('sova-gromche.mp3',y*f[:,None],'-af','alimiter=limit=0.84:level=0','-b:a','192k');print(lu('sova-gromche.mp3'),'hoots at',a1,a1+4.3,a2,a2+4.3)
