@@ -94,7 +94,7 @@ def tile2(n,oc,seed):                            # noise that wraps both ways
     a-=a.min();return a/a.max()
 NA=tile2(1024,((4,1),(8,.62),(16,.40),(32,.25),(64,.14)),1);NB=tile2(1024,((3,1),(6,.5),(12,.25)),2);NC=tile2(1024,((8,1),(16,.6),(32,.4),(64,.22),(128,.1)),3)
 def smp(N,x,y): return cv2.remap(N,np.asarray(x%1024,np.float32),np.asarray(y%1024,np.float32),cv2.INTER_LINEAR,borderMode=cv2.BORDER_WRAP)
-VAR=1
+VAR=2
 def fog(T):                                      # curling fog: one noise field bends another, everything returns after 240 s
     w=1024/240;x,y=QX*.42,QY*.95
     bx=smp(NB,x*.8+T*w*1,y*.7-T*w*1)-.5;by=smp(NB,x*.8-T*w*1+400,y*.7+T*w*1+300)-.5
