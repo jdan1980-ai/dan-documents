@@ -14,6 +14,7 @@ function step1_check() {
   for (var key in VIDEOS) {
     var v = getVideo_(VIDEOS[key].id), miss = missing_(v, VIDEOS[key].texts);
     Logger.log('🎬 ' + v.snippet.title);
+    Logger.log('   Уже стоят (коды): ' + (Object.keys(v.localizations || {}).join(', ') || 'ничего'));
     Logger.log(miss.length ? '   Не хватает: ' + miss.map(name_).join(', ') : '   Все 11 языков уже стоят');
   }
   Logger.log('✅ Проверка закончена, ничего не менял.');
