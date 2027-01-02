@@ -128,7 +128,7 @@ function step7_old_videos() {
         if (s.tags) body.snippet.tags = s.tags;
         if (s.defaultAudioLanguage) body.snippet.defaultAudioLanguage = s.defaultAudioLanguage;
       }
-      try { YouTube.Videos.update(body, parts); done++; }
+      try { save_(body, parts, s); done++; }
       catch (e) { bad.push(id + ' ' + s.title.slice(0, 40) + ': ' + e.message); }
       Utilities.sleep(200);
     });
@@ -138,6 +138,24 @@ function step7_old_videos() {
   if (bad.length) Logger.log('⚠️ С ошибкой: ' + bad.length + '. Пришлите снимок этого окна Claude.');
   if (rest) Logger.log('⏳ Осталось ' + rest + '. Запустите step7_old_videos ещё раз.');
   if (!rest && !bad.length) Logger.log('✅ Готово. Через пару минут проверьте: step0_all_videos.');
+}
+// Если YouTube не видит язык названия, сначала ставит английский, потом переводы
+function save_(body, parts, s) {
+  try { YouTube.Videos.update(body, parts); return; }
+  catch (e) { if (!/default language/i.test(e.message)) throw e; }
+  var err, langs = 'язык названия ' + (s.defaultLanguage || 'нет') + ', язык видео ' + (s.defaultAudioLanguage || 'нет');
+  for (var step = 0; step < 2; step++) {
+    var sn = { title: s.title, description: s.description, categoryId: s.categoryId, defaultLanguage: 'en' };
+    if (s.tags) sn.tags = s.tags;
+    sn.defaultAudioLanguage = step || !s.defaultAudioLanguage ? 'en' : s.defaultAudioLanguage;
+    try {
+      YouTube.Videos.update({ id: body.id, snippet: sn }, 'snippet');
+      Utilities.sleep(1500);
+      YouTube.Videos.update({ id: body.id, snippet: sn, localizations: body.localizations }, 'snippet,localizations');
+      return;
+    } catch (e2) { err = e2; }
+  }
+  throw new Error(err.message + ' [' + langs + ']');
 }
 function oldText_(id, l, sec) {
   var o = OLD[id], k = KINDS[o[0]][l], theme = o[3][l], hz = /^\d+$/.test(o[1]), name = hz ? '' : o[1];
