@@ -21,7 +21,7 @@ def owl():
     y=np.stack(o,1);y[:len(x)]+=.35*x[:,None];y*=np.float32([1.,.72]);return (y/abs(y).max()).astype(np.float32)
 if __name__=='__main__':
     N=100*sr;mu=rd('v/prev.m4a')[15*sr:15*sr+N];f=np.ones(N,np.float32);f[:3*sr]=np.linspace(0,1,3*sr);f[-5*sr:]=np.linspace(1,0,5*sr)**2
-    B=bed(100,11);wr('sfx/bed.wav',B*.05);b=B*.05*10**((-16-18-lu('sfx/bed.wav')[0])/20);O=owl()*10**(-27/20)
+    B=bed(100,11);wr('sfx/bed.wav',B*.05);b=B*.05*10**((-16-18-lu('sfx/bed.wav')[0])/20);O=owl()*10**(-20/20)
     for name,w in(('les-1-veter',0),('les-2-veter-i-sova',1)):
         y=mu+b
         if w:
