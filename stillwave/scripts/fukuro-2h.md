@@ -103,3 +103,244 @@ Ultra-realistic cinematic close-up photograph, 16:9 horizontal, 4K. Early winter
 
 The stone lantern is right of centre, the left third is dark and empty. Shallow depth of field, sharp focus on the feather and the frost. Quiet, a little sad, peaceful mood. Exactly one feather, no owl, no people, no sun in the frame, no snow, no text, no letters, no watermark.
 ```
+
+# Тексты для YouTube
+
+vidIQ 2.01.2027: night sounds 1,09 млн в месяц, конкуренция 29; japanese flute music 51 тыс., 28; owl sounds 48 тыс., 26; night nature sounds 48 тыс., 19, растёт.
+
+## Название
+```
+Japanese Flute Music & Night Sounds for Deep Sleep — FUKURO | The Owl and the Samurai (2 Hours)
+```
+
+## Запасное название для A/B
+```
+Samurai Meditation Music for Sleep — FUKURO (梟) | An Owl in the Night Forest (2 Hours)
+```
+
+## Описание
+```
+Japanese flute music with night sounds for deep sleep: 2 hours of shakuhachi and koto in a cedar forest, with quiet wind and an owl calling now and then from far away.
+
+New Japanese Zen music comes out here every week, along with a sleep story set in old Japan. Subscribe if you want the next one: https://www.youtube.com/@stillwavezen?sub_confirmation=1
+
+Listen next: SHIKA, 3 hours with a deer in the first snow: https://youtu.be/Aip-RhENpnE
+
+A samurai walks through the forest at night with a paper lantern. An owl watches him from an old cedar. He sits down, the candle goes out, and he doesn't light it again. He just stays there in the dark. After a while the owl flies down and sits next to him. In the morning there is one feather left on the stone.
+
+一鳥不鳴山更幽 (itchō nakazu, yama sara ni yū): not one bird calls, and the mountain is quieter still. It's a line by the Chinese poet Wang Anshi, and in Japan people hang it in tea rooms.
+
+Fukurō (梟) is the Japanese word for owl. It can also be written 不苦労, "no hardship", so owls are kept at home as a lucky charm.
+
+Good for:
+- falling asleep, with the volume low
+- seated meditation and slow breathing
+- late work, study and reading
+
+0:00 Lantern on the Path
+4:10 Old Cedars
+7:57 The Owl Looks Down
+11:34 The Flame Goes Out
+15:32 Silent Wings
+19:08 Two in the Dark
+22:28 One Feather at Dawn
+(the album repeats until 2:00:00)
+
+More from StillWave Zen:
+MUSHIN, Japanese Zen music for deep focus: https://youtu.be/CamT9sohYQM
+OKAMI, samurai music for night calm: https://youtu.be/ujYOkplvF-k
+
+The pictures were made with AI.
+
+#japaneseflutemusic #nightsounds #sleepmusic #samuraimusic #zenmusic
+```
+
+## Теги
+```
+japanese flute music,night sounds,deep sleep music,sleep music,owl sounds,owl sounds at night,night nature sounds,nature sleep sounds,samurai meditation music,samurai music,japanese zen music,japanese meditation music,zen music,meditation music,shakuhachi music,koto music,traditional japanese music,japanese ambient music,forest sounds,calm music,relaxing music,fukuro,stillwave zen
+```
+
+## Закреплённый комментарий
+```
+The owl calls 11 times in these two hours, always from far away. Which one did you hear last before you fell asleep?
+
+There's new music here every week and a sleep story set in old Japan. If you liked this one, press Hype under the video. It's free, but it only works for the first seven days.
+```
+
+## Переводы
+
+### Japanese (ja)
+
+```
+尺八と夜の森の音で眠る｜梟 FUKURO 侍とふくろう（2時間）睡眠用・瞑想・作業用
+```
+
+```
+侍が提灯を持って夜の森を歩いています。古い杉の上から、一羽のふくろうが見ています。侍は腰をおろし、ろうそくの火が消えても、つけ直しません。ただ暗い中に座っています。しばらくすると、ふくろうが降りてきて隣にとまりました。
+
+尺八と琴のゆっくりした音楽に、静かな風の音と、ときどき遠くで鳴くふくろうの声を重ねた2時間。眠る前に、瞑想に、夜の作業に。歌は入っていません。
+
+毎週、新しい和の禅音楽を公開しています。よかったらチャンネル登録してください。
+
+#睡眠用BGM #尺八 #samuraimusic #zenmusic
+```
+
+### Spanish (es)
+
+```
+Flauta japonesa y sonidos de la noche para dormir | El búho y el samurái — FUKURO (2 horas)
+```
+
+```
+Un samurái camina de noche por el bosque con un farol de papel. Un búho lo mira desde un cedro viejo. Él se sienta, la vela se apaga y no la vuelve a encender. Se queda ahí, a oscuras. Al rato, el búho baja y se posa a su lado.
+
+Dos horas de flauta shakuhachi y koto, con viento suave y un búho que canta de vez en cuando a lo lejos. Para dormir, meditar o trabajar de noche. Sin voces.
+
+Cada semana hay música zen japonesa nueva. Suscríbete si quieres escuchar la próxima.
+
+#musicaparadormir #flautajaponesa #samuraimusic #zenmusic
+```
+
+### Portuguese (pt)
+
+```
+Flauta japonesa e sons da noite para dormir | A coruja e o samurai — FUKURO (2 horas)
+```
+
+```
+Um samurai caminha à noite pela floresta com uma lanterna de papel. Uma coruja olha para ele do alto de um cedro. Ele se senta, a vela apaga e ele não acende de novo. Fica ali, no escuro. Depois de um tempo, a coruja desce e pousa do lado dele.
+
+Duas horas de flauta shakuhachi e koto, com vento leve e uma coruja que canta de vez em quando, bem longe. Para dormir, meditar ou trabalhar à noite. Sem vocais.
+
+Toda semana tem música zen japonesa nova. Se inscreva para ouvir a próxima.
+
+#musicaparadormir #flautajaponesa #samuraimusic #zenmusic
+```
+
+### Korean (ko)
+
+```
+일본 피리와 밤의 숲 소리 | 부엉이와 사무라이 FUKURO (2시간) 수면, 명상
+```
+
+```
+사무라이가 종이 등불을 들고 밤의 숲을 걷습니다. 오래된 삼나무 위에서 부엉이 한 마리가 그를 지켜봅니다. 그가 자리에 앉자 촛불이 꺼지고, 그는 다시 켜지 않습니다. 그냥 어둠 속에 앉아 있습니다. 얼마 뒤 부엉이가 내려와 곁에 앉습니다.
+
+샤쿠하치와 고토에 잔잔한 바람 소리, 가끔 멀리서 들리는 부엉이 소리를 더한 2시간입니다. 잠들기 전에, 명상할 때, 밤에 일할 때 틀어 두세요. 노래는 없습니다.
+
+매주 새로운 일본 선 음악이 올라옵니다. 다음 음악도 듣고 싶다면 구독해 주세요.
+
+#수면음악 #명상음악 #samuraimusic #zenmusic
+```
+
+### German (de)
+
+```
+Japanische Flöte & Nachtgeräusche zum Einschlafen | Die Eule und der Samurai — FUKURO (2 Std.)
+```
+
+```
+Ein Samurai geht nachts mit einer Papierlaterne durch den Wald. Von einer alten Zeder aus schaut ihm eine Eule zu. Er setzt sich hin, die Kerze geht aus, und er zündet sie nicht wieder an. Er bleibt einfach im Dunkeln sitzen. Nach einer Weile kommt die Eule herunter und setzt sich neben ihn.
+
+Zwei Stunden Shakuhachi-Flöte und Koto, dazu leiser Wind und ab und zu eine Eule in der Ferne. Zum Einschlafen, Meditieren oder für späte Arbeit. Ohne Gesang.
+
+Jede Woche gibt es hier neue japanische Zen-Musik. Abonniere den Kanal, wenn du die nächste hören möchtest.
+
+#Einschlafmusik #Nachtgeräusche #samuraimusic #zenmusic
+```
+
+### French (fr)
+
+```
+Flûte japonaise et sons de la nuit pour dormir | La chouette et le samouraï — FUKURO (2 h)
+```
+
+```
+Un samouraï traverse la forêt de nuit avec une lanterne en papier. Du haut d'un vieux cèdre, une chouette le regarde. Il s'assoit, la bougie s'éteint et il ne la rallume pas. Il reste là, dans le noir. Au bout d'un moment, la chouette descend et se pose à côté de lui.
+
+Deux heures de flûte shakuhachi et de koto, avec un vent léger et une chouette qu'on entend de temps en temps, au loin. Pour dormir, méditer ou travailler tard. Sans voix.
+
+Il y a de la nouvelle musique zen japonaise chaque semaine. Abonnez-vous si vous voulez entendre la prochaine.
+
+#musiquepourdormir #flutejaponaise #samuraimusic #zenmusic
+```
+
+### Russian (ru)
+
+```
+Японская флейта и звуки ночного леса для сна | Сова и самурай — FUKURO (2 часа)
+```
+
+```
+Самурай идёт по ночному лесу с бумажным фонарём. Со старого кедра за ним следит сова. Он садится, свеча гаснет, и он её больше не зажигает. Просто сидит в темноте. Через какое-то время сова слетает вниз и садится рядом.
+
+Два часа флейты сякухати и кото, тихий ветер и сова, которая изредка ухает вдалеке. Чтобы уснуть, помедитировать или спокойно поработать ночью. Без вокала.
+
+Каждую неделю здесь выходит новая японская дзен-музыка. Подпишитесь, если хотите услышать следующую.
+
+#музыкадлясна #звукиприроды #samuraimusic #zenmusic
+```
+
+### Indonesian (id)
+
+```
+Seruling Jepang & suara malam untuk tidur | Burung hantu dan samurai — FUKURO (2 Jam)
+```
+
+```
+Seorang samurai berjalan malam-malam di hutan sambil membawa lentera kertas. Dari atas pohon cedar tua, seekor burung hantu memperhatikannya. Dia duduk, lilinnya padam, dan dia tidak menyalakannya lagi. Dia diam saja dalam gelap. Tidak lama kemudian burung hantu itu turun dan hinggap di sampingnya.
+
+Dua jam seruling shakuhachi dan koto, dengan angin pelan dan suara burung hantu sesekali dari kejauhan. Untuk tidur, meditasi, atau kerja malam. Tanpa vokal.
+
+Setiap minggu ada musik zen Jepang baru di sini. Subscribe kalau ingin mendengar yang berikutnya.
+
+#musiktidur #suaramalam #samuraimusic #zenmusic
+```
+
+### Polish (pl)
+
+```
+Japoński flet i odgłosy nocy do snu | Sowa i samuraj — FUKURO (2 godz.)
+```
+
+```
+Samuraj idzie nocą przez las z papierową latarnią. Ze starego cedru patrzy na niego sowa. Siada, świeca gaśnie, a on już jej nie zapala. Po prostu siedzi w ciemności. Po chwili sowa zlatuje na dół i siada obok niego.
+
+Dwie godziny fletu shakuhachi i koto, cichy wiatr i sowa, która czasem odzywa się z daleka. Do snu, medytacji albo nocnej pracy. Bez wokalu.
+
+Co tydzień pojawia się tu nowa japońska muzyka zen. Zasubskrybuj, jeśli chcesz usłyszeć następną.
+
+#muzykadosnu #odgłosynatury #samuraimusic #zenmusic
+```
+
+### Hebrew (he)
+
+```
+חליל יפני וצלילי לילה לשינה | הינשוף והסמוראי — FUKURO (שעתיים)
+```
+
+```
+סמוראי הולך בלילה ביער עם פנס נייר. מלמעלה, מארז עתיק, ינשוף מסתכל עליו. הוא מתיישב, הנר כבה, והוא לא מדליק אותו שוב. פשוט יושב בחושך. אחרי כמה זמן הינשוף יורד ונעמד לידו.
+
+שעתיים של חליל שאקוהאצ'י וקוטו, עם רוח שקטה וינשוף שקורא מדי פעם מרחוק. לשינה, למדיטציה או לעבודה בלילה. בלי שירה.
+
+בכל שבוע עולה כאן מוזיקת זן יפנית חדשה. תירשמו לערוץ אם בא לכם לשמוע את הבאה.
+
+#מוזיקהלשינה #צלילילילה #samuraimusic #zenmusic
+```
+
+### Ukrainian (uk)
+
+```
+Японська флейта і звуки нічного лісу для сну | Сова і самурай — FUKURO (2 години)
+```
+
+```
+Самурай іде нічним лісом із паперовим ліхтарем. Зі старого кедра за ним стежить сова. Він сідає, свічка гасне, і він її більше не запалює. Просто сидить у темряві. За якийсь час сова злітає вниз і сідає поруч.
+
+Дві години флейти сякухаті й кото, тихий вітер і сова, яка зрідка пугукає вдалині. Щоб заснути, помедитувати або спокійно попрацювати вночі. Без вокалу.
+
+Щотижня тут виходить нова японська дзен-музика. Підпишіться, якщо хочете почути наступну.
+
+#музикадлясну #звукиприроди #samuraimusic #zenmusic
+```
